@@ -1,4 +1,3 @@
-# Meeting-1 Report
 **Date: 26.03.2021**
 
 **Time: 20:00-21:00**
