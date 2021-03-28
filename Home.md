@@ -14,7 +14,7 @@ Ahmet Melih Aydoğdu
 
 Kadir Kalkan
 
-Melih Özcan
+[Melih Özcan](https://github.com/bounswe/2021SpringGroup9/wiki/Melih-Özcan)
 
 [Ahmet İbrahim Şentürk](https://github.com/bounswe/2021SpringGroup9/wiki/Ahmet-İbrahim-Şentürk)
 
