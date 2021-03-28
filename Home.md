@@ -8,7 +8,7 @@ Ahmet Melih Aydoğdu
 
 [Zehranaz Canfes](https://github.com/bounswe/2021SpringGroup9/wiki/Zehranaz-Canfes)
 
-Mustafa Emir Çolak
+[Mustafa Emir Çolak](https://github.com/bounswe/2021SpringGroup9/wiki/Mustafa-Emir-Çolak)
 
 Ömer Barış Erkek
 
