@@ -61,3 +61,9 @@ An old but informative tech talk.
 * Comparison of Git with other similar systems.
 * Advantages of the distributed approach in version control systems.
 * Some best practices for using Git.
+
+# References
+- https://www.freecodecamp.org/news/10-important-git-commands-that-every-developer-should-know/
+- https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F
+- https://medium.com/@isaacdecoded/git-implementing-gitflow-workflow-b9d0fed494e5-https://dev.to/mollynem/git-github--workflow-fundamentals-5496
+- [Git For Ages 4 And Up](https://www.youtube.com/watch?v=1ffBJ4sVUb4&t=3937s)
