@@ -6,6 +6,7 @@
 # Some Useful Git Commands
 
 There are basically two labels: **HEAD** and **BRANCH**
+
 `git init`: initialize an empty git repository in the directory
 
 `git clone <url>`: clone an existing repository into the directory
