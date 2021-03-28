@@ -28,6 +28,16 @@ There are basically two labels: **HEAD** and **BRANCH**
 
 `git branch -d <branchname>`: delete the branch 
 
+<br/> 
+
+### This is how branching and merging work: 
+
+<br/> 
+
+<img src = "https://miro.medium.com/max/1600/1*L0jHGLTJwZO5CTtpsn-dKA.png">
+
+<br/> <br/> 
+
 `git reset --hard <commitID>`: move the **HEAD** label back to the commit ID 
 
 `git reset --hard HEAD^`: move the **HEAD** label back by one commit
@@ -37,6 +47,13 @@ There are basically two labels: **HEAD** and **BRANCH**
 `git push origin <branchname>`: commits are uploaded to origin
 
 `git pull origin`: updates and applies the changes to your local environment
+
+<br/> <br/> 
+
+<img src="https://res.cloudinary.com/practicaldev/image/fetch/s--M_fHUEqA--/c_limit%2Cf_auto%2Cfl_progressive%2Cq_auto%2Cw_880/https://thepracticaldev.s3.amazonaws.com/i/128hsgntnsu9bww0y8sz.png" width = 750 height = 450>
+
+<br/> <br/> 
+
 # Videos
 ## [Tech Talk: Linus Torvalds on git](https://www.youtube.com/watch?v=4XpnKHJAok8) (1h 10m)
 An old but informative tech talk. 
