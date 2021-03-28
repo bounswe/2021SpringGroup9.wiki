@@ -3,7 +3,7 @@
 # What is Git? 
 
 
-# Useful Git Commands
+# Some Useful Git Commands
 
 There are basically two labels: **HEAD** and **BRANCH**
 `git init`: initialize an empty git repository in the directory
@@ -14,13 +14,29 @@ There are basically two labels: **HEAD** and **BRANCH**
 
 `git commit`: creates a commit object with an ID and labels it (**head** & **branch**)
 
-`git branch <branchname>`: label a new branch
+`git branch <branchname>`: create a new branch (local until push)
+
+`git push -u origin <branchname>`: push branch to the remote repository
 
 `git checkout <branchname>`: switch to the new branch (move **HEAD** label to the new branch where commits to the repository will go)
 
+`git checkout -b <branchname>`: create and switch to the new branch
+
 `git merge <branchname>`: merge <branchname> with the current parent branch
 
-`git reset --hard HEAD^`: move the **BRANCH** label back to HEAD-1 (back to prev commit)
+`git branch --list`: list all branches
+
+`git branch -d <branchname>`: delete the branch 
+
+`git reset --hard <commitID>`: move the **HEAD** label back to the commit ID 
+
+`git reset --hard HEAD^`: move the **HEAD** label back by one commit
+
+`git status`: information about the current branch (files that are created, commits, push, pull etc.)
+
+`git push origin <branchname>`: commits are uploaded to origin
+
+`git pull origin`: updates and applies the changes to your local environment
 # Videos
 ## [Tech Talk: Linus Torvalds on git](https://www.youtube.com/watch?v=4XpnKHJAok8) (1h 10m)
 An old but informative tech talk. 
