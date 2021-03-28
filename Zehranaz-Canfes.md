@@ -4,7 +4,7 @@
 
 Hi, I am Zehranaz. 
 
-I am a Mathematics - Computer Engineering Double Major senior at Bogazici University. 
+I am a Mathematics - Computer Engineering Double Major senior at Bogazici University. I play piano and enjoy drawing. I am interested in theoretical Mathematics and Deep Learning. 
 
 ## Contact Me
 - GitHub: [github.com/zcanfes](https://github.com/zcanfes)
