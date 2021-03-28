@@ -1,5 +1,5 @@
 # Navigate
-## Our Members 
+## Us
 * [Mert Alkan](https://github.com/bounswe/2021SpringGroup9/wiki/Mert-Alkan)
 * [Zehranaz Canfes](https://github.com/bounswe/2021SpringGroup9/wiki/Zehranaz-Canfes)
 * [Mustafa Emir Çolak](https://github.com/bounswe/2021SpringGroup9/wiki/Mustafa-Emir-Çolak)
