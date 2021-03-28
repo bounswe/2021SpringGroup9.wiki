@@ -13,7 +13,7 @@
 ### Meeting Reports
 * [Meeting Report 1](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-1-Report-26.03.2021)
 ### Communication
-* [Communication Plan] (https://github.com/bounswe/2021SpringGroup9/wiki/Communication-Plan)
+* [Communication Plan](https://github.com/bounswe/2021SpringGroup9/wiki/Communication-Plan)
 ### Research
 * [About Git](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-Git)
 * [Useful GitHub Repositories](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-GitHub-Repositories)
