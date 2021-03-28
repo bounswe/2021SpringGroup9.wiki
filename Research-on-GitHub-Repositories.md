@@ -30,3 +30,14 @@ Now there is a newer version for Detectron named Detectron2. It is a ground-up r
 Projects such as these inspire many other researches and new projects since they have a wide range of use. Some of them for the original Detectron are stated here: [Research projects](https://github.com/facebookresearch/Detectron#detectron)
 
 [Mert Alkan](https://github.com/mertlkn)
+
+## [Z3 Theorem Prover](https://github.com/Z3Prover/z3)
+Z3 Theorem Prover is developed at Microsoft to provide a powerful tool for software verification and theorem proving. The project is very research oriented and can stand out as an interesting one. Z3 can solve a wide variety of mathematical problems very fast and the team is working actively to enhance its capabilities even more. The prover has bindings for multiple programming languages such as Python, C++, Java, Julia. I discovered Z3 when I was trying to develop a solver for some kind of puzzle similar to Sudoku.
+
+- README explains the installation for different programming languages well.
+- There are links to papers, slides, blogs and social media.
+- Written and video tutorials are easily accessible.
+- The repository contains contribution guideline, FAQ and documentation pages.
+- There's a webpage to try the system online.
+
+[Niyazi Ülke](https://github.com/niyaziulke)
