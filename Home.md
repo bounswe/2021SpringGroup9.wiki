@@ -2,7 +2,7 @@
 ## Description
 This is the wiki for group 9 of CmpE352 Spring 2021.
 ## Us
-Mert Alkan
+[Mert Alkan](https://github.com/bounswe/2021SpringGroup9/wiki/Mert-Alkan)
 
 Ahmet Melih Aydoğdu
 
