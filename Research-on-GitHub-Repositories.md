@@ -52,3 +52,16 @@ Ruffle is a project that aims to implement an emulator of recently discontinued 
 - Bonus points for using rust.
 
 [Mustafa Emir Çolak](https://github.com/mecolak)
+
+## [Awesome Python](https://github.com/vinta/awesome-python)
+Awesome Python is a repository consisting of a list of all awesome Python libraries, frameworks, software and resources. Their motto is "Life is short you need Python." which I agree a lot with. As a Computer Engineering student I think that Python provides a lot of useful libraries and although I use Python frequently, there are a lot of libraries, software and frameworks of Python that I do not know about. This repository helps its users to find the most suitable and needed Python frameworks and libraries for their projects. I found this repository while searching for useful Python frameworks. 
+
+When you open the repository it welcomes you with a detailed, and yet, easy to read README file. The following are what I liked about the README:
+- In the first line, it explains what this repository does with a simple one sentence. This helps the user to understand the functionality of the repository just as they start to read. 
+- They have a table of content so that the user can find the frameworks and libraries they need by choosing the topic they want. 
+For example, if I want a tool for Data Visualization, README directs me to the list of Data Visualization tools that contain Matploblib, Pygal, Dash and many more.
+- They also have [Github Pages](https://awesome-python.com/) which looks simple and contains a lot of useful information. 
+
+I think all Python users should have access to this repository. 
+
+[Zehranaz Canfes](https://github.com/zcanfes)
