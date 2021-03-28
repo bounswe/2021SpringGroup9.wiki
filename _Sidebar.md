@@ -15,5 +15,5 @@
 ### Communication
 
 ### Research
-* [About GitHub](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-Git)
+* [About Git](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-Git)
 * [Useful GitHub Repositories](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-GitHub-Repositories)
