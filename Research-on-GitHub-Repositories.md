@@ -41,3 +41,14 @@ Z3 Theorem Prover is developed at Microsoft to provide a powerful tool for softw
 - There's a webpage to try the system online.
 
 [Niyazi Ülke](https://github.com/niyaziulke)
+
+## [Ruffle](https://github.com/ruffle-rs/ruffle)
+Ruffle is a project that aims to implement an emulator of recently discontinued Adobe Flash player using WebAssembly. Using newer and safer technologies like WebAssembly and Rust helps for avoiding possible security issues that were abundant in Flash. Found this project while searching for a way to play Age of Wars (2007) again.
+
+- Documentation on the github wiki section.
+- There is a demo link on the README file. 
+- Github discussions are actively used.
+- Has an active dicord server for contributors and users.
+- Bonus points for using rust.
+
+[Mustafa Emir Çolak](https://github.com/mecolak)
