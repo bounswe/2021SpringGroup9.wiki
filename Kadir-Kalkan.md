@@ -1,4 +1,3 @@
-# Kadir Kalkan
 ##  About Me
 Hi, I'm Kadir.
 
