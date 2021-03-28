@@ -1,4 +1,4 @@
-# Navigate
+##  Navigate
 ### Us
 * [Mert Alkan](https://github.com/bounswe/2021SpringGroup9/wiki/Mert-Alkan)
 * [Zehranaz Canfes](https://github.com/bounswe/2021SpringGroup9/wiki/Zehranaz-Canfes)
