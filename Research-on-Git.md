@@ -67,3 +67,4 @@ An old but informative tech talk.
 - https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F
 - https://medium.com/@isaacdecoded/git-implementing-gitflow-workflow-b9d0fed494e5-https://dev.to/mollynem/git-github--workflow-fundamentals-5496
 - [Git For Ages 4 And Up](https://www.youtube.com/watch?v=1ffBJ4sVUb4&t=3937s)
+- https://git-scm.com/downloads/logos
