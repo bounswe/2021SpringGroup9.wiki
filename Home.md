@@ -6,7 +6,7 @@ This is the wiki for group 9 of CmpE352 Spring 2021.
 
 Ahmet Melih Aydoğdu
 
-Zehranaz Canfes
+[Zehranaz Canfes](https://github.com/bounswe/2021SpringGroup9/wiki/Zehranaz-Canfes)
 
 Mustafa Emir Çolak
 
