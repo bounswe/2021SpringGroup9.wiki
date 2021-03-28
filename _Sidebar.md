@@ -6,5 +6,5 @@
 * Ömer Barış Erkek
 * Kadir Kalkan
 * [Melih Özcan](https://github.com/bounswe/2021SpringGroup9/wiki/Melih-Özcan)
-* Ahmet İbrahim Şentürk](https://github.com/bounswe/2021SpringGroup9/wiki/Ahmet-İbrahim-Şentürk)
+* [Ahmet İbrahim Şentürk](https://github.com/bounswe/2021SpringGroup9/wiki/Ahmet-İbrahim-Şentürk)
 * Niyazi Ülke
