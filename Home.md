@@ -1,7 +1,7 @@
 # Welcome to the wiki of our team!
-# Description
+## Description
 This is the wiki for group 9 of CmpE352 Spring 2021.
-# Us
+## Us
 Mert Alkan
 
 Ahmet Melih Aydoğdu
@@ -16,8 +16,8 @@ Kadir Kalkan
 
 Melih Özcan
 
-Ahmet İbrahim Şentürk
+[Ahmet İbrahim Şentürk](https://github.com/bounswe/2021SpringGroup9/wiki/Ahmet-İbrahim-Şentürk)
 
 Niyazi Ülke
-# Meeting Reports
+## Meeting Reports
 [Meeting Report 1](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-1-Report-26.03.2021)
