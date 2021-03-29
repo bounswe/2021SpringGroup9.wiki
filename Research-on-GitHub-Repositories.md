@@ -85,7 +85,7 @@ Dear ImGui is a GUI library for C++. It is an [immediate mode GUI](https://en.wi
 
 [Ömer Barış Erkek](https://github.com/omarr09)
 
-## [Dbeaver](https://github.com/dbeaver/dbeaver)
+## [DBeaver](https://github.com/dbeaver/dbeaver)
 
 
 
