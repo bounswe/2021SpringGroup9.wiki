@@ -101,3 +101,5 @@ Neural Doodle turns two-bit doodles into masterpieces using deep neural metwork.
 I recommend those with an interest in image processing to check out this repository.
 
 Reference: https://github.com/alexjc/neural-doodle
+
+[Kadir Kalkan](https://github.com/bounswe/2021SpringGroup9/wiki/Kadir-Kalkan)
