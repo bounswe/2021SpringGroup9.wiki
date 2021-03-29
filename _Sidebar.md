@@ -6,7 +6,7 @@
 * [Mustafa Emir Çolak](https://github.com/bounswe/2021SpringGroup9/wiki/Mustafa-Emir-Çolak)
 * [Ömer Barış Erkek](https://github.com/bounswe/2021SpringGroup9/wiki/%C3%96mer-Bar%C4%B1%C5%9F-Erkek)
 * [Kadir Kalkan](https://github.com/bounswe/2021SpringGroup9/wiki/Kadir-Kalkan)
-* Ahmet Melih Aydoğdu
+* [Ahmet Melih Aydoğdu](https://github.com/bounswe/2021SpringGroup9/wiki/Ahmet-Melih-Aydo%C4%9Fdu)
 * [Melih Özcan](https://github.com/bounswe/2021SpringGroup9/wiki/Melih-Özcan)
 * [Ahmet İbrahim Şentürk](https://github.com/bounswe/2021SpringGroup9/wiki/Ahmet-İbrahim-Şentürk)
 * [Niyazi Ülke](https://github.com/bounswe/2021SpringGroup9/wiki/Niyazi-%C3%9Clke)
