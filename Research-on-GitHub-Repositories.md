@@ -90,3 +90,14 @@ Dear ImGui is a GUI library for C++. It is an [immediate mode GUI](https://en.wi
 
 
 [Ahmet Melih Aydoğdu](https://github.com/melihaydogd)
+
+## [Neural Doodle](https://github.com/alexjc/neural-doodle)
+Neural Doodle turns two-bit doodles into masterpieces using deep neural metwork. The algorithm extracts annotated patches from the style image, and transfers over to the target image. I liked this repository because it is so clear and image processing is an area I am interested in.
+
+- Setup guide is provided: [Installation](https://github.com/alexjc/neural-doodle/blob/master/README.rst#2-installation--setup)
+- Example pictures and videos about Neural Doole in the README file makes the repository understandable.
+- Possible problems that may arise and solution ways about these problems are shared: [Troubleeshooting](https://github.com/alexjc/neural-doodle/blob/master/README.rst#3-troubleshooting-problems) 
+
+I recommend those with an interest in image processing to check out this repository.
+
+Reference: https://github.com/alexjc/neural-doodle
