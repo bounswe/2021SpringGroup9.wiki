@@ -91,7 +91,7 @@ DBeaver is a multi-platform database tool. It supports more than 80 databases. I
 
 * It has a simple explanation of what the application is about and how to start using the application in the README file. 
 * It is well documented in the Wiki page. The topics are well segmented, and they can be found easily.
-* Almost every Wiki page has visual aid to make the documentation understood. 
+* Almost every Wiki page has visual aid to make the documentation understandable. 
 * Incomplete headings are red in the Wiki page. In this way, users know that it is a work in progress. 
 
 
