@@ -10,7 +10,7 @@ Ahmet Melih Aydoğdu
 
 [Mustafa Emir Çolak](https://github.com/bounswe/2021SpringGroup9/wiki/Mustafa-Emir-Çolak)
 
-Ömer Barış Erkek
+[Ömer Barış Erkek](https://github.com/bounswe/2021SpringGroup9/wiki/%C3%96mer-Bar%C4%B1%C5%9F-Erkek)
 
 Kadir Kalkan
 
