@@ -9,7 +9,7 @@
 * Ahmet Melih Aydoğdu
 * [Melih Özcan](https://github.com/bounswe/2021SpringGroup9/wiki/Melih-Özcan)
 * [Ahmet İbrahim Şentürk](https://github.com/bounswe/2021SpringGroup9/wiki/Ahmet-İbrahim-Şentürk)
-* Niyazi Ülke
+* [Niyazi Ülke](https://github.com/bounswe/2021SpringGroup9/wiki/Niyazi-%C3%9Clke)
 ### Meeting Reports
 * [Meeting Report 1](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-1-Report-26.03.2021)
 ### Communication
