@@ -87,6 +87,12 @@ Dear ImGui is a GUI library for C++. It is an [immediate mode GUI](https://en.wi
 
 ## [DBeaver](https://github.com/dbeaver/dbeaver)
 
+DBeaver is a multi-platform database tool. It supports more than 80 databases. Its main goal is usability. Developers, SQL programmers, database administrators and analysts can use DBeaver in a professional way because it is a universal database management tool for everyone. I liked this repository because of many reasons.
+
+* It has a simple explanation of the what the application is about and how to start using the application in the README file. 
+* It is well documented in the Wiki page. The topics are well segmented, and they can be found easily.
+* Almost every Wiki page has visual aid to make the documentation understood. 
+* Incomplete headings are red in the Wiki page. In this way, users know that it is a work in progress. 
 
 
 [Ahmet Melih Aydoğdu](https://github.com/melihaydogd)
