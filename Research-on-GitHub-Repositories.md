@@ -75,3 +75,12 @@ If you view the documentation, you can see that it is very pleasing to the eye a
 
 I think everyone who is interested in DB management, ML and Data Analytics should become familiar with Spark which is a very powerful tool for any computer scientist / engineer. 
 [Melih Özcan](https://github.com/melihozcan1)
+
+## [Dear ImGui](https://github.com/ocornut/imgui)
+Dear ImGui is a GUI library for C++. It is an [immediate mode GUI](https://en.wikipedia.org/wiki/Immediate_mode_GUI) library; so instead of drawing window contents with operating system's API and waiting for interrupts, window data is expressed as vertex buffers which can be rendered using a graphics library (eg: [SDL](https://github.com/libsdl-org/SDL), [OpenGL](https://www.opengl.org/)), and window contents are specified and updated inside a loop. That means the entire GUI is rebuilt at each iteration of the loop. This has some performance costs, but it allows for a more dynamic GUI, also it is easier to build. Furthermore, the GUI windows can be placed on top of other graphical programs which are using the same graphical library (eg: games, real-time 3D applications, fullscreen applications).
+
+- Easy-to-read README file which explains the project, gives many examples, and includes a FAQ
+- Well documented and comprehensive Wiki section
+- Good use of Issues section that contains both issues from the users and discussions among developers
+
+[Ömer Barış Erkek](https://github.com/omarr09)
