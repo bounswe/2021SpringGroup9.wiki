@@ -65,3 +65,13 @@ For example, if I want a tool for Data Visualization, README directs me to the l
 I think all Python users should have access to this repository. 
 
 [Zehranaz Canfes](https://github.com/zcanfes)
+
+## [Apache Spark](https://github.com/apache/spark)
+Spark is an analytics engine that provides very useful tools for large-scale data processing. It's a must have in many areas that require manipulation and inspection of large data. What I like most about Spark is that it provides high level APIs for different programming languages such as Java, Scala, Python etc.(I am familiar with the Scala API) It also provides some other tools such as Spark SQL, DataFrames and so on. 
+If you view the documentation, you can see that it is very pleasing to the eye and easy to understand and well-organized. 
+- In the beginning of the README file, a brief summary about Apache Spark is put together. 
+- After that, the building and integrating Spark into your project is described for various different programming langauages. 
+- Lastly, some example programs are mentioned that are included in the Spark and how one can run them. (Such as Pi example)
+
+I think everyone who is interested in DB management, ML and Data Analytics should become familiar with Spark which is a very powerful tool for any computer scientist / engineer. 
+[Melih Özcan](https://github.com/melihozcan1)
