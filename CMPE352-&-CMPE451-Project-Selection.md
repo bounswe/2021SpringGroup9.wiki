@@ -63,3 +63,12 @@ My first choice is definitely Project 1.
 I should admit that it is a biassed selection since I am so into sports and implementing this kind of application has been one of my dreams for so long :)
 As for the implementation part; I reckon it is going to be fun because of the various features that can be added. And since it will be a community based product, to be able see and test the final version is exciting. 
 Lastly, I reckon this project will help us enhance our software development skills as a team. 
+
+### Mustafa Emir Çolak
+1. Project 1
+2. Project 2
+3. Project 5
+4. Project 4
+5. Project 3
+
+I chose Project 1 because it seems more complete of a project after reading the specifications. Also, I can see myself using a program like that and that may bring motivation when things start to get nontrivial.
