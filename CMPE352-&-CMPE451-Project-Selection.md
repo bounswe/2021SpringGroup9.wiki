@@ -23,4 +23,4 @@ I chose Project 1 because it might be very interesting to develop software that 
 4. Project 5
 5. Project 3
 
-I chose Project 1 because I liked the idea of meeting people and discover sports events. This application has a lot of features and provides its users with useful recommendations. It doesn't matter if someone is a professional or not since the user can choose their skill levels. Also it gives people a chance to learn new sports and join their community. This project seems fun to implement since it contains a lot of details and features. I think we could learn a lot with this project. 
+I chose Project 1 because I liked the idea of meeting people and discovering sports events. This application has a lot of features and provides its users with useful recommendations. It doesn't matter if someone is a professional or not since the user can choose their skill levels. Also it gives people a chance to learn new sports and join their community. This project seems fun to implement since it contains a lot of details and features. I think we could learn a lot with this project. 
