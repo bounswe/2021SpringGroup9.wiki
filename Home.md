@@ -4,7 +4,7 @@ This is the wiki for group 9 of CmpE352 Spring 2021.
 ## Us
 [Mert Alkan](https://github.com/bounswe/2021SpringGroup9/wiki/Mert-Alkan)
 
-[Ahmet Melih Aydoğdu](https://github.com/bounswe/2021SpringGroup9/wiki/Ahmet-Melih-Aydo%C4%9Fdu)
+[Ahmet Melih Aydoğdu (Communicator)](https://github.com/bounswe/2021SpringGroup9/wiki/Ahmet-Melih-Aydo%C4%9Fdu)
 
 [Zehranaz Canfes](https://github.com/bounswe/2021SpringGroup9/wiki/Zehranaz-Canfes)
 
