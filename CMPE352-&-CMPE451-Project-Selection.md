@@ -14,7 +14,7 @@ Using these individual rankings, a final ranking will be formed for the whole gr
 4. Project 5
 5. Project 3
 
-I chose Project 1 because it might be very interesting to develop software that allows planning sports events. Also, this is a project that could be used  by a wide variety of people. Development of such software would require delicate planning. I think this project would allow us to use our creativity more than others.
+I chose Project 1 because it might be very interesting to develop software that helps planning sports events. Also, this is a project that could be used  by a wide variety of people. Development of such software would require delicate planning. I think this project would allow us to use our creativity more than others.
 
 ### Zehranaz Canfes
 1. Project 1
