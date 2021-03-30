@@ -51,3 +51,15 @@ I chose project 1 because I liked it and when I imagined making of each one of t
 5. Project 5
 
 My first choice is Project 1 because there are a lot of features that can be added. In this way, we can develop a unique application. The project has a lot of room for improvement. Furthermore, the requirements of the project are easily understood. Finally, I think working on this project will be more fun than the others.
+
+### Ahmet İbrahim Şentürk
+1. Project 1
+2. Project 2
+3. Project 5
+4. Project 4
+5. Project 3
+
+My first choice is definitely Project 1. 
+I should admit that it is a biassed selection since I am so into sports and implementing this kind of application has been one of my dreams for so long :)
+As for the implementation part; I reckon it is going to be fun because of the various features that can be added. And since it will be a community based product, to be able see and test the final version is exciting. 
+Lastly, I reckon this project will help us enhance our software development skills as a team. 
