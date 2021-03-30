@@ -2,7 +2,7 @@
 ### [Home](https://github.com/bounswe/2021SpringGroup9/wiki)
 ### Us
 * [Mert Alkan](https://github.com/bounswe/2021SpringGroup9/wiki/Mert-Alkan)
-* [Ahmet Melih Aydoğdu(Communicator)](https://github.com/bounswe/2021SpringGroup9/wiki/Ahmet-Melih-Aydo%C4%9Fdu)
+* [Ahmet Melih Aydoğdu (Communicator)](https://github.com/bounswe/2021SpringGroup9/wiki/Ahmet-Melih-Aydo%C4%9Fdu)
 * [Zehranaz Canfes](https://github.com/bounswe/2021SpringGroup9/wiki/Zehranaz-Canfes)
 * [Mustafa Emir Çolak](https://github.com/bounswe/2021SpringGroup9/wiki/Mustafa-Emir-Çolak)
 * [Ömer Barış Erkek](https://github.com/bounswe/2021SpringGroup9/wiki/%C3%96mer-Bar%C4%B1%C5%9F-Erkek)
