@@ -90,3 +90,12 @@ I chose Project 1 because it seems more complete of a project after reading the 
 5. Project 3
 
 The reason I chose the Project 1 is that it is a useful application for users as it offers a space where users can explore sports events and improve themselves. In addition, I think that having a lot of features that can be added to the project will improve us more than other projects while working on this project.
+
+# Total Score
+* Project 1 -> 11
+* Project 2 -> 22
+* Project 3 -> 39
+* Project 4 -> 26
+* Project 5 -> 37
+
+The resulting order is 1-2-4-5-3.
