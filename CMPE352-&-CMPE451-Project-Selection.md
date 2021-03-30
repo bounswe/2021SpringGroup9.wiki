@@ -33,3 +33,12 @@ I chose Project 1 because I liked the idea of meeting people and discovering spo
 5. Project 5
 
 I chose Project 2 as my favorite because I liked the idea of location-based stories that persist for generations and let us see present and past of a desired location. It would be fun to explore our current location, homeland, etc.. Also it is a good way to document history of locations, and it encourages people to make their own contributions. Furthermore, I believe developing this project will be fun and instructive for our group.
+
+### Mert Alkan
+1. Project 1
+2. Project 4
+3. Project 2
+4. Project 3
+5. Project 5
+
+I chose project 1 because I liked it and when I imagined making of each one of the projects, I saw a more clear picture and ideas that came to my head were more than the other ones countwise. 
