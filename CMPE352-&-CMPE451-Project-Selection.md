@@ -42,3 +42,12 @@ I chose Project 2 as my favorite because I liked the idea of location-based stor
 5. Project 5
 
 I chose project 1 because I liked it and when I imagined making of each one of the projects, I saw a more clear picture and ideas that came to my head were more than the other ones countwise. 
+
+### Ahmet Melih Aydoğdu
+1. Project 1
+2. Project 2
+3. Project 4
+4. Project 3
+5. Project 5
+
+My first choice is Project 1 because there are a lot of features that can be added. In this way, we can develop a unique application. The project has a lot of room for improvement. Furthermore, the requirements of the project are easily understood. Finally, I think working on this project will be more fun than the others.
