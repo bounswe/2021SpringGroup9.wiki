@@ -16,6 +16,15 @@ Using these individual rankings, a final ranking will be formed for the whole gr
 
 I chose Project 1 because it might be very interesting to develop software that helps planning sports events. Also, this is a project that could be used  by a wide variety of people. Development of such software would require delicate planning. I think this project would allow us to use our creativity more than others.
 
+### Melih Özcan
+1. Project 1
+2. Project 3
+3. Project 2
+4. Project 4
+5. Project 5
+
+My choice is Project1. The reason is that I'm really into sports and that it's thrilling for many people. Before taking every other thing into account, one must be sure that it will be useful to the public. After all, making the world a more convenient place to live in should be a software engineer's main goal. Other than that I believe that the project will give us much flexibility in terms of development and deployment.
+
 ### Zehranaz Canfes
 1. Project 1
 2. Project 4
