@@ -24,3 +24,12 @@ I chose Project 1 because it might be very interesting to develop software that 
 5. Project 3
 
 I chose Project 1 because I liked the idea of meeting people and discovering sports events. This application has a lot of features and provides its users with useful recommendations. It doesn't matter if someone is a professional or not since the user can choose their skill levels. Also it gives people a chance to learn new sports and join their community. This project seems fun to implement since it contains a lot of details and features. I think we could learn a lot with this project. 
+
+### Ömer Barış Erkek
+1. Project 2
+2. Project 4
+3. Project 1
+4. Project 3
+5. Project 5
+
+I chose Project 2 as my favorite because I liked the idea of location-based stories that persist for generations and let us see present and past of a desired location. It would be fun to explore our current location, homeland, etc.. Also it is a good way to document history of locations, and it encourages people to make their own contributions. Furthermore, I believe developing this project will be fun and instructive for our group.
