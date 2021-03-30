@@ -72,3 +72,12 @@ Lastly, I reckon this project will help us enhance our software development skil
 5. Project 3
 
 I chose Project 1 because it seems more complete of a project after reading the specifications. Also, I can see myself using a program like that and that may bring motivation when things start to get nontrivial.
+
+### Kadir Kalkan
+1. Project 1
+2. Project 4
+3. Project 5
+4. Project 2
+5. Project 3
+
+The reason I chose the Project 1 is that it is a useful application for users as it offers a space where users can explore sports events and improve themselves. In addition, I think that having a lot of features that can be added to the project will improve us more than other projects while working on this project.
