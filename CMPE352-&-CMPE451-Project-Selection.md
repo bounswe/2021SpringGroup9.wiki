@@ -98,4 +98,4 @@ The reason I chose the Project 1 is that it is a useful application for users as
 * Project 4 -> 26
 * Project 5 -> 37
 
-The resulting order is 1-2-4-5-3.
+The resulting order is 1-2-4-5-3. Project 2 is assigned to our group.
