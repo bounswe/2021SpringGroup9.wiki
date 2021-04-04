@@ -2,8 +2,8 @@ We have explored different software systems that are related to our project.
 
 Below you can find the software products that we have found and tables of common and missing features are documented:
 
-## [Zehranaz Canfes](https://github.com/zcanfes)
-### [Storyspot](https://www.storyspot.se/)
+
+## [Storyspot](https://www.storyspot.se/)
 
 This app is very similar to our project. By using Storyspot you can share audio stories about places you have visited and share them with other people or people can find your stories by visiting the location. Here are the common and different features:
 
@@ -19,4 +19,4 @@ This app is very similar to our project. By using Storyspot you can share audio 
 | Audio                       | :x:                 | :heavy_check_mark:
 | iOS                         | :x:                 | :heavy_check_mark:               
 
-
+[Zehranaz Canfes](https://github.com/zcanfes)
