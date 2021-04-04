@@ -13,7 +13,8 @@
   * **1.1.2.3 Guest Entry**
     * **1.1.2.3.1** Guests shall be able to enter the application without signing up. 
     * **1.1.2.3.2** Guests shall be able to see a post if it is public. 
-    * **1.1.2.3.3** Guests shall be able to comment and like the posts after they sign up
+    * **1.1.2.3.3** Guests shall be able to comment and like the posts after they sign up.
+    * **1.1.2.3.4** Guests shall be able to report a post after they sign up.
   * **1.1.2.4 Creating Posts**
   * **1.1.2.5 Viewing Posts**
   * **1.1.2.6 Searching and Filtering**
