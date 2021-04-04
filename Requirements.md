@@ -9,15 +9,16 @@
         * **1.1.2.1 Sign Up**
         * **1.1.2.2 Sign In**
         * **1.1.2.3 Guest Entry**
-        * **1.1.2.4 Creating Events**
-        * **1.1.2.5 Viewing Events**
-        * **1.1.2.6 Applying Events**
-        * **1.1.2.7 Commenting and Rating Events/Users/Locations**
-        * **1.1.2.8 Chatting**
-        * **1.1.2.9 Searching and Filtering**
+        * **1.1.2.4 Creating Posts**
+        * **1.1.2.5 Viewing Posts**
+        * **1.1.2.6 Searching and Filtering**
+        * **1.1.2.7 Commenting and Rating Posts**
+        * **1.1.2.8 Following Users**
+        * **1.1.2.9 Chatting**
         * **1.1.2.10 User Profile Page**
         * **1.1.2.11 Notification**
-        * **1.1.2.10 Recommendation**
+        * **1.1.2.12 Recommendation**
+        * **1.1.2.13 Reporting**
 
 * **1.2 System Requirements** 
     * **1.2.1 Sign Up**
