@@ -16,7 +16,7 @@
 3. We decided to change the **requirements** that contains events to posts. 
 4. We dicussed **Snapchat's** and **Storyspot's** features. These are similar to our project so we talked about the similarities and differences. 
 5. We decided to use **Trello** more often and joined the new board. 
-5. We have** changed the tasks** according to the new project. The following are the final version of the tasks:
+5. We have **changed the tasks** according to the new project. The following are the final version of the tasks:
 
 
 ## Common Tasks
