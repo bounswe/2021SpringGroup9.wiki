@@ -15,6 +15,7 @@ This app is very similar to our project. By using Storyspot you can share audio 
 | Admins can delete content   | :heavy_check_mark:  | :heavy_check_mark: 
 | Pictures                    | :heavy_check_mark:  | :heavy_check_mark:
 | Android, Web                | :heavy_check_mark:  | :heavy_check_mark: 
+| Recommendations             | :heavy_check_mark:  | :x:
 | Comments                    | :heavy_check_mark:  | :x:
 | Audio                       | :x:                 | :heavy_check_mark:
 | iOS                         | :x:                 | :heavy_check_mark:               
