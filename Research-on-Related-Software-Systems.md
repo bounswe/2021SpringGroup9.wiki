@@ -3,3 +3,22 @@ We have explored different software systems that are related to our project.
 Below you can find the software products that we have found and tables of common and missing features are documented:
 
 
+## [Storyspot](https://www.storyspot.se/)
+
+This app is very similar to our project. By using Storyspot you can share audio stories about places you have visited and share them with other people or people can find your stories by visiting the location. Here are the common and different features:
+
+| Features                    | Us           | Storyspot
+| -----------                 | -----------         | ---------    
+| Location based stories      | :heavy_check_mark:  | :heavy_check_mark: 
+| Share with people           | :heavy_check_mark:  | :heavy_check_mark: 
+| Report inappropriate posts  | :heavy_check_mark:  | :heavy_check_mark: 
+| Admins can delete content   | :heavy_check_mark:  | :heavy_check_mark: 
+| Pictures                    | :heavy_check_mark:  | :heavy_check_mark:
+| Android, Web                | :heavy_check_mark:  | :heavy_check_mark: 
+| Comments                    | :heavy_check_mark:  | :x:
+| Audio                       | :x:                 | :heavy_check_mark:
+| iOS                         | :x:                 | :heavy_check_mark:               
+
+
+[Zehranaz Canfes](https://github.com/zcanfes)
+
