@@ -67,6 +67,16 @@
 </details>
 <details>
 <summary><b>2.2 Security<\b></summary>
+
+* **2.2.1** The user passwords should be encrypted in the database.
+  * **2.2.1.1** User passwords should be at least 8 characters long and should contain at least 1 uppercase letter, 1 number, 1 symbol. 
+  * **2.2.1.2** User passwords should not contain the user's username.  
+* **2.2.2** A verify email should be sent to the user if the password change is requested. Until the user verifies the change, the password should not be changed.
+* **2.2.3** Admins should change their passwords every 180 days. This should be reminded the admin via email. 
+* **2.2.4** After 4 unsucessful password entries, the users should verify that it was them via clicking the verification link sent to them via email. 
+   * **2.2.4.1** Until the verification is done, the user can't enter the app. 
+   * **2.2.4.2** After the verification, the users should reset their passwords. 
+  
 </details>
 <details>
 <summary><b>2.3 Database<\b></summary>
