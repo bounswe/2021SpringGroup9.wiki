@@ -61,6 +61,8 @@
     * **1.2.3.1.1** Response time shall be short enough not to harm interactivity. Exact limits will be determined.
     * **1.2.3.1.2** Reducing the response time for users(1.1.1.1) should be prioritized over others.
   * **1.2.3.2 Maintenance**
+   * **1.2.3.2.1** Users shall be informed about content and time of the maintenance as early as possible.
+   * **1.2.3.2.2** Measures shall be taken to shorten the downtime as much as possible.
 </details>
 
 ## 2. Non-Functional Requirements
