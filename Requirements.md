@@ -36,6 +36,8 @@
     * **1.1.2.5.1** Users shall be able to view public posts near their location.
     * **1.1.2.5.2** Users shall be able to view the posts of the users that they follow.
   * **1.1.2.6 Searching and Filtering**
+    * **1.1.2.6.1** Users shall be able to search for other users and locations using search bar.
+    * **1.1.2.6.2** Users shall be able to filter posts based on location, most recent posts and rating.  
   * **1.1.2.7 Commenting and Rating Posts**
     * **1.1.2.7.1** Users shall be able to leave comments on the posts.
     * **1.1.2.7.2** Users should be able to reference other comments, posts, or users in their comments.
@@ -43,20 +45,19 @@
   * **1.1.2.8 Following Users**
     * **1.1.2.8.1** Users shall be able to follow the users with public profiles.
     * **1.1.2.8.2** Users shall be able to send follow requests to private profiles.
-  * **1.1.2.9 Chatting**
-  * **1.1.2.10 User Profile Page**
-    * **1.1.2.10.1** Users shall be able to edit their bios and other information that is displayed.
-    * **1.1.2.10.2** Users shall have a feed to display their activities.
-    * **1.1.2.10.3** Users shall be able to choose whether the profile page will be accessible to other people and to which extent.
-  * **1.1.2.11 Notification**
-    * **1.1.2.11.1** Users shall be notified when they come across a place that is registered in the app's database. (You are passing by Mithat Alam Film Merkezi).
-    * **1.1.2.11.2** Users shall be notified when the anniversary of a certain event comes near. 
-    * **1.1.2.11.3** Users shall be notified for an upcoming or a past event nearby including a contact. 
-    * **1.1.2.11.4** Users shall be notified in the case that they are no too active on the app on a regular basis.
-  * **1.1.2.12 Recommendation**
-  * **1.1.2.13 Reporting**
-    * **1.1.2.13.1** Users shall be able to report users, posts, or comments that they seem inappropriate.
-    * **1.1.2.13.2** Report of a content shall notify admins.
+  * **1.1.2.9 User Profile Page**
+    * **1.1.2.9.1** Users shall be able to edit their bios and other information that is displayed.
+    * **1.1.2.9.2** Users shall have a feed to display their activities.
+    * **1.1.2.9.3** Users shall be able to choose whether the profile page will be accessible to other people and to which extent.
+  * **1.1.2.10 Notification**
+    * **1.1.2.10.1** Users shall be notified when they come across a place that is registered in the app's database. (You are passing by Mithat Alam Film Merkezi).
+    * **1.1.2.10.2** Users shall be notified when the anniversary of a certain event comes near. 
+    * **1.1.2.10.3** Users shall be notified for an upcoming or a past event nearby including a contact. 
+    * **1.1.2.10.4** Users shall be notified in the case that they are no too active on the app on a regular basis.
+  * **1.1.2.11 Recommendation**
+  * **1.1.2.12 Reporting**
+    * **1.1.2.12.1** Users shall be able to report users, posts, or comments that they seem inappropriate.
+    * **1.1.2.12.2** Report of a content shall notify admins.
 </details>
 
 <details>
