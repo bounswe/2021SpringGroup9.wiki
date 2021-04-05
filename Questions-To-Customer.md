@@ -33,3 +33,5 @@
 17. Which Android or Web Browser versions should the application support? 
 
 18. Will there be ads in the application? 
+
+19. What do you mean by tagging stories with _freeform content_ as well as with _semantic resources_?
