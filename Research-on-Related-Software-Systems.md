@@ -115,3 +115,25 @@ Snapchat is an app to share moments with friends. You can take photos and record
 | Notifications               | :heavy_check_mark:  | :heavy_check_mark: 
 
 [Ahmet Melih Aydoğdu](https://github.com/melihaydogd)
+
+## [Instagram](https://www.instagram.com/)
+
+You are probably familiar with Instagram as it is one of the most popular social media platforms as of today. (You probably possess an account as well.) It's mainly a platform where you can post pictures (posts), like other peoples' posts and comment on them. Location services deployed by Instagram has been one of its most commonly used features. You can add location to your posts, your stories and see other photos taken near that location. It also has a tag mechanism. If you click on one of those tags(marked with a hash sign hence the name hashtag), you can see other posts that have that same tag under it. Here are some similar and different features between our app and Instagram:
+| Features                    | Us           | Storyspot
+| -----------                 | -----------         | ---------    
+| Location based stories      | :heavy_check_mark:  | :heavy_check_mark: 
+| Share with people           | :heavy_check_mark:  | :heavy_check_mark: 
+| Report inappropriate posts  | :heavy_check_mark:  | :heavy_check_mark: 
+| Admins can delete content   | :heavy_check_mark:  | :heavy_check_mark: 
+| Pictures                    | :heavy_check_mark:  | :heavy_check_mark:
+| Android, Web                | :heavy_check_mark:  | :heavy_check_mark: 
+| Recommendations             | :heavy_check_mark:  | :heavy_check_mark: 
+| Comments                    | :heavy_check_mark:  | :heavy_check_mark: 
+| Audio                       | :x:                 | :heavy_check_mark:
+| iOS                         | :x:                 | :heavy_check_mark:  
+| Chatting                    | :x:                 | :heavy_check_mark: 
+| Filtering stories           | :heavy_check_mark:  | :heavy_check_mark:
+| Notifications               | :heavy_check_mark:  | :heavy_check_mark:
+             
+
+[Melih Özcan](https://github.com/melihozcan1)
