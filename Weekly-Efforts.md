@@ -6,6 +6,6 @@
 * Mustafa Emir Çolak
 * Ömer Barış Erkek
 * Kadir Kalkan
-* Melih Özcan
+* [Melih Özcan](https://github.com/bounswe/2021SpringGroup9/wiki/Melih-%C3%96zcan-Weekly-Efforts)
 * Ahmet İbrahim Şentürk
 * Niyazi Ülke
