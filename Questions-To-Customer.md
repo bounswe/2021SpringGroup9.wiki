@@ -29,3 +29,7 @@
 15. Will users be able to invite other people to the app? 
 
 16. Will users be able to share music that is about a location (e.g. Beethoven at the Sydney Opera House)?
+
+17. Which Android or Web Browser versions should the application support? 
+
+18. Will there be ads in the application? 
