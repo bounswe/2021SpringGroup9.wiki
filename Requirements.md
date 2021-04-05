@@ -74,10 +74,11 @@
 <details>
 <summary><b>2.1 Privacy<\b></summary> 
 
-* **2.1.1** There should be a web interface for the project.
-  * **2.1.1.1** Known web browsers should support the web site.
-* **2.1.2** There should be a android-based mobile app for the project.
-  * **2.1.2.1** Newer than Android x.x.x should support the mobile app.
+* **2.1.1** Users shall be granted with many options to ensure privacy.
+  * **2.1.1.1** Users shall be able to choose for whom their activities will be visible to. 
+  * **2.1.1.2** Users shall be able to choose the permissions granted to the app such as tracing one's location and so on.
+* **2.1.2** Users shall be informed about our privacy policy.
+  * **2.1.2.1** There will be a users' agreement (privacy policy) page related to our privacy policy.
 
 </details>
 <details>
