@@ -15,7 +15,7 @@
   * **1.1.1.3 Guest**
     * **1.1.1.3.1** Guest type is for who are visiting the app but not yet signed up.
     * **1.1.1.3.2** Guests should review the main page and shall be asked to sign up for posting, commenting (things that users can do) etc.
-    * **1.1.1.3.3** 
+    * **1.1.1.3.3** Guests should be able to sign up easily with their information.
 * **1.1.2 User Interactions**
   * **1.1.2.1 Sign Up** 
     * **1.1.2.1.1** Guests shall be able to sign up as a user via providing their name, surname and e-mail address, and choosing a username and password. 
