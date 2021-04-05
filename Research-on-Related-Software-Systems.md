@@ -5,7 +5,7 @@ Below you can find the software products that we have found and tables of common
 
 ## [Storyspot](https://www.storyspot.se/)
 
-This app is very similar to our project. By using Storyspot you can share audio stories about places you have visited and share them with other people or people can find your stories by visiting the location. Here are the common and different features:
+This app is very similar to our project. By using Storyspot you can share audio stories about places you have visited and share them with other people or people can find your stories by visiting the location. You can add pictures and description to your stories. There are tags for filtering the content of posts. Here are the common and different features:
 
 | Features                    | Us           | Storyspot
 | -----------                 | -----------         | ---------    
@@ -18,7 +18,11 @@ This app is very similar to our project. By using Storyspot you can share audio 
 | Recommendations             | :heavy_check_mark:  | :x:
 | Comments                    | :heavy_check_mark:  | :x:
 | Audio                       | :x:                 | :heavy_check_mark:
-| iOS                         | :x:                 | :heavy_check_mark:               
+| iOS                         | :x:                 | :heavy_check_mark:  
+| Chatting                    | :x:                 | :heavy_check_mark:
+| Filtering stories           | :heavy_check_mark:  | :heavy_check_mark:
+| Notifications               | :heavy_check_mark:  | :heavy_check_mark:
+             
 
 [Zehranaz Canfes](https://github.com/zcanfes)
 
