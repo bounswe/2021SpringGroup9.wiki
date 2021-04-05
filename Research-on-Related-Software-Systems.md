@@ -93,3 +93,25 @@ Google Maps is actually known for its map service and navigation service, howeve
 | Notifications               | :heavy_check_mark:  | :x:
 
 [Ömer Barış Erkek](https://github.com/omarr09)
+
+## [Snapchat](https://www.snapchat.com/)
+
+Snapchat is an app to share moments with friends. You can take photos and record videos. Then, you can write messages on top of videos and pictures. You can share those with your friends and different people. Posts appear on a map depends on where you share the post and you can view people's posts all around the world.
+
+| Features                    | Us           | Google Maps
+| -----------                 | -----------         | ---------    
+| Location based stories      | :heavy_check_mark:  | :heavy_check_mark:              
+| Share with people           | :heavy_check_mark:  | :heavy_check_mark: 
+| Report inappropriate posts  | :heavy_check_mark:  | :heavy_check_mark: 
+| Admins can delete content   | :heavy_check_mark:  | :heavy_check_mark: 
+| Pictures                    | :heavy_check_mark:  | :heavy_check_mark:
+| Android, Web                | :heavy_check_mark:  | :heavy_check_mark: (No Web)
+| Recommendations             | :heavy_check_mark:  | :heavy_check_mark:
+| Comments                    | :heavy_check_mark:  | :x:
+| Audio                       | :x:                 | :heavy_check_mark: 
+| iOS                         | :x:                 | :heavy_check_mark:  
+| Chatting                    | :x:                 | :heavy_check_mark: 
+| Filtering stories           | :heavy_check_mark:  | :x:
+| Notifications               | :heavy_check_mark:  | :heavy_check_mark: 
+
+[Ahmet Melih Aydoğdu](https://github.com/melihaydogd)
