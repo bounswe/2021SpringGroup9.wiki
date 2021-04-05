@@ -1,3 +1,5 @@
 1. The project description states: " You will develop an application where users will share stories about the past or **present** regarding geographical locations." Should users be able to **announce timely events** at a location? If the event is not free, should this be considered marketing? ([Niyazi Ülke](https://github.com/bounswe/2021SpringGroup9/wiki/Niyazi-%C3%9Clke))
 
 2. How many total users are expected to be supported by our website or app? How many active users? Which age group are we targeting? ([Mert Alkan](https://github.com/bounswe/2021SpringGroup9/wiki/Mert-Alkan))
+
+3. Will al the content a user shares be visible yo everyone, or should there be private accounts to only share with friends or with selected people ([Zehranaz Canfes](https://github.com/bounswe/2021SpringGroup9/wiki/Zehranaz-Canfes))
