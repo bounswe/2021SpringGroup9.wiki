@@ -19,7 +19,7 @@ This app is very similar to our project. By using Storyspot you can share audio 
 | Comments                    | :heavy_check_mark:  | :x:
 | Audio                       | :x:                 | :heavy_check_mark:
 | iOS                         | :x:                 | :heavy_check_mark:  
-| Chatting                    | :x:                 | :heavy_check_mark:
+| Chatting                    | :x:                 | :x:
 | Filtering stories           | :heavy_check_mark:  | :heavy_check_mark:
 | Notifications               | :heavy_check_mark:  | :heavy_check_mark:
              
