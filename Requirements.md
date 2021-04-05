@@ -9,7 +9,10 @@
   * **1.1.1.3 Guest**
 * **1.1.2 User Interactions**
   * **1.1.2.1 Sign Up** 
+    * **1.1.2.1.1** Guests shall be able to sign up as a user via providing their name, surname and e-mail address, and choosing a username and password. 
   * **1.1.2.2 Sign In**
+    * **1.1.2.2.1** Users shall be able to sign in with their username or e-mail address and password.
+    * **1.1.2.2.2** There shall be a "forgotten password" button in case user forgets her password.
   * **1.1.2.3 Guest Entry**
     * **1.1.2.3.1** Guests shall be able to enter the application without signing up. 
     * **1.1.2.3.2** Guests shall be able to see a post if it is public. 
