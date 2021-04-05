@@ -71,3 +71,25 @@ Although it does not allow users to post stories, the UI of the app might be ins
 | Notifications               | :heavy_check_mark:  | :heavy_check_mark:
 
 [Ahmet Şentürk](https://github.com/ahmetsenturk)
+
+## [Google Maps](https://www.google.com/maps)
+
+Google Maps is actually known for its map service and navigation service, however it has some features that are similar to our project. It lets us add new places to the map, add pictures for places, make comments on places, rate places, and report inappropriate content. The main difference between places of Google Maps and our project is the fact that Google Maps focuses on 'places', whereas our project focuses on 'stories'.
+
+| Features                    | Us           | Google Maps
+| -----------                 | -----------         | ---------    
+| Location based stories      | :heavy_check_mark:  | :x:                 
+| Share with people           | :heavy_check_mark:  | :heavy_check_mark: 
+| Report inappropriate posts  | :heavy_check_mark:  | :heavy_check_mark: 
+| Admins can delete content   | :heavy_check_mark:  | :heavy_check_mark: 
+| Pictures                    | :heavy_check_mark:  | :heavy_check_mark:
+| Android, Web                | :heavy_check_mark:  | :heavy_check_mark: 
+| Recommendations             | :heavy_check_mark:  | :heavy_check_mark:
+| Comments                    | :heavy_check_mark:  | :x:
+| Audio                       | :x:                 | :x:
+| iOS                         | :x:                 | :heavy_check_mark:  
+| Chatting                    | :x:                 | :x:
+| Filtering stories           | :heavy_check_mark:  | :x:
+| Notifications               | :heavy_check_mark:  | :x:
+
+[Ömer Barış Erkek](https://github.com/omarr09)
