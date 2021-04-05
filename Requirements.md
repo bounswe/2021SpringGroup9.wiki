@@ -51,6 +51,8 @@
 * **1.2.2 Sign In**
 * **1.2.3 Performance**
   * **1.2.3.1 Response Time**
+    * **1.2.3.1.1** Response time shall be short enough not to harm interactivity. Exact limits will be determined.
+    * **1.2.3.1.2** Reducing the response time for users(1.1.1.1) should be prioritized over others.
   * **1.2.3.2 Maintenance**
 </details>
 
