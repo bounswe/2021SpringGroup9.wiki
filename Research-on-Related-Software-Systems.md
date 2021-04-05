@@ -158,3 +158,25 @@ History of English Places is an app to discover history of different locations i
 | Notifications               | :heavy_check_mark:  | :x:
 
  [Niyazi Ülke](https://github.com/niyaziulke)
+
+## [Foursquare](https://www.storyspot.se/)
+
+Foursquare is another program that is very similar to our project. It is an app that lets its users check in on places they visited and lets them add short stories about their experience and also add pictures of the place if they want. The main difference may be that our project mostly conveys the nostalgic parts of a place and is more story oriented while foursquare makes travel recommendations on places according to relatively recent experiences.
+
+| Features                    | Us           | Foursquare
+| -----------                 | -----------         | ---------    
+| Location based stories      | :heavy_check_mark:  | :heavy_check_mark: 
+| Share with people           | :heavy_check_mark:  | :heavy_check_mark: 
+| Report inappropriate posts  | :heavy_check_mark:  | :heavy_check_mark: 
+| Admins can delete content   | :heavy_check_mark:  | :heavy_check_mark: 
+| Pictures                    | :heavy_check_mark:  | :heavy_check_mark:
+| Android, Web                | :heavy_check_mark:  | :heavy_check_mark: 
+| Recommendations             | :heavy_check_mark:  | :heavy_check_mark: 
+| Comments                    | :heavy_check_mark:  | :heavy_check_mark: 
+| Audio                       | :x:                 | :x:
+| iOS                         | :x:                 | :heavy_check_mark:  
+| Chatting                    | :x:                 | :x:
+| Filtering stories           | :heavy_check_mark:  | :heavy_check_mark:
+| Notifications               | :heavy_check_mark:  | :heavy_check_mark:
+  
+[Mustafa Emir Çolak](https://github.com/mecolak)
