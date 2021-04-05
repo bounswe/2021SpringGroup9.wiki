@@ -3,3 +3,5 @@
 2. How many total users are expected to be supported by our website or app? How many active users? Which age group are we targeting? ([Mert Alkan](https://github.com/bounswe/2021SpringGroup9/wiki/Mert-Alkan))
 
 3. Will al the content a user shares be visible yo everyone, or should there be private accounts to only share with friends or with selected people ([Zehranaz Canfes](https://github.com/bounswe/2021SpringGroup9/wiki/Zehranaz-Canfes))
+
+4. When a user wants to post a story, is it necessary for the user to be in that specific location to post her story, or not?([Ahmet Şentürk](https://github.com/bounswe/2021SpringGroup9/wiki/Ahmet-İbrahim-Şentürk))
