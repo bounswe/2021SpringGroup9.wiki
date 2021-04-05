@@ -27,3 +27,5 @@
 14. Will users be able to follow specific locations on the map to get notifications about the posts containing them? 
 
 15. Will users be able to invite other people to the app? 
+
+16. Will users be able to share music that is about a location (e.g. Beethoven at the Sydney Opera House)?
