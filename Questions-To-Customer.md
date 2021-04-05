@@ -20,6 +20,10 @@
 
 11. Will there be a dark mode in our application? Will it have multiple themes? 
 
-12. Can users tag other people to the posts?
+12. Will users be able to tag other people to the posts?
 
 13. Should the admins check the correctness of the info in the posts? If yes, how? 
+
+14. Will users be able to follow specific locations on the map to get notifications about the posts containing them? 
+
+15. Will users be able to invite other people to the app? 
