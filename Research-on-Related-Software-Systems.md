@@ -21,3 +21,26 @@ This app is very similar to our project. By using Storyspot you can share audio 
 | iOS                         | :x:                 | :heavy_check_mark:               
 
 [Zehranaz Canfes](https://github.com/zcanfes)
+
+
+## [StoryPlace](https://storyplace.com)
+
+StoryPlace is another alike project to ours. It aims for people to post stories about stores, places, cities, countries etc. But it also allows people to tell stories about themselves, their lives where they live. It also has a feature called Letter. You send a letter to a random person and receive a letter from another random person. Another feature of this app is the bookmarking option. You can bookmark a story. This app also has some features only for PRO(paid) accounts.
+
+| Features                    | Us           | StoryPlace
+| -----------                 | -----------         | ---------    
+| Location based stories      | :heavy_check_mark:  | :heavy_check_mark: 
+| Share with people           | :heavy_check_mark:  | :heavy_check_mark: 
+| Report inappropriate posts  | :heavy_check_mark:  | :heavy_check_mark: 
+| Admins can delete content   | :heavy_check_mark:  | :heavy_check_mark: 
+| Pictures                    | :heavy_check_mark:  | :heavy_check_mark:
+| Android, Web                | :heavy_check_mark:  | :heavy_check_mark: 
+| Recommendations             | :heavy_check_mark:  | :x:
+| Comments                    | :heavy_check_mark:  | :heavy_check_mark: 
+| Audio                       | :x:                 | :x: (Only for PRO accounts)
+| iOS                         | :x:                 | :heavy_check_mark:
+| Chatting                    | :x:                 | :heavy_check_mark:
+| Filtering stories           | :heavy_check_mark:  | :heavy_check_mark:
+| Notifications               | :heavy_check_mark:  | :heavy_check_mark:
+
+[Mert Alkan](https://github.com/mertlkn)
