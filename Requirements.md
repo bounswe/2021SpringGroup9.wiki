@@ -41,6 +41,9 @@
   * **1.1.2.8 Following Users**
   * **1.1.2.9 Chatting**
   * **1.1.2.10 User Profile Page**
+    * **1.1.2.10.1** Users shall be able to edit their bios and other information that is displayed.
+    * **1.1.2.10.2** Users shall have a feed to display their activities.
+    * **1.1.2.10.3** Users shall be able to choose whether the profile page will be accessible to other people and to which extent.
   * **1.1.2.11 Notification**
   * **1.1.2.12 Recommendation**
   * **1.1.2.13 Reporting**
