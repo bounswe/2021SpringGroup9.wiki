@@ -105,8 +105,10 @@
 </details>
 <details>
 <summary><b>2.3 Database<\b></summary>
+
 * **2.3.1** Users' data shall be stored in database.
 * **2.3.2** Users' activities shall be stored in database.
+
 </details>
 <details>
 <summary><b>2.4 Availability<\b></summary>
