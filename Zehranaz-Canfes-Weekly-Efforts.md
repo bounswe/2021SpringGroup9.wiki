@@ -52,4 +52,6 @@
     - **Duration**: 1 hour
     - **Type of Work**: Wiki Documentation and Research
 - **Task 6**: Find questions to ask to the customer. 
+- **Task 7**: Add glossary
+- **Task 8**: Read project descriptions and rate them. 
 </details>
