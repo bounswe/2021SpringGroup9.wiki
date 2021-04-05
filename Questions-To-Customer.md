@@ -17,3 +17,5 @@
 9. Shall users be able to sign up via Google, Facebook etc. accounts or just email? ([Zehranaz Canfes](https://github.com/bounswe/2021SpringGroup9/wiki/Zehranaz-Canfes))
 
 10. Can users share videos? If they can, will there be a video time limit? ([Ahmet Melih Aydoğdu](https://github.com/bounswe/2021SpringGroup9/wiki/Ahmet-Melih-Aydo%C4%9Fdu))
+
+11. Will there be a dark mode in our application? Will it have multiple themes? ([Ömer Barış Erkek](https://github.com/bounswe/2021SpringGroup9/wiki/%C3%96mer-Bar%C4%B1%C5%9F-Erkek))
