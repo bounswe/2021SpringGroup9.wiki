@@ -55,6 +55,8 @@
     * **1.1.2.10.3** Users shall be notified for an upcoming or a past event nearby including a contact. 
     * **1.1.2.10.4** Users shall be notified in the case that they are no too active on the app on a regular basis.
   * **1.1.2.11 Recommendation**
+    * **1.1.2.11.1** Users shall see more posts similar to the ones they’ve already liked before. 
+    * **1.1.2.11.2** Users shall see more posts from where they are currently located. 
   * **1.1.2.12 Reporting**
     * **1.1.2.12.1** Users shall be able to report users, posts, or comments that they seem inappropriate.
     * **1.1.2.12.2** Report of a content shall notify admins.
