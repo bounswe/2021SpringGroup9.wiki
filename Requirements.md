@@ -1,3 +1,11 @@
+## Glossary
+* **User:** The people who have signed up. 
+* **Admin:** The administrator of the project who evaulates the reported posts and who is responsible of management. 
+* **Guest:** The people visiting the app but not yet signed up.
+* **Sign up:** Creating an account via providing email, username, password to use the application not as a guest.
+* **Sign in:** Entering the application by providing the correct password and email. 
+* **Report:** Informing against a content that may be inappropriate to the admins to be evaluated and deleted if necessary. 
+
 ## 1. Functional Requirements
 
 <details>
