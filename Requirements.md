@@ -41,6 +41,8 @@
     * **1.1.2.7.2** Users should be able to reference other comments, posts, or users in their comments.
     * **1.1.2.7.3** Users shall be able to rate posts with 1 to 5 stars.
   * **1.1.2.8 Following Users**
+    * **1.1.2.8.1** Users shall be able to follow the users with public profiles.
+    * **1.1.2.8.2** Users shall be able to send follow requests to private profiles.
   * **1.1.2.9 Chatting**
   * **1.1.2.10 User Profile Page**
     * **1.1.2.10.1** Users shall be able to edit their bios and other information that is displayed.
