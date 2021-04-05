@@ -7,3 +7,5 @@
 4. When a user wants to post a story, is it necessary for the user to be in that specific location to post her story, or not?([Ahmet Şentürk](https://github.com/bounswe/2021SpringGroup9/wiki/Ahmet-İbrahim-Şentürk))
 
 5. Can users share their posts via other social platforms? ([Zehranaz Canfes](https://github.com/bounswe/2021SpringGroup9/wiki/Zehranaz-Canfes))
+
+6. Will users be able to chat with each other? ([Kadir Kalkan](https://github.com/bounswe/2021SpringGroup9/wiki/Kadir-Kalkan))
