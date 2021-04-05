@@ -15,3 +15,5 @@
 8. Will there be an "add to contacts" feature included in the app? If not how are we going to for example let the relatives of a user know of an event that the one is involved with? ([Melih Özcan](https://github.com/bounswe/2021SpringGroup9/wiki/Melih-%C3%96zcan))
 
 9. Shall users be able to sign up via Google, Facebook etc. accounts or just email? ([Zehranaz Canfes](https://github.com/bounswe/2021SpringGroup9/wiki/Zehranaz-Canfes))
+
+10. Can users share videos? If they can, will there be a video time limit? ([Ahmet Melih Aydoğdu](https://github.com/bounswe/2021SpringGroup9/wiki/Ahmet-Melih-Aydo%C4%9Fdu))
