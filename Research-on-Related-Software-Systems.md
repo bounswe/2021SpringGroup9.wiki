@@ -98,7 +98,7 @@ Google Maps is actually known for its map service and navigation service, howeve
 
 Snapchat is an app to share moments with friends. You can take photos and record videos. Then, you can write messages on top of videos and pictures. You can share those with your friends and different people. Posts appear on a map depends on where you share the post and you can view people's posts all around the world.
 
-| Features                    | Us           | Google Maps
+| Features                    | Us           | Snapchat
 | -----------                 | -----------         | ---------    
 | Location based stories      | :heavy_check_mark:  | :heavy_check_mark:              
 | Share with people           | :heavy_check_mark:  | :heavy_check_mark: 
