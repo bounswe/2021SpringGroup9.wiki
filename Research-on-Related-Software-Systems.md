@@ -137,3 +137,24 @@ You are probably familiar with Instagram as it is one of the most popular social
              
 
 [Melih Özcan](https://github.com/melihozcan1)
+
+## [History of English Places](https://play.google.com/store/apps/details?id=com.victoriacountyhistory&hl=en&gl=US)
+History of English Places is an app to discover history of different locations in England. The user can choose a location(village, city, etc.) from the map and see a historical definition of that location. The user is also able to share, bookmark and report the content. For free users, the app does not provide much information. Subscripted users may see detailed information about a place. The app tracks the location of the user and presents information about the nearest 10 places. Searching for a place is also supported in the app. The app is not crowdsourced and far from being social, but the idea of location-based information is similar to our project.
+
+| Features                    | Us           | History of English Places
+| -----------                 | -----------         | ---------    
+| Location based stories      | :heavy_check_mark:  | :heavy_check_mark: 
+| Share with people           | :heavy_check_mark:  | :heavy_check_mark: 
+| Report inappropriate posts  | :heavy_check_mark:  | :heavy_check_mark: 
+| Admins can delete content   | :heavy_check_mark:  | :heavy_check_mark: 
+| Pictures                    | :heavy_check_mark:  | :heavy_check_mark:
+| Android, Web                | :heavy_check_mark:  | :x: (no web) 
+| Recommendations             | :heavy_check_mark:  | :heavy_check_mark: 
+| Comments                    | :heavy_check_mark:  | :x: 
+| Audio                       | :x:                 | :x:
+| iOS                         | :x:                 | :heavy_check_mark:  
+| Chatting                    | :x:                 | :x: 
+| Filtering stories           | :heavy_check_mark:  | :heavy_check_mark:
+| Notifications               | :heavy_check_mark:  | :x:
+
+ [Niyazi Ülke](https://github.com/niyaziulke)
