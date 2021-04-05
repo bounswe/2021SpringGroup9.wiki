@@ -13,6 +13,7 @@
 ### Project
 * [Project Selection](https://github.com/bounswe/2021SpringGroup9/wiki/CMPE352-&-CMPE451-Project-Selection)
 * [Requirements](https://github.com/bounswe/2021SpringGroup9/wiki/Requirements)
+* [Questions to Customer](https://github.com/bounswe/2021SpringGroup9/wiki/Questions-For-Customer)
 ### Meeting Reports
 * [Meeting Report 1](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-1-Report-26.03.2021)
 * [Meeting Report 2](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-2-Report-01.04.2021)
