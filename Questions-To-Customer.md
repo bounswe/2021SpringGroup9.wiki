@@ -12,4 +12,4 @@
 
 7. Which personal data of users must be collected compulsorily? ([Niyazi Ülke](https://github.com/bounswe/2021SpringGroup9/wiki/Niyazi-%C3%9Clke))
 
-8. Will there be an "add to contacts" feature included in the app? If not how are we going to for example let the relatives of a user know of an event that the one is involved with? ([Melih Özcan](https://github.com/bounswe/2021SpringGroup9/wiki/Melih-%C3%96zcan)
+8. Will there be an "add to contacts" feature included in the app? If not how are we going to for example let the relatives of a user know of an event that the one is involved with? ([Melih Özcan](https://github.com/bounswe/2021SpringGroup9/wiki/Melih-%C3%96zcan))
