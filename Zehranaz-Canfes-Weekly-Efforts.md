@@ -49,9 +49,11 @@
     - **Duration**: 5 minutes
     - **Type of Work**: Wiki Documentation
 - **Task 5**: Find similar products to our project. I have found various software but the most similar one is [Storyspot](https://www.storyspot.se/). My comments can be found in [Related Software Systems](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-Related-Software-Systems/_history).
-    - **Duration**: 1 hour
+    - **Duration**: 1.5 hours
     - **Type of Work**: Wiki Documentation and Research
-- **Task 6**: Find questions to ask to the customer. 
+- **Task 6**: Find questions to ask to the customer. I have done research about questions to ask to the customer. 
+    - **Duration**: 1.5 hours
+    - **Type of Work**: Wiki Documentation and Research
 - **Task 7**: Add glossary
 - **Task 8**: Read project descriptions and rate them. 
 </details>
