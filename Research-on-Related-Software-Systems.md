@@ -48,3 +48,26 @@ StoryPlace is another alike project to ours. It aims for people to post stories 
 | Notifications               | :heavy_check_mark:  | :heavy_check_mark:
 
 [Mert Alkan](https://github.com/mertlkn)
+
+## [HearHere](https://hearhere.com/)
+
+HearHere is a great app to listen and the learn the history, culture etc. of a places that one visits. Users can easily find the stories that near them from its map, application also sends notifications when a story is founded next to user’s location. 
+Although it does not allow users to post stories, the UI of the app might be insightful for our project. 
+
+| Features                    | Us           | HearHere
+| -----------                 | -----------         | ---------    
+| Location based stories      | :heavy_check_mark:  | :heavy_check_mark: 
+| Share with people           | :heavy_check_mark:  | :heavy_check_mark: 
+| Report inappropriate posts  | :heavy_check_mark:  | :x: 
+| Admins can delete content   | :heavy_check_mark:  | :heavy_check_mark: 
+| Pictures                    | :heavy_check_mark:  | :heavy_check_mark:
+| Android, Web                | :heavy_check_mark:  | :x: (Only Web) 
+| Recommendations             | :heavy_check_mark:  | :x:
+| Comments                    | :heavy_check_mark:  | :x: (Only likes)
+| Audio                       | :x:                 | :heavy_check_mark:
+| iOS                         | :x:                 | :heavy_check_mark:  
+| Chatting                    | :x:                 | :x:
+| Filtering stories           | :heavy_check_mark:  | :heavy_check_mark:
+| Notifications               | :heavy_check_mark:  | :heavy_check_mark:
+
+[Ahmet Şentürk](https://github.com/ahmetsenturk)
