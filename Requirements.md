@@ -64,7 +64,11 @@
 <summary><b>1.2 System Requirements<\b></summary>
 
 * **1.2.1 Sign Up**
+  * **1.2.1.1** Guests should be able to sign up via Google or Facebook accounts.
+  * **1.2.1.2** Users shall verify their email addresses after signing up.
 * **1.2.2 Sign In**
+  * **1.2.2.1** Users should be able to sign in via Google or Facebook accounts.
+  * **1.2.2.2** There shall be a "Remember Me" option to save login information in local.
 * **1.2.3 Performance**
   * **1.2.3.1 Response Time**
     * **1.2.3.1.1** Response time shall be short enough not to harm interactivity. Exact limits will be determined.
@@ -101,6 +105,8 @@
 </details>
 <details>
 <summary><b>2.3 Database<\b></summary>
+* **2.3.1** Users' data shall be stored in database.
+* **2.3.2** Users' activities shall be stored in database.
 </details>
 <details>
 <summary><b>2.4 Availability<\b></summary>
