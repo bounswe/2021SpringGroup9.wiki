@@ -11,3 +11,5 @@
 6. Will users be able to chat with each other? ([Kadir Kalkan](https://github.com/bounswe/2021SpringGroup9/wiki/Kadir-Kalkan))
 
 7. Which personal data of users must be collected compulsorily? ([Niyazi Ülke](https://github.com/bounswe/2021SpringGroup9/wiki/Niyazi-%C3%9Clke))
+
+8. Will a "add contacts" feature be supported? ([Melih Özcan](https://github.com/bounswe/2021SpringGroup9/wiki/Niyazi-%C3%9Clke))
