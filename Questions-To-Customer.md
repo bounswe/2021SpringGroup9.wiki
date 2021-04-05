@@ -20,6 +20,6 @@
 
 11. Will there be a dark mode in our application? Will it have multiple themes? 
 
-12. Can users other people to the posts?
+12. Can users tag other people to the posts?
 
 13. Should the admins check the correctness of the info in the posts? If yes, how? 
