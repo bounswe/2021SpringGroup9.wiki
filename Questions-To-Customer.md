@@ -36,4 +36,4 @@
 
 19. What do you mean by tagging stories with _freeform content_ as well as with _semantic resources_?
 
-20. Should there be descriptions about places (e.g. History of Machu Picchu)? If so, where should we extract the information about the places? 
+20. Should there be descriptions about places (e.g. History of Machu Picchu)? If so, from where should we extract the information about the places? 
