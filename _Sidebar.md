@@ -15,9 +15,9 @@
 * [Requirements](https://github.com/bounswe/2021SpringGroup9/wiki/Requirements)
 * [Questions to Customer](https://github.com/bounswe/2021SpringGroup9/wiki/Questions-For-Customer)
 ### Meeting Reports
-* [Meeting Report 1](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-1-Report-26.03.2021)
-* [Meeting Report 2](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-2-Report-01.04.2021)
-* [Meeting Report 3](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-3-Report-04.04.2021)
+* [Meeting 1 (26.03.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-1-Report-26.03.2021)
+* [Meeting 2 (01.04.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-2-Report-01.04.2021)
+* [Meeting 3 (04.04.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-3-Report-04.04.2021)
 ### Communication
 * [Communication Plan](https://github.com/bounswe/2021SpringGroup9/wiki/Communication-Plan)
 ### Research
