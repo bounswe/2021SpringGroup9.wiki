@@ -28,7 +28,7 @@
 
 15. Will users be able to **invite other people** to the app? 
 
-16. Will users be able to **share music** that is about a location (e.g. Beethoven at the Sydney Opera House)?
+16. Will users be able to **share music** that is about a location (e.g. Beethoven at the Beethoven-Haus Bonn)?
 
 17. What do you mean by tagging stories with _**freeform content**_ as well as with _**semantic resources**_?
 
