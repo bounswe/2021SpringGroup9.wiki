@@ -43,3 +43,5 @@
 22. What kind of stories we aim users to share?  
 
 23. Should users be able to share stories about any location, or should locations be predefined? If the locations will be predefined, how should we determine the locations?
+
+24. Will there be labels for posts to differentiate their topics so that users can filter accordingly?
