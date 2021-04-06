@@ -13,17 +13,14 @@
 
 * **1.1.1 User Types**
   * **1.1.1.1 User**
-    * **1.1.1.1.1** User type represents the people who have signed up.
-    * **1.1.1.1.2** Users should be able to fill their profile page with their information.
-    * **1.1.1.1.3** Users should be able to post events, comment on events and rate them.
+    * **1.1.1.1.1** Users should be able to fill their profile page with their information.
+    * **1.1.1.1.2** Users should be able to post events, comment on events and rate them.
   * **1.1.1.2 Admin**
-    * **1.1.1.2.1** Admin type represents the administrator of the project.
-    * **1.1.1.2.2** Admins should be able to check on posts and users.
-    * **1.1.1.2.3** Admins should revise reports of inappropriate content.
+    * **1.1.1.2.1** Admins should be able to check on posts and users.
+    * **1.1.1.2.2** Admins should revise reports of inappropriate content.
   * **1.1.1.3 Guest**
-    * **1.1.1.3.1** Guest type is for who are visiting the app but not yet signed up.
-    * **1.1.1.3.2** Guests should review the main page and shall be asked to sign up for posting, commenting (things that users can do) etc.
-    * **1.1.1.3.3** Guests should be able to sign up easily with their information.
+    * **1.1.1.3.1** Guests should review the main page and shall be asked to sign up for posting, commenting (things that users can do) etc.
+    * **1.1.1.3.2** Guests should be able to sign up easily with their information.
 * **1.1.2 User Interactions**
   * **1.1.2.1 Sign Up** 
     * **1.1.2.1.1** Guests shall be able to sign up as a user via providing their name, surname and e-mail address, and choosing a username and password. 
