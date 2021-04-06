@@ -60,12 +60,20 @@
     - **Duration**: 1.5 hours
     - **Type of Work**: Wiki Documentation and Research
 
-7. **Task**: Find questions to ask to the customer. I have done research about questions to ask to the customer. 
+7. **Task**: Find questions to ask to the customer. I have done research about questions to ask to the customer. The links can be found in [Links for Research](#Links-for-Research). 
     - **Duration**: 1.5 hours
     - **Type of Work**: Wiki Documentation and Research
 
 8. **Task**: Add glossary
     - **Duration**: 15 minutes
     - **Type of Work**: Wiki Documentation
+
+### Links for Research
+
+* https://www.kumulos.com/2015/12/17/20-questions-to-ask-your-client-before-you-build-their-mobile-app/
+* https://www.synotive.com/blog/software-development-client-questionnaire
+* https://dashdevs.com/blog/questions-you-should-ask-while-developing-a-software-product/
+* https://spin.atomicobject.com/2020/01/24/new-software-project-questions/
+
 
 </details>
