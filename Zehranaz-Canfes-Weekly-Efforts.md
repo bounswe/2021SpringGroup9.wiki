@@ -56,24 +56,30 @@
     - **Duration**: 5 minutes
     - **Type of Work**: Wiki Documentation
 
-6. **Task**: Find similar products to our project ([Issue #28](https://github.com/bounswe/2021SpringGroup9/issues/28)). I have found various software but the most similar one is [Storyspot](https://www.storyspot.se/). My comments can be found in [Related Software Systems](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-Related-Software-Systems/_history).
+6. **Task**: Find similar products to our project ([Issue #28](https://github.com/bounswe/2021SpringGroup9/issues/28)). I have found various software but the most similar one is [Storyspot](https://www.storyspot.se/). My comments can be found in [Related Software Systems](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-Related-Software-Systems).
     - **Duration**: 1.5 hours
     - **Type of Work**: Wiki Documentation and Research
 
-7. **Task**: Find questions to ask to the customer ([Issue #29](https://github.com/bounswe/2021SpringGroup9/issues/29)). I have done research about questions to ask to the customer. The links can be found in [Links for Research](#Links-for-Research). 
+7. **Task**: Find questions to ask to the customer ([Issue #29](https://github.com/bounswe/2021SpringGroup9/issues/29)). I have done research about questions to ask to the customer. The links can be found in [Links for Research](#Links-for-Research-for-Questions-to-Customer). 
     - **Duration**: 1.5 hours
     - **Type of Work**: Wiki Documentation and Research
 
-8. **Task**: Add glossary
+8. **Task**: Add glossary to [Requirements](https://github.com/bounswe/2021SpringGroup9/wiki/Requirements). 
     - **Duration**: 15 minutes
     - **Type of Work**: Wiki Documentation
 
-### Links for Research
+### Links for Research for Questions to Customer
 
 * https://www.kumulos.com/2015/12/17/20-questions-to-ask-your-client-before-you-build-their-mobile-app/
 * https://www.synotive.com/blog/software-development-client-questionnaire
 * https://dashdevs.com/blog/questions-you-should-ask-while-developing-a-software-product/
 * https://spin.atomicobject.com/2020/01/24/new-software-project-questions/
 
+### Wiki Pages that I edited
+* [Requirements](https://github.com/bounswe/2021SpringGroup9/wiki/Requirements)
+* [Related Software Systems](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-Related-Software-Systems)
+* [Meeting Notes 3](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-3-Report-04.04.2021)
+* [Project Selection](https://github.com/bounswe/2021SpringGroup9/wiki/CMPE352-&-CMPE451-Project-Selection)
+* [Questions to Customer](https://github.com/bounswe/2021SpringGroup9/wiki/Questions-To-Customer)
 
 </details>
