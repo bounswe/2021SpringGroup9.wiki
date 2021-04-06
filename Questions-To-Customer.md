@@ -2,7 +2,7 @@
 
 2. How many **total users** are expected to be supported by our website or app? How many active users? Which **age** group are we targeting? 
 
-3. Will all the content a user shares be visible to everyone, or should there be **private accounts**to only share with friends or with selected people? 
+3. Will all the content a user shares be visible to everyone, or should there be **private accounts** to only share with friends or with selected people? 
 
 4. When a user wants to post a story, is it necessary for the user to **be in that specific location** to post her story, or not?
 
@@ -16,7 +16,7 @@
 
 9. Shall users be able to **sign up** via Google, Facebook etc. accounts or just email? 
 
-10. Can users share videos? If they can, will there be a video time limit? 
+10. Can users **share videos**? If they can, will there be a video time limit? 
 
 11. Will there be a dark mode in our application? Will it have **multiple themes**? 
 
