@@ -32,10 +32,8 @@
 
 17. Which Android or Web Browser versions should the application support? 
 
-18. Will there be ads in the application? 
+18. What do you mean by tagging stories with _freeform content_ as well as with _semantic resources_?
 
-19. What do you mean by tagging stories with _freeform content_ as well as with _semantic resources_?
+19. Should there be descriptions about places (e.g. History of Machu Picchu)? If so, from where should we extract the information about the places? 
 
-20. Should there be descriptions about places (e.g. History of Machu Picchu)? If so, from where should we extract the information about the places? 
-
-21. Will users be able to form public or private groups?
+20. Will users be able to form public or private groups?
