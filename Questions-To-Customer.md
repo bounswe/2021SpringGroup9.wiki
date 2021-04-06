@@ -30,18 +30,16 @@
 
 16. Will users be able to **share music** that is about a location (e.g. Beethoven at the Sydney Opera House)?
 
-17. Which **Android or Web Browser versions** should the application support? 
+17. What do you mean by tagging stories with _**freeform content**_ as well as with _**semantic resources**_?
 
-18. What do you mean by tagging stories with _**freeform content**_ as well as with _**semantic resources**_?
+18. Should there be **descriptions about places** (e.g. History of Machu Picchu)? If so, from where should we extract the information about the places? 
 
-19. Should there be **descriptions about places** (e.g. History of Machu Picchu)? If so, from where should we extract the information about the places? 
+19. Will users be able to form **public or private groups**?
 
-20. Will users be able to form **public or private groups**?
+20. Should users be able to give **feedback** about the application? How?
 
-21. Should users be able to give **feedback** about the application? How?
+21. What **kind of stories** we aim users to share?  
 
-22. What **kind of stories** we aim users to share?  
+22. Should users be able to share stories about any location, or should **locations be predefined**? If the locations will be predefined, how should we determine the locations?
 
-23. Should users be able to share stories about any location, or should **locations be predefined**? If the locations will be predefined, how should we determine the locations?
-
-24. Will there be **labels** for posts to differentiate their topics so that users can filter accordingly?
+23. Will there be **labels** for posts to differentiate their topics so that users can filter accordingly?
