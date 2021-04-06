@@ -36,24 +36,36 @@
     - **Duration**: 2.5 hours  
     - **Type of Work**: Weekly Meeting
 
-1. **Task**: Creating issues for my tasks and for the team: [Issue #28](https://github.com/bounswe/2021SpringGroup9/issues/28), [Issue #29](https://github.com/bounswe/2021SpringGroup9/issues/29), [Issue #32](https://github.com/bounswe/2021SpringGroup9/issues/32)
+1. **Task**: Read project descriptions and rate them. 
+    - **Duration**: 30 minutes
+    - **Type of Work**: Research
+
+2. **Task**: Creating issues for my tasks and for the team: [Issue #28](https://github.com/bounswe/2021SpringGroup9/issues/28), [Issue #29](https://github.com/bounswe/2021SpringGroup9/issues/29), [Issue #32](https://github.com/bounswe/2021SpringGroup9/issues/32)
     - **Duration**: 5 minutes  
     - **Type of Work**: Issues
-2. **Task**: [Creating **"Guest Entry"**, **"Creating Posts"**, **"Security"** section of the requirements](https://github.com/bounswe/2021SpringGroup9/issues/32). The requirements page can be accessed [here](https://github.com/bounswe/2021SpringGroup9/wiki/Requirements). I have researched info about security and passwords ([here](https://blog.devolutions.net/2018/02/top-10-password-policies-and-best-practices-for-system-administrators)).
+
+3. **Task**: [Creating **"Guest Entry"**, **"Creating Posts"**, **"Security"** section of the requirements](https://github.com/bounswe/2021SpringGroup9/issues/32). The requirements page can be accessed [here](https://github.com/bounswe/2021SpringGroup9/wiki/Requirements). I have researched info about security and passwords ([here](https://blog.devolutions.net/2018/02/top-10-password-policies-and-best-practices-for-system-administrators)).
     - **Duration**: 2 hours
     - **Type of Work**: Wiki Documentation
-3. **Task**: Taking notes for the second meeting this week. The meeting notes can be found [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-3-Report-04.04.2021).
+
+4. **Task**: Taking notes for the second meeting this week. The meeting notes can be found [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-3-Report-04.04.2021).
     - **Duration**: 30 minutes
     - **Type of Work**: Wiki Documentation
-4. **Task**: Creating [Related Software Systems](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-Related-Software-Systems/_history) page on wiki. 
+
+5. **Task**: Creating [Related Software Systems](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-Related-Software-Systems/_history) page on wiki. 
     - **Duration**: 5 minutes
     - **Type of Work**: Wiki Documentation
-5. **Task**: Find similar products to our project. I have found various software but the most similar one is [Storyspot](https://www.storyspot.se/). My comments can be found in [Related Software Systems](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-Related-Software-Systems/_history).
+
+6. **Task**: Find similar products to our project. I have found various software but the most similar one is [Storyspot](https://www.storyspot.se/). My comments can be found in [Related Software Systems](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-Related-Software-Systems/_history).
     - **Duration**: 1.5 hours
     - **Type of Work**: Wiki Documentation and Research
-6. **Task**: Find questions to ask to the customer. I have done research about questions to ask to the customer. 
+
+7. **Task**: Find questions to ask to the customer. I have done research about questions to ask to the customer. 
     - **Duration**: 1.5 hours
     - **Type of Work**: Wiki Documentation and Research
-7. **Task**: Add glossary
-8. **Task**: Read project descriptions and rate them. 
+
+8. **Task**: Add glossary
+    - **Duration**: 15 minutes
+    - **Type of Work**: Wiki Documentation
+
 </details>
