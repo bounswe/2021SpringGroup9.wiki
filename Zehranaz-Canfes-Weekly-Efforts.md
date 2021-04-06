@@ -1,29 +1,29 @@
 <details> 
 <summary> <b> Week 1 (23.03.2021 - 30.03.2021) </b></summary>
 
-- **Meeting**: At the meeting, we put our total tasks in order and decided which of them are the most important ones and which of them are not that urgent. After that, we decided who will do which task. 
+* **Meeting**: At the meeting, we put our total tasks in order and decided which of them are the most important ones and which of them are not that urgent. After that, we decided who will do which task. 
     - **Duration**: 1 hour  
     - **Type of Work**: Weekly Meeting
 
-- **Task 1**: Comparison between Slack and Discord to help the group decide on which to use.  [[Issue #14](https://github.com/bounswe/2021SpringGroup9/issues/14)]. I found a lot of resources and made a wide comparison, shared it with the group under GitHub discussions: (https://github.com/bounswe/2021SpringGroup9/discussions/17)
+1.  **Task**: Comparison between Slack and Discord to help the group decide on which to use.  [[Issue #14](https://github.com/bounswe/2021SpringGroup9/issues/14)]. I found a lot of resources and made a wide comparison, shared it with the group under GitHub discussions: (https://github.com/bounswe/2021SpringGroup9/discussions/17)
     - **Duration:** 1 hour
     - **Type of Work**: Research
-- **Task 2**: Customize the issues' labels and create issues for the group by looking at everyone's task assignments for the week. I have created the following issues for my group and myself:
+2. **Task**: Customize the issues' labels and create issues for the group by looking at everyone's task assignments for the week. I have created the following issues for my group and myself:
     [Issue #12](https://github.com/bounswe/2021SpringGroup9/issues/12), [Issue #15](https://github.com/bounswe/2021SpringGroup9/issues/15), [Issue #11](https://github.com/bounswe/2021SpringGroup9/issues/11), [Issue #10](https://github.com/bounswe/2021SpringGroup9/issues/10), [Issue #9](https://github.com/bounswe/2021SpringGroup9/issues/9), [Issue #8](https://github.com/bounswe/2021SpringGroup9/issues/8), [Issue #7](https://github.com/bounswe/2021SpringGroup9/issues/7), [Issue #6](https://github.com/bounswe/2021SpringGroup9/issues/6), [Issue #5](https://github.com/bounswe/2021SpringGroup9/issues/5), [Issue #4](https://github.com/bounswe/2021SpringGroup9/issues/4), [Issue #3](https://github.com/bounswe/2021SpringGroup9/issues/3), [Issue #2](https://github.com/bounswe/2021SpringGroup9/issues/2), [Issue #1](https://github.com/bounswe/2021SpringGroup9/issues/1)
 
     I have also researched other GitHub repositories to see what kind of labels they have used. There are now 20 labels in our repository: https://github.com/bounswe/2021SpringGroup9/labels
     - **Duration**: 1 hour
     - **Type of Work**: Edit repository and research
-- **Task 3**: Create a personal wiki page. [[Issue #11]((https://github.com/bounswe/2021SpringGroup9/issues/11))]. [My Personal Wiki Page](https://github.com/bounswe/2021SpringGroup9/wiki/Zehranaz-Canfes). 
+3. **Task**: Create a personal wiki page. [[Issue #11]((https://github.com/bounswe/2021SpringGroup9/issues/11))]. [My Personal Wiki Page](https://github.com/bounswe/2021SpringGroup9/wiki/Zehranaz-Canfes). 
     - **Duration**: 30 minutes. 
     - **Type of Work**: Wiki Documentation
-- **Task 4**: Check the meeting report and give feedbacks about it to Niyazi. [[Issue #13](https://github.com/bounswe/2021SpringGroup9/issues/13)]. 
+4. **Task**: Check the meeting report and give feedbacks about it to Niyazi. [[Issue #13](https://github.com/bounswe/2021SpringGroup9/issues/13)]. 
     - **Duration**: 10 minutes. 
     - **Type of Work**: Discussion
-- **Task 5**: Research about Git and create a research page for Git on wiki: [Research About Git](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-Git). I have watched [Git For Ages 4 And Up](https://www.youtube.com/watch?v=1ffBJ4sVUb4&t=3937s) on Youtube and written the most important commands to wiki. The 3D modelling approach for explaining git was very useful for me and helped me understand git better. 
+5. **Task**: Research about Git and create a research page for Git on wiki: [Research About Git](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-Git). I have watched [Git For Ages 4 And Up](https://www.youtube.com/watch?v=1ffBJ4sVUb4&t=3937s) on Youtube and written the most important commands to wiki. The 3D modelling approach for explaining git was very useful for me and helped me understand git better. 
     - **Duration**: 2 hours
     - **Type of Work**: Research
-- **Task 6**: Research about different GitHub pages. [[Issue #12](https://github.com/bounswe/2021SpringGroup9/issues/12)] I have found [The 10 GitHub repos new developers mention the most](https://www.freecodecamp.org/news/the-10-github-repos-people-mention-the-most-in-freecodecamps-main-chat-room-189750600fa4/) and chosen [Awesome Python](https://github.com/vinta/awesome-python) as my favorite repository: [GitHub Repository Research](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-GitHub-Repositories).
+6. **Task**: Research about different GitHub pages. [[Issue #12](https://github.com/bounswe/2021SpringGroup9/issues/12)] I have found [The 10 GitHub repos new developers mention the most](https://www.freecodecamp.org/news/the-10-github-repos-people-mention-the-most-in-freecodecamps-main-chat-room-189750600fa4/) and chosen [Awesome Python](https://github.com/vinta/awesome-python) as my favorite repository: [GitHub Repository Research](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-GitHub-Repositories).
     - **Duration**: 1 hour
     - **Type of Work**: Research
 
@@ -36,24 +36,24 @@
     - **Duration**: 2.5 hours  
     - **Type of Work**: Weekly Meeting
 
-- **Task 1**: Creating issues for my tasks and for the team: [Issue #28](https://github.com/bounswe/2021SpringGroup9/issues/28), [Issue #29](https://github.com/bounswe/2021SpringGroup9/issues/29), [Issue #32](https://github.com/bounswe/2021SpringGroup9/issues/32)
+1. **Task**: Creating issues for my tasks and for the team: [Issue #28](https://github.com/bounswe/2021SpringGroup9/issues/28), [Issue #29](https://github.com/bounswe/2021SpringGroup9/issues/29), [Issue #32](https://github.com/bounswe/2021SpringGroup9/issues/32)
     - **Duration**: 5 minutes  
     - **Type of Work**: Issues
-- **Task 2**: [Creating **"Guest Entry"**, **"Creating Posts"**, **"Security"** section of the requirements](https://github.com/bounswe/2021SpringGroup9/issues/32). The requirements page can be accessed [here](https://github.com/bounswe/2021SpringGroup9/wiki/Requirements). I have researched info about security and passwords ([here](https://blog.devolutions.net/2018/02/top-10-password-policies-and-best-practices-for-system-administrators)).
+2. **Task**: [Creating **"Guest Entry"**, **"Creating Posts"**, **"Security"** section of the requirements](https://github.com/bounswe/2021SpringGroup9/issues/32). The requirements page can be accessed [here](https://github.com/bounswe/2021SpringGroup9/wiki/Requirements). I have researched info about security and passwords ([here](https://blog.devolutions.net/2018/02/top-10-password-policies-and-best-practices-for-system-administrators)).
     - **Duration**: 2 hours
     - **Type of Work**: Wiki Documentation
-- **Task 3**: Taking notes for the second meeting this week. The meeting notes can be found [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-3-Report-04.04.2021).
+3. **Task**: Taking notes for the second meeting this week. The meeting notes can be found [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-3-Report-04.04.2021).
     - **Duration**: 30 minutes
     - **Type of Work**: Wiki Documentation
-- **Task 4**: Creating [Related Software Systems](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-Related-Software-Systems/_history) page on wiki. 
+4. **Task**: Creating [Related Software Systems](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-Related-Software-Systems/_history) page on wiki. 
     - **Duration**: 5 minutes
     - **Type of Work**: Wiki Documentation
-- **Task 5**: Find similar products to our project. I have found various software but the most similar one is [Storyspot](https://www.storyspot.se/). My comments can be found in [Related Software Systems](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-Related-Software-Systems/_history).
+5. **Task**: Find similar products to our project. I have found various software but the most similar one is [Storyspot](https://www.storyspot.se/). My comments can be found in [Related Software Systems](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-Related-Software-Systems/_history).
     - **Duration**: 1.5 hours
     - **Type of Work**: Wiki Documentation and Research
-- **Task 6**: Find questions to ask to the customer. I have done research about questions to ask to the customer. 
+6. **Task**: Find questions to ask to the customer. I have done research about questions to ask to the customer. 
     - **Duration**: 1.5 hours
     - **Type of Work**: Wiki Documentation and Research
-- **Task 7**: Add glossary
-- **Task 8**: Read project descriptions and rate them. 
+7. **Task**: Add glossary
+8. **Task**: Read project descriptions and rate them. 
 </details>
