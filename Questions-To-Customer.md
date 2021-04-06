@@ -38,7 +38,7 @@
 
 20. Will users be able to form **public or private groups**?
 
-21. Should users be able to give feedback about the application? How?
+21. Should users be able to give **feedback** about the application? How?
 
 22. What **kind of stories** we aim users to share?  
 
