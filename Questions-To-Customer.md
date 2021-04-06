@@ -37,3 +37,9 @@
 19. Should there be descriptions about places (e.g. History of Machu Picchu)? If so, from where should we extract the information about the places? 
 
 20. Will users be able to form public or private groups?
+
+21. Should users be able to give feedback about the application? How?
+
+22. What kind of stories we aim users to share?  
+
+23. Should users be able to share stories about any location, or should locations be predefined? If the locations will be predefined, how should we determine the locations?
