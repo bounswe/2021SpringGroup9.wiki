@@ -30,7 +30,7 @@
 </details>
 
 <details> 
-<summary> <b> Week 2 (30.03.2021 - 08.04.2021) <\b></summary>
+<summary> <b> Week 2 (30.03.2021 - 06.04.2021) <\b></summary>
 
 - **Meeting**: We had two meetings this week. In the first we decided on the requirements generally and in the second we decided on the details. We have distributed the tasks. 
     - **Duration**: 2.5 hours  
