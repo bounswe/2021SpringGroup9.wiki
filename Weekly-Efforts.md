@@ -8,4 +8,4 @@
 * Kadir Kalkan
 * [Melih Özcan](https://github.com/bounswe/2021SpringGroup9/wiki/Melih-%C3%96zcan-Weekly-Efforts)
 * [Ahmet İbrahim Şentürk](https://github.com/bounswe/2021SpringGroup9/wiki/Ahmet-%C5%9Eent%C3%BCrk-Weekly-Efforts)
-* Niyazi Ülke
+* [Niyazi Ülke](https://github.com/bounswe/2021SpringGroup9/wiki/Niyazi-%C3%9Clke-Weekly-Efforts)
