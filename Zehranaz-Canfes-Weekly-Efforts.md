@@ -37,7 +37,7 @@
     - **Type of Work**: Weekly Meeting
 
 1. **Task**: Read project descriptions and rate them ([Issue #18](https://github.com/bounswe/2021SpringGroup9/issues/18)). 
-    - **Duration**: 30 minutes
+    - **Duration**: 45 minutes
     - **Type of Work**: Research
 
 2. **Task**: Creating issues for my tasks and for the team: [Issue #28](https://github.com/bounswe/2021SpringGroup9/issues/28), [Issue #29](https://github.com/bounswe/2021SpringGroup9/issues/29), [Issue #32](https://github.com/bounswe/2021SpringGroup9/issues/32)
@@ -49,7 +49,7 @@
     - **Type of Work**: Wiki Documentation
 
 4. **Task**: Taking notes for the second meeting this week. The meeting notes can be found [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-3-Report-04.04.2021).
-    - **Duration**: 30 minutes
+    - **Duration**: 45 minutes
     - **Type of Work**: Wiki Documentation
 
 5. **Task**: Creating [Related Software Systems](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-Related-Software-Systems/_history) page on wiki. 
