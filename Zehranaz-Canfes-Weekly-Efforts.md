@@ -87,6 +87,10 @@
 <details> 
 <summary> <b> Week 1 (06.04.2021 - 13.04.2021) </b></summary>
 
-1. **Task**:
+* **Meeting**: Discussed the questions to ask the customer and edited some parts of the Requirements. 
+
+1. **Task**: Change "Creating Posts" to add "adding dates to posts" in Requirements. 
+    - **Duration**: 1 hour
+    - **Type of Work**: Wiki Documentation
 
 </details>
