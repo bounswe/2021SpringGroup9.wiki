@@ -76,13 +76,7 @@
 * **1.2.2 Sign In**
   * **1.2.2.1** Users should be able to sign in via Google or Facebook accounts.
   * **1.2.2.2** There shall be a "Remember Me" option to save login information in local.
-* **1.2.3 Performance**
-  * **1.2.3.1 Response Time**
-    * **1.2.3.1.1** Response time shall be short enough not to harm interactivity. Exact limits will be determined.
-    * **1.2.3.1.2** Reducing the response time for users(1.1.1.1) should be prioritized over others.
-  * **1.2.3.2 Maintenance**
-    * **1.2.3.2.1** Users shall be informed about content and time of the maintenance as early as possible.
-    * **1.2.3.2.2** Measures shall be taken to shorten the downtime as much as possible.
+
 </details>
 
 ## 2. Non-Functional Requirements
@@ -124,5 +118,15 @@
   * **2.4.1.1** Known web browsers should support the web site.
 * **2.4.2** There should be a android-based mobile app for the project.
   * **2.4.2.1** Newer than Android x.x.x should support the mobile app.
+</details>
+<details>
+<summary><b>2.5 Performance<\b></summary>
+
+* **2.5.1 Response Time**
+    * **2.5.1.1** Response time shall be short enough not to harm interactivity. Exact limits will be determined.
+    * **2.5.1.2** Reducing the response time for users(1.1.1.1) should be prioritized over others. 
+* **2.5.2 Maintenance**
+    * **2.5.2.1** Users shall be informed about content and time of the maintenance as early as possible.
+    * **2.5.2.2** Measures shall be taken to shorten the downtime as much as possible.
 
 </details>
