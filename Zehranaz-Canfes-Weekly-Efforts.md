@@ -85,7 +85,7 @@
 </details>
 
 <details> 
-<summary> <b> Week 1 (06.04.2021 - 13.04.2021) </b></summary>
+<summary> <b> Week 3 (06.04.2021 - 13.04.2021) </b></summary>
 
 * **Meeting**: Discussed the questions to ask the customer and edited some parts of the Requirements. 
 
