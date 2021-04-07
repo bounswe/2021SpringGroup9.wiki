@@ -83,3 +83,10 @@
 * [Questions to Customer](https://github.com/bounswe/2021SpringGroup9/wiki/Questions-To-Customer)
 
 </details>
+
+<details> 
+<summary> <b> Week 1 (06.04.2021 - 13.04.2021) </b></summary>
+
+1. **Task**:
+
+</details>
