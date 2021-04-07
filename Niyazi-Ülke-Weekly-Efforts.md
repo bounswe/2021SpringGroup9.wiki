@@ -1,0 +1,41 @@
+<details> 
+<summary> <b> Week 2 (30.03.2021 - 08.04.2021) </b></summary>
+
+* **Meetings**:
+    
+    Attended three meetings this week. The project was not determined before the first meeting. We had to make some revisions.
+    1. [Meeting on 01.04.2021](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-2-Report-01.04.2021) : _2 hours_
+    2. [Meeting on 04.04.2021](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-3-Report-04.04.2021) : _30 minutes_
+    3. Meeing on 07.04.2021 : _1 hour_
+
+* **Meeting Reports**: 
+
+    1. Took meeting notes during the first meeting. Arranged my notes and published as a [report](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-2-Report-01.04.2021) : _1 hour 40 minutes_
+    2. Created a [template](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-Report-Template) for meeting reports : _5 minutes_
+    
+   Related Issues: [Issue #30](https://github.com/bounswe/2021SpringGroup9/issues/30), [Issue #31](https://github.com/bounswe/2021SpringGroup9/issues/31)
+
+    
+
+* **Project Selection**:
+    1. Examined different project options and ranked them : _40 minutes_
+    2. Created a [wiki page](https://github.com/bounswe/2021SpringGroup9/wiki/CMPE352-&-CMPE451-Project-Selection) with a few instructions on how to write on the page and wrote my ranking along with an explanation about why I chose my favorite project :  _20 minutes_
+    
+    Related Issues: [Issue #25](https://github.com/bounswe/2021SpringGroup9/issues/25)
+ 
+* **Questions To Customer**:
+    1. Created a [wiki page for questions to customer](https://github.com/bounswe/2021SpringGroup9/wiki/Questions-To-Customer). Found 6 questions with numbers 1, 7, 19, 20, 21, 22 in this [version](https://github.com/bounswe/2021SpringGroup9/wiki/Questions-To-Customer/a5734aa63a34b3ba7517871f60ac78a3d1822fdf) : _40 minutes_
+     
+    Related Issues: [Issue #29](https://github.com/bounswe/2021SpringGroup9/issues/29)
+
+* **Requirements Elicitation**
+    1. Wrote performance requirements in [wiki](https://github.com/bounswe/2021SpringGroup9/wiki/Requirements/b8d5ba7247009c0e9416928b9c53b07a591f9d11) : _20 minutes_ 
+      
+   Related Issues: [Issue #38](https://github.com/bounswe/2021SpringGroup9/issues/38)
+
+* **Analyze Similar Software**
+    1. Analyzed [History of English Places](https://play.google.com/store/apps/details?id=com.victoriacountyhistory&hl=en_GB&gl=US) app. The app was discovered by [Zehranaz](https://github.com/bounswe/2021SpringGroup9/wiki/Zehranaz-Canfes). Compared the app with our app in page [Research on Similar Software Systems](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-Related-Software-Systems) : _35 minutes_
+    
+   Related Issues: [Issue #28](https://github.com/bounswe/2021SpringGroup9/issues/28)
+
+## Total Time: 7 hours 50 minutes
