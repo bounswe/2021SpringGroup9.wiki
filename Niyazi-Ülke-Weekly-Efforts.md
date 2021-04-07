@@ -6,7 +6,7 @@
     Attended three meetings this week. The project was not determined before the first meeting. We had to make some revisions.
     1. [Meeting on 01.04.2021](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-2-Report-01.04.2021) : _2 hours_
     2. [Meeting on 04.04.2021](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-3-Report-04.04.2021) : _30 minutes_
-    3. Meeing on 07.04.2021 : _1 hour_
+    3. Meeting on 07.04.2021 : _1 hour_
 
 * **Meeting Reports**
 
