@@ -45,3 +45,5 @@
 23. Will there be **labels** for posts to differentiate their topics so that users can filter accordingly?
 
 24. Will there be **privately owned places** in the app? Will the owners of these places have special access to the stories?
+
+25. Can users **edit or delete** their stories after a while? Should there be a **edit history** for every post?
