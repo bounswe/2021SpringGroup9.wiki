@@ -1,4 +1,4 @@
-1. The project description states: " You will develop an application where users will share stories about the past or **present** regarding geographical locations." Will users be able to **announce timely events** at a location? If the event is not free, should this be considered marketing? 
+1. The project description states: " You will develop an application where users will share stories about the past or **present** regarding geographical locations." Should users be able to **announce ongoing or incoming events** at a location? If the event is not free, does this count as marketing? 
 
 2. How many **total users** are expected to be supported by our website or app? How many active users? Which **age** group are we targeting? 
 
@@ -36,7 +36,7 @@
 
 19. Will users be able to form **public or private groups**?
 
-20. Should users be able to give **feedback** about the application? How?
+20. Should users be able to give **feedback** (new feature requests, bugs...) about the application?  How?
 
 21. What **kind of stories** we aim users to share?  
 
