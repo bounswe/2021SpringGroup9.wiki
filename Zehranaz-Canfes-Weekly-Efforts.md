@@ -91,8 +91,11 @@
     - **Duration**: 1 hour
     - **Type of Work**: Weekly Meeting
 
-1. **Task**: Change "Creating Posts" to add "adding dates to posts" in Requirements. 
-    - **Duration**: 5 minutes
+1. **Task**: Change "Creating Posts" to add "adding dates to posts" in Requirements (1.1.2.4.5). ([Issue #43](https://github.com/bounswe/2021SpringGroup9/issues/43))
+    - **Duration**: 10 minutes
     - **Type of Work**: Wiki Documentation
+
+### Wiki Pages that I edited
+* [Requirements](https://github.com/bounswe/2021SpringGroup9/wiki/Requirements)
 
 </details>
