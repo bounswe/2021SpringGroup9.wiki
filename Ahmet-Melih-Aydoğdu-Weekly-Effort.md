@@ -41,4 +41,7 @@
 * **Meeting Notes - 45 minutes - Wiki**
 <br /> I took notes in the meeting and added it to wiki after editing. The meeting report is [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-4-Report-07.04.2021).
 
+* **Email to Assistan - 5 minutes - Communication - [Issue #45](https://github.com/bounswe/2021SpringGroup9/issues/45)**
+<br /> I emailed assistant for customer meeting and to inform about PS hour. Then, I opened a [doodle](https://doodle.com/poll/kv2tm9rw89yubw9x?utm_source=poll&utm_medium=link) to choose a suitable hour on Monday. 
+
 </details> 
