@@ -115,7 +115,7 @@
 <summary><b>2.4 Availability<\b></summary>
 
 * **2.4.1** There should be a web interface for the project.
-  * **2.4.1.1** Known web browsers should support the web site.
+  * **2.4.1.1** Known web browsers(such as Chrome, Opera, Firefox, Microsoft Edge, Safari) should support the web site.
 * **2.4.2** There should be a android-based mobile app for the project.
   * **2.4.2.1** Newer than Android x.x.x should support the mobile app.
 </details>
