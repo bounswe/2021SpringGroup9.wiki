@@ -100,7 +100,7 @@
   * **2.2.1.2** User passwords should not contain the user's username.  
 * **2.2.2** A verify email should be sent to the user if password change is requested. Until the user verifies the change, the password should not be changed.
 * **2.2.3** Admins should change their passwords every 180 days. This should be reminded to the admin via email. 
-* **2.2.4** After 4 unsucessful password entries, the users should verify that it was them via clicking the verification link sent to them via email. 
+* **2.2.4** After 4 unsucessful password entries, the users should verify that it was them by clicking the verification link sent to them via email. 
    * **2.2.4.1** Until the verification is done, the user can't enter the app. 
    * **2.2.4.2** After the verification, the users should reset their passwords. 
   
