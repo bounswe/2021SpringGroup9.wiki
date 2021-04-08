@@ -92,9 +92,14 @@
    * Duration: 50 mins
    * Type of Work: Research and organizing wiki 
 
-
-
 * vi.
+   * Task: Editting searching and filtering sections of requirements [Issue #50](https://github.com/bounswe/2021SpringGroup9/issues/50)
+   * Explanation: I added requirement about time in Searching and Filtering seciton.
+   * Link: [Requirements](https://github.com/bounswe/2021SpringGroup9/wiki/Requirements)
+   * Duration: 5 mins
+   * Type of Work: Organizing wiki 
+
+* vii.
    * Task: Reporting personal effort
    * Explanation: I created this page and report my personal efforts.
    * Duration: 40 mins 
