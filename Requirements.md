@@ -39,6 +39,7 @@
     * **1.1.2.4.2** Users shall allow location services to find their current location and add a story to it.
     * **1.1.2.4.3** Users shall be able to add pictures to their stories.
     * **1.1.2.4.4** Users shall be able to choose to share their posts via other social platforms after they create them. 
+    * **1.1.2.4.5** Users shall be able to add date and time to their posts as they remember their memories. 
   * **1.1.2.5 Viewing Posts**
     * **1.1.2.5.1** Users shall be able to view public posts near their location.
     * **1.1.2.5.2** Users shall be able to view the posts of the users that they follow.
