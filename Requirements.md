@@ -73,10 +73,14 @@
 
 * **1.2.1 Sign Up**
   * **1.2.1.1** Guests should be able to sign up via Google or Facebook accounts.
-  * **1.2.1.2** Users shall verify their email addresses after signing up.
+  * **1.2.1.2** System shall request name, surname, e-mail address, username and password from guests who sign up.
+  * **1.2.1.3** Users shall verify their email addresses after signing up.
 * **1.2.2 Sign In**
   * **1.2.2.1** Users should be able to sign in via Google or Facebook accounts.
-  * **1.2.2.2** There shall be a "Remember Me" option to save login information in local.
+  * **1.2.2.2** System shall request username or e-mail address and password from users who sign in.
+  * **1.2.2.3** There shall be a "Forgotten Password" option.
+    * **1.2.2.3.1** System shall request user's username or e-mail address. Then, system shall send an e-mail to reset the password.
+  * **1.2.2.4** There shall be a "Remember Me" option to save login information in local.
 
 </details>
 
@@ -109,7 +113,8 @@
 <summary><b>2.3 Database<\b></summary>
 
 * **2.3.1** Users' data shall be stored in database.
-* **2.3.2** Users' activities shall be stored in database.
+* **2.3.2** Users' passwords shall be stored encrypted in database.
+* **2.3.3** Users' activities shall be stored in database.
 
 </details>
 <details>
