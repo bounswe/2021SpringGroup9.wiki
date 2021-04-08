@@ -1,4 +1,3 @@
-##  Navigate
 ### [Home](https://github.com/bounswe/2021SpringGroup9/wiki)
 ### Us
 * [Mert Alkan](https://github.com/bounswe/2021SpringGroup9/wiki/Mert-Alkan)
