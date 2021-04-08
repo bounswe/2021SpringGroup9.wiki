@@ -86,4 +86,7 @@ job easier for the assignment of the week.
 * **Email to Assistan - 10 minutes - Communication - [Issue #45](https://github.com/bounswe/2021SpringGroup9/issues/45)**
 <br /> I emailed assistant for customer meeting and to inform about PS hour. Then, I opened a [doodle](https://doodle.com/poll/kv2tm9rw89yubw9x?utm_source=poll&utm_medium=link) to choose a suitable hour on Monday. 
 
+* **Update Requirements - 15 minutes - Wiki - [Issue #44](https://github.com/bounswe/2021SpringGroup9/issues/44)**
+<br /> I made the necessary changes that were written in the issue link. I updated **Sign Up** and **Sign In** sections in **System Requirements** and **Database** section.
+
 </details> 
