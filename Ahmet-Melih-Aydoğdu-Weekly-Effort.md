@@ -1,6 +1,48 @@
 **The headings indicate "Title - Time - Type of Work - Issue Link".**
 <details> 
 <summary> <b> Week 1 (23.03.2021 - 29.03.2021) </b></summary>
+
+### Before Meeting
+* **Meeting Preparation - 1 hour - Research**
+<br /> We determined our meeting time in the lecture. Before the meeting, I examined the
+repositories that are created in the previous years. Based on both the assignment pdf and the
+repositories of the past years, I prepared the topics that will be discussed in the meeting.
+These topics were:
+  * Customizing labels and creating issues
+  * Creating communication plan
+  * Modifying README file
+  * Writing meeting note
+  * Taking lecture notes
+  * Research GitHub repositories that we like
+  * Creating Doodle for weekly meeting time
+  * Creating Wiki home page
+  * Creating Wiki side bar
+  * Creating personal Wiki page
+
+### Meeting
+* **Weekly Meeting - 1 hour - Meeting**
+<br /> At the meeting, we went through the topics that I prepared and discuss about how they
+should be done. We assigned each topic to one person in the group. Some tasks will be done
+individually by everyone. Each task was assigned to someone in the meeting. Creating issues
+task was assigned to our friend named Zehranaz Canfes. Because it was her task, I did not
+create an issue this week. Week after week tasks will be assigned to different people. Meeting report is [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-1-Report-26.03.2021).
+
+### Tasks
+* **Take Lecture Notes - 2 hours - Research - [Issue #2](https://github.com/bounswe/2021SpringGroup9/issues/2)**
+<br /> I took lecture notes on March 30. We thought that taking lecture notes would make our
+job easier for the assignment of the week.
+
+* **Research GitHub Repositories - 1.5 hours - Research - [Issue #12](https://github.com/bounswe/2021SpringGroup9/issues/12)**
+<br /> I made some research about GitHub repositories. I chose a repository that I like and added it to [Useful GitHub Repositories](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-GitHub-Repositories) together with my comments about it.
+
+* **Learn More Git - 1.5 hours - Research - [Issue #15](https://github.com/bounswe/2021SpringGroup9/issues/15)**
+<br /> I watched a [video](https://youtu.be/1ffBJ4sVUb4) on YouTube.
+
+* **Edit Personal Wiki Page - 30 minutes - Wiki - [Issue #11](https://github.com/bounswe/2021SpringGroup9/issues/11)**
+<br /> I prepared my own [Wiki page](https://github.com/bounswe/2021SpringGroup9/wiki/Ahmet-Melih-Aydo%C4%9Fdu).
+
+* **Contact Assistan about Discussion Section on Github - 5 minutes - GitHub - [Issue #3](https://github.com/bounswe/2021SpringGroup9/issues/3)**
+<br /> I emailed to assistant and [Discussion](https://github.com/bounswe/2021SpringGroup9/discussions) section is now available on GitHub.
 </details> 
 
 <details> 
