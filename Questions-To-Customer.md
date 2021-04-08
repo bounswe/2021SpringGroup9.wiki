@@ -1,6 +1,6 @@
 1. The project description states: " You will develop an application where users will share stories about the past or **present** regarding geographical locations." Should users be able to **announce ongoing or incoming events** at a location? If the event is not free, does this count as marketing? 
 
-2. How many **total users** are expected to be supported by our website or app? How many active users? Which **age** group are we targeting? 
+2. How many **total users** are expected to be supported by our website or app? How many active users?
 
 3. Will all the content a user shares be visible to everyone, or should there be **private accounts** to only share with friends or with selected people? 
 
@@ -47,3 +47,5 @@
 24. Will there be **privately owned places** in the app? Will the owners of these places have special access to the stories?
 
 25. Can users **edit or delete** their stories after a while? Should there be a **edit history** for every post?
+
+26. Which **age** group are we targeting? 
