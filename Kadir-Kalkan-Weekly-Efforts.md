@@ -18,7 +18,7 @@
    * Task: Learning to create wiki page and wiki sidebar
    * Explanation: I watched the Youtube videos to learn creating wiki page and wiki sidebar. 
    * Duration: 30 mins
-   * Type of Work: Self improvment
+   * Type of Work: Research
 
 * iv.
    * Task: Writing communication plan 
@@ -38,14 +38,14 @@
    * Explanation: I watched Git For Ages 4 And Up video from Youtube to learn about git
    * Link: [Youtube Video](https://www.youtube.com/watch?v=1ffBJ4sVUb4) 
    * Duration: 90 mins
-   * Type of Work: Self improvment 
+   * Type of Work: Research
 
 * vii.
    * Task: Repository research and write about it to wiki.
    * Explanation: I researched some repositories from GitHub and I found a repository named Neural Doodle. I liked this repository because it is so clear and image processing is an area I am interested in.
    * Links: [Neural Doodle](https://github.com/alexjc/neural-doodle) and [my comments about Neural Doodle](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-GitHub-Repositories)
    * Duration: 80 mins 
-   * Type of Work: Self improvment and organizing wiki
+   * Type of Work: Research and organizing wiki
 
 * viii.
    * Task: Creating this page
@@ -58,7 +58,48 @@
 <details>
 <summary> <b> Week 2 (30.03.2021- 08.04.2021) </b></summary> 
 
-* **Meetings**
+* i.
+   * Task: Team meeting
+   * Explanation: We held 3 meetings this week. In the first meeting, we planned on the project, which is our first choice. But since the second project was given to us, in the second meeting, we made arrangements on our previous plans. We talked about our work in the 3rd meeting.
+   * Links: [Meeting 1](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-2-Report-01.04.2021), [Meeting 2](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-3-Report-04.04.2021), [Meeting 3](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-4-Report-07.04.2021) 
+   * Duration: 210 mins
+   * Type of Work: Group work 
+
+* ii.
+   * Task: Project Selection [Issue #20](https://github.com/bounswe/2021SpringGroup9/issues/20)
+   * Explanation: I read the project descriptions and ranked these projects according to my interest.
+   * Link: [Project Selection](https://github.com/bounswe/2021SpringGroup9/wiki/CMPE352-&-CMPE451-Project-Selection) 
+   * Duration: 40 mins
+   * Type of Work: Research
+
+* iii.
+   * Task: Creating requirements [Issue #36](https://github.com/bounswe/2021SpringGroup9/issues/36)
+   * Explanation: I created searching and filtering sections of the requirements
+   * Link: [Requirements](https://github.com/bounswe/2021SpringGroup9/wiki/Requirements)
+   * Duration: 20 mins
+   * Type of Work: Organizing wiki
+* iv.
+   * Task: Asking questions to customer [Issue #29](https://github.com/bounswe/2021SpringGroup9/issues/29)
+   * Explanation: I prepared a few questions to ask the customer
+   * Link: [Questions to customer](https://github.com/bounswe/2021SpringGroup9/wiki/Questions-To-Customer) 
+   * Duration: 15 mins
+   * Type of Work: Research and organizing wiki 
+
+* v.
+   * Task: Finding releated software system [Issue #28](https://github.com/bounswe/2021SpringGroup9/issues/28)
+   * Explanation: I searched for applications similar to our project. The name of the application I found is Steller. Then I wrote my comments on Steller and examined how similar it is to our project.
+   * Link: [Related Software Systems](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-Related-Software-Systems) 
+   * Duration: 50 mins
+   * Type of Work: Research and organizing wiki 
+
+
+
+* viii.
+   * Task: Reporting personal effort
+   * Explanation: I created this page and report my personal efforts.
+   * Duration: 40 mins 
+   * Type of Work: Report and organizing wiki  
+
    
   
        
