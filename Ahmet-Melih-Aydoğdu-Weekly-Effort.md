@@ -41,7 +41,7 @@ job easier for the assignment of the week.
 * **Edit Personal Wiki Page - 30 minutes - Wiki - [Issue #11](https://github.com/bounswe/2021SpringGroup9/issues/11)**
 <br /> I prepared my own [Wiki page](https://github.com/bounswe/2021SpringGroup9/wiki/Ahmet-Melih-Aydo%C4%9Fdu).
 
-* **Contact Assistan about Discussion Section on Github - 5 minutes - GitHub - [Issue #3](https://github.com/bounswe/2021SpringGroup9/issues/3)**
+* **Contact Assistan about Discussion Section on Github - 10 minutes - GitHub - [Issue #3](https://github.com/bounswe/2021SpringGroup9/issues/3)**
 <br /> I emailed to assistant and [Discussion](https://github.com/bounswe/2021SpringGroup9/discussions) section is now available on GitHub.
 </details> 
 
@@ -83,7 +83,7 @@ job easier for the assignment of the week.
 * **Meeting Notes - 45 minutes - Wiki**
 <br /> I took notes in the meeting and added it to wiki after editing. The meeting report is [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-4-Report-07.04.2021).
 
-* **Email to Assistan - 5 minutes - Communication - [Issue #45](https://github.com/bounswe/2021SpringGroup9/issues/45)**
+* **Email to Assistan - 10 minutes - Communication - [Issue #45](https://github.com/bounswe/2021SpringGroup9/issues/45)**
 <br /> I emailed assistant for customer meeting and to inform about PS hour. Then, I opened a [doodle](https://doodle.com/poll/kv2tm9rw89yubw9x?utm_source=poll&utm_medium=link) to choose a suitable hour on Monday. 
 
 </details> 
