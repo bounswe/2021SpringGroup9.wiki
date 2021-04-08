@@ -24,9 +24,11 @@
 * **1.1.2 User Interactions**
   * **1.1.2.1 Sign Up** 
     * **1.1.2.1.1** Guests shall be able to sign up as a user via providing their name, surname and e-mail address, and choosing a username and password. 
+    * **1.1.2.1.2** Guests shall be able to sign up via their Google or Facebook accounts.
   * **1.1.2.2 Sign In**
     * **1.1.2.2.1** Users shall be able to sign in with their username or e-mail address and password.
-    * **1.1.2.2.2** There shall be a "forgotten password" button in case user forgets her password.
+    * **1.1.2.2.2** There shall be a "Forgotten Password" button in case user forgets her password.
+    * **1.1.2.2.2** There shall be a "Remember Me" option to save login information in local.
   * **1.1.2.3 Guest Entry**
     * **1.1.2.3.1** Guests shall be able to enter the application without signing up. 
     * **1.1.2.3.2** Guests shall be able to see a post if it is public. 
@@ -59,12 +61,9 @@
     * **1.1.2.10.2** Users shall be notified when the anniversary of a certain event comes near. 
     * **1.1.2.10.3** Users shall be notified for an upcoming or a past event nearby including a contact. 
     * **1.1.2.10.4** Users shall be notified in the case that they are no too active on the app on a regular basis.
-  * **1.1.2.11 Recommendation**
-    * **1.1.2.11.1** Users shall see more posts similar to the ones they’ve already liked before. 
-    * **1.1.2.11.2** Users shall see more posts from where they are currently located. 
-  * **1.1.2.12 Reporting**
-    * **1.1.2.12.1** Users shall be able to report users, posts, or comments that they seem inappropriate.
-    * **1.1.2.12.2** Report of a content shall notify admins.
+  * **1.1.2.11 Reporting**
+    * **1.1.2.11.1** Users shall be able to report users, posts, or comments that they seem inappropriate.
+    * **1.1.2.11.2** Report of a content shall notify admins.
 </details>
 
 <details>
