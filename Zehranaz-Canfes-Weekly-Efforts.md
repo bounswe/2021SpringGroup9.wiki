@@ -87,10 +87,12 @@
 <details> 
 <summary> <b> Week 3 (06.04.2021 - 13.04.2021) </b></summary>
 
-* **Meeting**: Discussed the questions to ask the customer and edited some parts of the Requirements. 
+* **Meeting**: Discussed the questions to ask the customer and edited some parts of the Requirements. [Meeting 4](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-4-Report-07.04.2021).
+    - **Duration**: 1 hour
+    - **Type of Work**: Weekly Meeting
 
 1. **Task**: Change "Creating Posts" to add "adding dates to posts" in Requirements. 
-    - **Duration**: 1 hour
+    - **Duration**: 5 minutes
     - **Type of Work**: Wiki Documentation
 
 </details>
