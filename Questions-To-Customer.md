@@ -49,3 +49,5 @@
 25. Can users **edit or delete** their stories after a while? Should there be a **edit history** for every post?
 
 26. Which **age** group are we targeting? 
+
+27. What constitutes a **location**? Is it the **absolute coordinate** of a place or just its **name**? If it is the name, what happens when that name is changed?
