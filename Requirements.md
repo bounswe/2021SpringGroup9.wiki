@@ -45,7 +45,8 @@
     * **1.1.2.5.2** Users shall be able to view the posts of the users that they follow.
   * **1.1.2.6 Searching and Filtering**
     * **1.1.2.6.1** Users shall be able to search for other users and locations using search bar.
-    * **1.1.2.6.2** Users shall be able to filter posts based on location, most recent posts and rating.  
+    * **1.1.2.6.2** Users shall be able to search for posts posted at a spesific time using search bar.
+    * **1.1.2.6.3** Users shall be able to filter posts based on location, most recent posts and rating.  
   * **1.1.2.7 Commenting and Rating Posts**
     * **1.1.2.7.1** Users shall be able to leave comments on the posts.
     * **1.1.2.7.2** Users should be able to reference other comments, posts, or users in their comments.
