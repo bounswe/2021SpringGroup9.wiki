@@ -22,3 +22,24 @@
     - Relevant issues: https://github.com/bounswe/2021SpringGroup9/issues/28
 
 </details>
+
+<details> 
+<summary> <b> Week 2 (06.04.2021 - Current) <\b></summary>
+
+- Task: Attended our fourth group meeting.
+    - Duration: 1 hour  
+    - Type of Work: Weekly Meeting
+    - Relevant links: https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-4-Report-07.04.2021
+
+- Task: Edited Viewing Posts requirement.
+    - Duration: 15 minutes
+    - Type of Work: Documentation
+    - Relevant issues: https://github.com/bounswe/2021SpringGroup9/issues/49
+
+- Task: Added three questions. Namely, 24, 25 and 27.
+    - Duration: 1 hour
+    - Type of Work: Documentation
+    - Relevant links: https://github.com/bounswe/2021SpringGroup9/wiki/Questions-To-Customer
+    - Relevant issues: https://github.com/bounswe/2021SpringGroup9/issues/48, https://github.com/bounswe/2021SpringGroup9/issues/29
+
+</details>
