@@ -180,3 +180,25 @@ Foursquare is another program that is very similar to our project. It is an app 
 | Notifications               | :heavy_check_mark:  | :heavy_check_mark:
   
 [Mustafa Emir Çolak](https://github.com/mecolak)
+
+## [Steller](https://steller.co/explore)
+
+Steller is an application where users share their experiences in their locations through stories and pictures. It allows users to discover interesting places to go and interesting things to do around the world. Users can save, like and comment on stories and pictures they find interesting. I likened Steller to our project as there is location based story sharing in both our project and Steller.
+
+| Features                    | Us           | Steller
+| -----------                 | -----------         | ---------    
+| Location based stories      | :heavy_check_mark:  | :heavy_check_mark: 
+| Share with people           | :heavy_check_mark:  | :heavy_check_mark: 
+| Report inappropriate posts  | :heavy_check_mark:  | :heavy_check_mark: 
+| Admins can delete content   | :heavy_check_mark:  | :heavy_check_mark: 
+| Pictures                    | :heavy_check_mark:  | :heavy_check_mark:
+| Android, Web                | :heavy_check_mark:  | :heavy_check_mark: 
+| Recommendations             | :heavy_check_mark:  | :x:
+| Comments                    | :heavy_check_mark:  | :heavy_check_mark: 
+| Audio                       | :x:                 | :x:
+| iOS                         | :x:                 | :heavy_check_mark:  
+| Chatting                    | :x:                 | :x:
+| Filtering stories           | :heavy_check_mark:  | :heavy_check_mark:
+| Notifications               | :heavy_check_mark:  | :heavy_check_mark:
+
+[Kadir Kalkan](https://github.com/bounswe/2021SpringGroup9/wiki/Kadir-Kalkan)
