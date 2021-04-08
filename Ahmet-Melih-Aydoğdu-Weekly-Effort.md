@@ -27,7 +27,7 @@
 <br /> I made some research about similar softwares. Then, I think of [Snapchat](https://www.snapchat.com/). It has a feature similar to our software. People's posts can be seen on a map. By clicking on the map, you can discover other people's posts. Explanation and table for it can be found in [Research on Related Software Systems](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-Related-Software-Systems) page.
 
 * **Requirement - 1 hour - Wiki and Research - [Issue #27](https://github.com/bounswe/2021SpringGroup9/wiki/Requirements)**
-<br /> I made some research about requirements to grasp a better idea of the topic. I think this explains the topic short and clear. I created **Sign Up**, **Sign In** sections in **System Requirements** and **Database** section in **Non-functional Requirements**. They can be found in [Requirements](https://github.com/bounswe/2021SpringGroup9/wiki/Requirements) page.
+<br /> I made some research about requirements to grasp a better idea of the topic. I think [this](https://www.tutorialspoint.com/software_engineering/software_requirements.htm) explains the topic short and clear. I created **Sign Up**, **Sign In** sections in **System Requirements** and **Database** section in **Non-functional Requirements**. They can be found in [Requirements](https://github.com/bounswe/2021SpringGroup9/wiki/Requirements) page.
 </details>
 
 <details> 
