@@ -5,7 +5,7 @@
 * [Zehranaz Canfes](https://github.com/bounswe/2021SpringGroup9/wiki/Zehranaz-Canfes-Weekly-Efforts)
 * [Mustafa Emir Çolak](https://github.com/bounswe/2021SpringGroup9/wiki/Mustafa-Emir-%C3%87olak-Weekly-Efforts)
 * Ömer Barış Erkek
-* Kadir Kalkan
+* Kadir Kalkan(https://github.com/bounswe/2021SpringGroup9/wiki/Kadir-Kalkan-Weekly-Efforts)
 * [Melih Özcan](https://github.com/bounswe/2021SpringGroup9/wiki/Melih-%C3%96zcan-Weekly-Efforts)
 * [Ahmet İbrahim Şentürk](https://github.com/bounswe/2021SpringGroup9/wiki/Ahmet-%C5%9Eent%C3%BCrk-Weekly-Efforts)
 * [Niyazi Ülke](https://github.com/bounswe/2021SpringGroup9/wiki/Niyazi-%C3%9Clke-Weekly-Efforts)
