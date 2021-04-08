@@ -41,7 +41,7 @@
     * **1.1.2.4.4** Users shall be able to choose to share their posts via other social platforms after they create them. 
     * **1.1.2.4.5** Users shall be able to add date and time to their posts as they remember their memories. 
   * **1.1.2.5 Viewing Posts**
-    * **1.1.2.5.1** Users shall be able to view public posts near their location.
+    * **1.1.2.5.1** Users shall be able to view public posts on a location selected by them.
     * **1.1.2.5.2** Users shall be able to view the posts of the users that they follow.
   * **1.1.2.6 Searching and Filtering**
     * **1.1.2.6.1** Users shall be able to search for other users and locations using search bar.
