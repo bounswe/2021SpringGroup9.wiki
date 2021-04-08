@@ -94,7 +94,7 @@
 
 
 
-* viii.
+* vi.
    * Task: Reporting personal effort
    * Explanation: I created this page and report my personal efforts.
    * Duration: 40 mins 
