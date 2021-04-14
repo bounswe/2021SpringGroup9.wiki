@@ -51,3 +51,5 @@
 26. Which **age** group are we targeting? 
 
 27. What constitutes a **location**? Is it the **absolute coordinate** of a place or just its **name**? If it is the name, what happens when that name is changed?
+
+28. What languages are supported? Should users be able to filter content by language?
