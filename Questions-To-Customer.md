@@ -104,7 +104,9 @@
      _Answer:_ For now, we should target all age groups. Will be further clarified.
 
 27. What constitutes a **location**? Is it the **absolute coordinate** of a place or just its **name**? If it is the name, what happens when that name is changed?
+
       _Answer:_ A region, point location etc. Not a name if it can not be expressed geographically.
 
 28. What languages are supported? Should users be able to filter content by language?
+
       _Answer:_ We should focus on a single language for now, but filtering content by language might be useful. Will be clarified.
