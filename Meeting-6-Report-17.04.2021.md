@@ -25,7 +25,7 @@
     9. Confidentiality agreement
     10. Slider in the explore page for time
 4. Viewing posts scenario will create web page mockup. Create posts and explore page scenarios will create android mockup.
-5. It is not allowed to use dummy texts for mockups.
+5. It is not allowed to use dummy texts for mockups because it does not look good. Actual stories will be used in mockups.
 6. A wiki page will be created for each scenario.
 7. A template for mockup page was determined. It is in a text channel named **"scenario1-create-posts"** in our discord server.
 
