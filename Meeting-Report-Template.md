@@ -1,31 +1,33 @@
-Time: xxx
+**Time: xxx**
 
-Attendance: xxx
+**Attendance: xxx**
 
-Where: xxx
+**Where: xxx**
 
 ## Discussion Topics
 1. xxx
 2. xxx
 
-...
 
 ## Decisions
 1. xxx
 2. xxx
 
-...
 
 ## Common Tasks
 | Assignee(s)| Task |
 |------------------|----------------------------------|
 |_Each team member_|    xxx  |
 
-...
 
 ## Personal Tasks
 | Assignee(s)| Task |
 |------------------|----------------------------------|
-|   _name surname_ |xxx|
+|_Ahmet Melih Aydoğdu_  | |
+|_Zehranaz Canfes_      | |
+|_Mustafa Emir Çolak_   | |
+|_Mustafa Çolak_        | |
+|_Kadir Kalkan_         | |
+|_Ahmet İbrahim Şentürk_| |
+|_Niyazi Ülke_          | |
 
-...
