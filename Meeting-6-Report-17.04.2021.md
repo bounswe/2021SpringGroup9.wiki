@@ -11,7 +11,7 @@
 4. Mockups
 
 ## Decisions
-1. This [website](https://app.diagrams.net/) will be used for creating mockups. Some other sites were mentioned such as balsamiq. However, most of them have trial versions.
+1. This [website](https://app.diagrams.net/) will be used for creating mockups. Some other applications were mentioned such as balsamiq. However, most of them have trial versions.
 2. Mockup templates for android and web page were created and shared with group members via discord server.
 3. Additional requirements are necessary for the scenario for mockups. These are:
     1. Mandotary time and location
