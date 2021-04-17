@@ -97,10 +97,9 @@ job easier for the assignment of the week.
 
 ### Meeting
 * **Weekly Meeting - 1 hour - Meeting** 
-<br /> 
 
 * **Arranged Meeting - 1 hour and 10 minutes - Meeting**
-<br /> 
+ 
 
 ### Tasks
 * **Research Drawing Application - 1 hour - Research**
