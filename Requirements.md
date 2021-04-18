@@ -31,9 +31,10 @@
     * **1.1.2.2.2** There shall be a "Remember Me" option to save login information in local.
   * **1.1.2.3 Guest Entry**
     * **1.1.2.3.1** Guests shall be able to enter the application without signing up. 
-    * **1.1.2.3.2** Guests shall be able to see a post if it is public. 
-    * **1.1.2.3.3** Guests should sign up to be able to comment and like the posts. 
-    * **1.1.2.3.4** Guests should sign up to be able to report a post.
+    * **1.1.2.3.2** Guests shall be able to filter and search to find interesting posts. 
+    * **1.1.2.3.3** Guests shall be able to see a post if it is public. 
+    * **1.1.2.3.4** Guests should sign up to be able to comment and like the posts. 
+    * **1.1.2.3.5** Guests should sign up to be able to report a post.
   * **1.1.2.4 Creating Posts**
     * **1.1.2.4.1** Users shall be able to create posts by selecting a location. 
     * **1.1.2.4.2** Users shall allow location services to find their current location and add a story to it.
