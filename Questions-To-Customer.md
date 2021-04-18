@@ -1,6 +1,6 @@
 1. The project description states: " You will develop an application where users will share stories about the past or **present** regarding geographical locations." Should users be able to **announce ongoing or incoming events** at a location? If the event is not free, does this count as marketing? 
    
-    _Answer:_ The intent is not announcing incoming events, but it is hard to prevent it. It might be considered as marketing, the users can report such posts. There is no need for special measures.
+    _Answer:_ The intent is not announcing incoming events, but it is hard to prevent it. It could be considered as marketing, the users can report such posts. There is no need for special measures.
 
 2. How many **total users** are expected to be supported by our website or app? How many active users?
 
@@ -8,7 +8,7 @@
 
 3. Will all the content a user shares be visible to everyone, or should there be **private accounts** to only share with friends or with selected people? 
 
-   _Answer:_ It is not necessary but might be included. Private accounts is a common feature for social apps nowadays.
+   _Answer:_ The user should be able to post privately or anonymously, but the default is public posts.
 
 4. When a user wants to post a story, is it necessary for the user to **be in that specific location** to post her story, or not?
 
@@ -16,7 +16,7 @@
 
 5. Can users **share their posts** via other social platforms? 
    
-    _Answer:_ Will be clarified.
+    _Answer:_ This feature could be included but it's not necessary.
 
 6. Will users be able to **chat** with each other?
    
@@ -24,7 +24,7 @@
 
 7. Which **personal data** of users must be collected compulsorily?
  
-   _Answer:_ Location should not be compulsory. Options of name/surname versus username will be clarified.
+   _Answer:_ Location should not be compulsory. The user can use a pseudoname instead of her real name & surname.
  
 8. Will there be an "**add to contacts**" feature included in the app? If not how are we going to for example let the relatives of a user know of an event that the one is involved with? 
        
@@ -32,11 +32,11 @@
 
 9. Shall users be able to **sign up** via Google, Facebook etc. accounts or just email? 
 
-    _Answer:_ Will be clarified.
+    _Answer:_ This feature could be included but it's not necessary.
 
 10. Can users **share videos**? If they can, will there be a video time limit? 
 
-     _Answer:_ Users can share videos, the details will be later clarified.
+     _Answer:_ Users can share videos.
 
 11. Will there be a dark mode in our application? Will it have **multiple themes**? 
 
@@ -56,11 +56,11 @@
       
 15. Will users be able to **invite other people** to the app? 
 
-      _Answer:_ Will be clarified.
+      _Answer:_ It could be included.
 
 16. Will users be able to **share music** that is about a location (e.g. Beethoven at the Beethoven-Haus Bonn)?
 
-      _Answer:_ Will be clarified.
+      _Answer:_ Yes.
 
 17. What do you mean by tagging stories with _**freeform content**_ as well as with _**semantic resources**_?
       
@@ -68,11 +68,11 @@
 
 18. Should there be **descriptions about places** (e.g. History of Machu Picchu)? If so, from where should we extract the information about the places? 
      
-    _Answer:_ It might be a good feature. We might integrate information from Wikipedia. Will be clarified.
+    _Answer:_ No, posts will be crowdsourced and it's not possible to manage it. Moreover, there won't be pages for places.
 
 19. Will users be able to form **public or private groups**?
 
-     _Answer:_ The team should clarify intention of groups. Will be clarified.
+     _Answer:_ Yes, it's a good idea.
  
 20. Should users be able to give **feedback** (new feature requests, bugs...) about the application?  How?
      
@@ -109,4 +109,4 @@
 
 28. What languages are supported? Should users be able to filter content by language?
 
-      _Answer:_ We should focus on a single language for now, but filtering content by language might be useful. Will be clarified.
+      _Answer:_ We should focus on a single language for now, but filtering content by language is a useful feature.
