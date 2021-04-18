@@ -99,6 +99,8 @@ job easier for the assignment of the week.
 * **Weekly Meeting - 1 hour - Meeting** 
 
 * **Arranged Meeting - 1 hour and 10 minutes - Meeting**
+
+* **Arranged Meeting - 1 hour and 20 minutes - Meeting**
  
 
 ### Tasks
@@ -107,5 +109,12 @@ job easier for the assignment of the week.
 * **Meeting Notes for Arranged Meeting - 45 minutes - Wiki**
 
 * **Create User Persona - 30 minutes - Wiki**
+
+* **Add Story to Mockup - x minutes - Wiki**
+
+* **Create After Post Mockup - x minutes - Wiki**
+
+* **Add Requiremements - x minutes - Wiki**
+
 
 </details>
