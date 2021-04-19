@@ -115,14 +115,19 @@
      - **Duration**: 80 minutes
      - **Type of Work**: Create Posts Scenario and Mockup Meeting
 
-1. **Task**: Create Scenario for Creating Posts ([Issue #57](https://github.com/bounswe/2021SpringGroup9/issues/57)). I have looked at different repositories and we talked within our team about the scenarios. We have built it step by step. I have written the Acceptance Criteria and expanded the scenario.
+1. **Task**: I have researched different sites and applications for mockup drawing: [moqups](https://moqups.com/), [marvelapp](https://marvelapp.com/).
+These are not entirely free so we decided on draw.io.
+    - **Duration**: 30 minutes
+    - **Type of Work**: Research
+
+2. **Task**: Create Scenario for Creating Posts ([Issue #57](https://github.com/bounswe/2021SpringGroup9/issues/57)). I have looked at different repositories and we talked within our team about the scenarios. We have built it step by step. I have written the Acceptance Criteria and expanded the scenario.
     - **Duration**: 1 hour
     - **Type of Work**: Scenario
-2. **Task**: Create Mockups for adding People, Tags and Multimedia to the new created post. I have used draw.io for this. [Creating Posts](https://github.com/bounswe/2021SpringGroup9/wiki/Creating-Posts-Scenario-&-Mockup).([Issue #57](https://github.com/bounswe/2021SpringGroup9/issues/57))
+3. **Task**: Create Mockups for adding People, Tags and Multimedia to the new created post. I have used draw.io for this. [Creating Posts](https://github.com/bounswe/2021SpringGroup9/wiki/Creating-Posts-Scenario-&-Mockup).([Issue #57](https://github.com/bounswe/2021SpringGroup9/issues/57))
     - **Duration**: 2 hours
     - **Type of Work**: Mockup
 
-3. **Task**: Create wiki page for the mockups. [Creating Posts Scenario & Mockup](https://github.com/bounswe/2021SpringGroup9/wiki/Creating-Posts-Scenario-&-Mockup).
+4. **Task**: Create wiki page for the mockups. [Creating Posts Scenario & Mockup](https://github.com/bounswe/2021SpringGroup9/wiki/Creating-Posts-Scenario-&-Mockup).
     - **Duration**: 10 minutes
     - **Type of Work**: Wiki
 
