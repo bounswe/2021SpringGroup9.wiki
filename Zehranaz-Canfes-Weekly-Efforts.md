@@ -101,7 +101,7 @@
 </details>
 
 <details> 
-<summary> <b> Week 4 (13.04.2021 - 19.04.2021) </b></summary>
+<summary> <b> Week 4 (13.04.2021 - 20.04.2021) </b></summary>
 
 * **Customer Meeting**: We had a meeting with our TA about the [Requirements](https://github.com/bounswe/2021SpringGroup9/wiki/Requirements) and [Questions to Customer](https://github.com/bounswe/2021SpringGroup9/wiki/Questions-To-Customer). We presented our questions and got answers. 
     - **Duration**: 1 hour
