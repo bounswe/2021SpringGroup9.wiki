@@ -47,11 +47,12 @@
   * **1.1.2.6 Searching and Filtering**
     * **1.1.2.6.1** Users shall be able to search for other users and locations using search bar.
     * **1.1.2.6.2** Users shall be able to search for posts posted at a spesific time and date using search bar.
-    * **1.1.2.6.3** Users shall be able to filter posts based on location, most recent posts and rating.  
-  * **1.1.2.7 Commenting and Rating Posts**
+    * **1.1.2.6.3** Users shall be able to filter posts based on location, date and specific labels.  
+    * **1.1.2.6.4** A time slider shall be available in order to see posts in different dates and times.
+  * **1.1.2.7 Commenting and Liking Posts**
     * **1.1.2.7.1** Users shall be able to leave comments on the posts.
     * **1.1.2.7.2** Users should be able to reference other comments, posts, or users in their comments.
-    * **1.1.2.7.3** Users shall be able to rate posts with 1 to 5 stars.
+    * **1.1.2.7.3** Users shall be able to like posts by clicking a button.
   * **1.1.2.8 Following Users**
     * **1.1.2.8.1** Users shall be able to follow the users with public profiles.
     * **1.1.2.8.2** Users shall be able to send follow requests to private profiles.
