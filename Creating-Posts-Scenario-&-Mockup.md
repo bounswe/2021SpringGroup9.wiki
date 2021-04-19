@@ -30,7 +30,7 @@ He lays down to get some rest, then a moment from university comes up to his hea
 He starts to think about it, he thinks about his good memories and how he decided to be film director.
 
 1. He is on the main page and clicks on the create post button.
-<img src="https://user-images.githubusercontent.com/48022538/115273756-9ede0600-a148-11eb-9e8a-32617fbd3851.jpg">
+<img src="https://user-images.githubusercontent.com/48022538/115274092-fa0ff880-a148-11eb-8475-cf75539e182f.jpg">
 
 2. He chooses Bogazici University as location to add to his story.
 3. He adds the date as "1982, December".
@@ -38,8 +38,10 @@ He starts to think about it, he thinks about his good memories and how he decide
 5. He tags specific topics to the story.
 6. He clicks on "Multimedia" and chooses a picture of university.
 7. He writes down his thoughts and memories about the university and adds a title.
-8. He clicks on "post" and pos*ts the story.
-9. He reviews his own post after posting.
+<img src="https://user-images.githubusercontent.com/48022538/115274204-1a3fb780-a149-11eb-8661-83b010d95716.jpg">
+
+8. He clicks on "post" and posts the story. Then, he reviews his own post after posting.
+<img src="https://user-images.githubusercontent.com/48022538/115274315-304d7800-a149-11eb-8a60-da3b044e3214.jpg">
 
 ## Mockups
 
