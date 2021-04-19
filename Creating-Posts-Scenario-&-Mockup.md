@@ -1,4 +1,4 @@
-## Persona
+### Persona
 <img src="https://user-images.githubusercontent.com/48022538/115275376-63dcd200-a14a-11eb-897e-f2f79e6e3d7c.jpg" width="730" height="400">
 
 Nuri Bilge Ceylan is 62 years old. He is graduated from Boğaziçi University, Department of Electrical and Electronics Engineering. 
@@ -7,15 +7,15 @@ He was not a bright student but he was passionate about art.
 He improved himself in cinema, art and philosophy thanks to cinema club and university's library.
 He wants to inspire future generations by sharing his memories and experiences. 
 
-## Preconditions
+### Preconditions
 * User is signed up and logged in.
 * User is on the main page.
 
-## Goals
+### Goals
 * Nuri Bilge Ceylan wants to post a story.
 * He wants to create a post and add multimedia to it.
 
-## Acceptance Criteria
+### Acceptance Criteria
 * **1.1.2.4.1**: Users shall be able to create posts by selecting a location.
 * **1.1.2.4.2**: Users shall allow location services to find their current location and add a story to it.
 * **1.1.2.4.3**: Users shall be able to add pictures to their stories.
