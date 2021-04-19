@@ -62,10 +62,11 @@
     - Duration: 30 minutes
     - Type of Work: Communication
 
-- Task: Edited Viewing Posts and Following Users requirements according to our discussions on the sixth and the scenario meetings. To summarize the added requirements: Users now can follow the places and tags and there is a view counter that increases with each view.
+- Task: Edited Viewing Posts (1.1.2.5) and Following Users(1.1.2.9) requirements according to our discussions on the sixth and the scenario meetings. To summarize the added requirements: Users now can follow the places and tags and there is a view counter that increases with each view.
     - Duration: 40 minutes
     - Type of Work: Requirements, Wiki Documentation
     - Relevant issues: https://github.com/bounswe/2021SpringGroup9/issues/61
+    - Relevant links: https://github.com/bounswe/2021SpringGroup9/wiki/Requirements
 
 - Task: Outlined enumerated scenario steps for viewing posts scenario. After the sixth meeting, scenario to make it follow the decided scenario format and added the new requirements to acceptance criteria. 
     - Duration: 1 hour
