@@ -82,3 +82,32 @@
 
 - Finding questions to ask the customer ([Issue#29](https://github.com/bounswe/2021SpringGroup9/issues/29)) (30 minutes)
 
+</details>
+
+<details>
+<summary><b>3rd week personal efforts</b></summary>
+
+
+*	Meetings and Customer Meeting (3.5 hours)
+>	Weekly routine meeting (1 hour). Decided on the scenario topics and split them to 3 people. I was in creating a post on mobile and web (https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-5-Report-15.04.2021)
+
+>	Meeting about mockups (1.16 hour). Decided on the templates etc. (https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-6-Report-17.04.2021)
+
+>	Meeting about our own assigned scenario (1.33 hour). We made the main structures of the app. Decided on the design of the post creation page. 
+-	Meeting report (1 hour)
+>	Created the [meeting report](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-5-Report-15.04.2021)
+-	Searching for a good mockup web site(30-40 minutes)
+>	Checked a lot, couldn’t find one where all features are free and could work as a team.
+>	Best one is draw.io with its new name diagrams.net
+-	Creating a scenario for post(story) creation (30 minutes)
+>	Issue can be found [here](https://github.com/bounswe/2021SpringGroup9/issues/57)
+
+>	Wrote a back story for this scenario
+-	Adding a photo and a story for main page(mobile), adding the location subpage of creating a post page(mobile), adding the time selection subpage of creating a post page(mobile) (1.5 hour)
+>	Issue can be found [here](https://github.com/bounswe/2021SpringGroup9/issues/57)
+-	Creating a post page for website, editing the view page which our group members have already provided to fit into our scenario. (45 minutes)
+>	Issue can be found [here](https://github.com/bounswe/2021SpringGroup9/issues/57)
+-	Adding the mockups I have done to the wiki page. (15 minutes)
+>	Wiki page can be found here: [Creating Post](https://github.com/bounswe/2021SpringGroup9/wiki/Creating-Posts-Scenario-&-Mockup)
+
+</details>
