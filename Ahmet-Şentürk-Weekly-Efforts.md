@@ -66,10 +66,10 @@ You can see the details of the works for the tasks also by clicking on the task 
 
 ### Meetings
 
-* **Regular Weekly Meeting - 1 hour** 
+* **Regular Weekly Meeting (Meeting 5) - 1 hour** 
 <br /> We decided on the 3 scenarios which were: creating posts, viewing posts and exploring. Then we divided into 3 groups to do the mockups and each scenario is assigned to seperate group. The details of the meeting: [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-5-Report-15.04.2021).
 
-* **Mock-Up Template Meeting - 1 hour**
+* **Mock-Up Template Meeting (Meeting 6)- 1 hour**
 <br /> After creating scenarios, we gathered to create template for both android an web pages. The details of the meeting: [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-6-Report-17.04.2021).
 
 * **Customer Meeting - 1 hour**
@@ -77,11 +77,11 @@ You can see the details of the works for the tasks also by clicking on the task 
 
 ### Tasks
 * **Creating The Searching and Filtering Scenario - 1 hour and 20 mins** 
-<br /> Melih Özcan, Niyazi Ülke and I worked on together as a small group to create a searching and filtering scenario for a guest persona. My job was to write down the scenario step by step whic can be seen [here](https://github.com/bounswe/2021SpringGroup9/wiki/Searching-and-Filtering-Scenario-&-Mockup#scenario).
+<br /> Melih Özcan, Niyazi Ülke and I worked on together as a small group to create a searching and filtering scenario for a guest persona. My job was to write down the scenario step by step which can be seen [here](https://github.com/bounswe/2021SpringGroup9/wiki/Searching-and-Filtering-Scenario-&-Mockup#scenario).
 * **Creating The Android Mockup - 2 hours** 
-<br />Again with Melih Özcan and Niyazi Ülke we developed our mockup pages for andriod layout from our baseline template that we have decided before. Refer [here](https://github.com/bounswe/2021SpringGroup9/wiki/Searching-and-Filtering-Scenario-&-Mockup#mockups)
+<br />Again with Melih Özcan and Niyazi Ülke we developed our mockup pages after deciding on the persona and the scenario. We started with andriod with  layout from our baseline template that we have decided before on Meeting 6. Refer [here](https://github.com/bounswe/2021SpringGroup9/wiki/Searching-and-Filtering-Scenario-&-Mockup#mockups)
 * **Creating The Web Mockup - 2 hours and 30 mins** 
-<br />From anroid pages that we have created as a group, I developed the we mockup using the same resources with android mockup. Then I upload the we mockup pages to the wiki page.
+<br />From anroid pages that we have created as a group before, I developed the web mockup pages using the same resources with android mockup. Then I upload the web mockup pages to the wiki page, [here](https://github.com/bounswe/2021SpringGroup9/wiki/Searching-and-Filtering-Scenario-&-Mockup#mockups).
 * **Examining Mockup Platforms - 30 mins** 
 <br />Since I have used draw.io before, I've checked the platform to see whether we could use it for our mockups or not. Our team decided on using draw.io
 
