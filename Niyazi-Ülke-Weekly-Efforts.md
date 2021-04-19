@@ -42,3 +42,34 @@
    Related Issues: [Issue #28](https://github.com/bounswe/2021SpringGroup9/issues/28)
 
 ### Total Time: 7 hours 57 minutes
+</details> 
+<details> 
+<summary> <b> Week 3 (13.04.2021 - 20.04.2021) </b></summary>
+
+* **Meetings**
+    Attended three meetings this week.
+    1. [Customer Meeting on 14.04.2021](https://github.com/bounswe/2021SpringGroup9/wiki/Customer-Meeting-1-Report-14.04.2021) : _1 hour_
+    2. [Meeting on 15.04.2021](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-5-Report-15.04.2021) : _1 hour_
+    3. [Meeting on 17.04.2021](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-6-Report-17.04.2021) : _1 hour_
+
+* **Meeting Reports**
+    1. Took meeting notes during the customer meeting. Arranged my notes and published as a short [report](https://github.com/bounswe/2021SpringGroup9/wiki/Customer-Meeting-1-Report-14.04.2021). Also edited Questions to Customer page according to the answers of our customer. : _30 minutes_
+
+    Related Issues: [Issue #52](https://github.com/bounswe/2021SpringGroup9/issues/52), [Issue #59](https://github.com/bounswe/2021SpringGroup9/issues/59)
+
+* **Scenario and Mockups**
+    1. I worked with _Ahmet İbrahim Şentürk_ and _Melih Özcan_ to create a searching and filtering scenario for a guest persona. We brainstormed together and I focused on writing the persona and his background story. I also formatted what we wrote and uploaded to [our scenario page](https://github.com/bounswe/2021SpringGroup9/wiki/Searching-and-Filtering-Scenario-&-Mockup)  : _1 hour 20 minutes_
+    2. I worked with _Ahmet İbrahim Şentürk_ and _Melih Özcan_ to Android mockup. I was mostly assisting them and I added some features. : _2 hours_
+    3. _Ahmet İbrahim Şentürk_ created the web mockup. We went over it together and I did some changes. Then we uploaded the mockups. I wrote explanatory sentences for the mockups. : _1 hour 30 minutes_
+
+    Related Issues: [Issue #53](https://github.com/bounswe/2021SpringGroup9/issues/53)
+
+* **Changes to Requirements**
+    1. I did minor changes to requirements as mentioned in [Meeting on 17.04.2021](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-6-Report-17.04.2021) (saving posts, confidentiality agreement, slider in the explore page for time)
+: _10 minutes_
+
+
+### Total Time: 8 hours 30 minutes
+
+
+</details> 
