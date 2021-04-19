@@ -41,28 +41,65 @@
     - **Duration**: 1 Hour
     - **Category of Work Done**: Research
 
-* **Task-1**: I have read CmpE 352 and CmpE451 project ideas and ranked them. [#Issue23](https://github.com/bounswe/2021SpringGroup9/issues/23)
-    - **Duration**: 1 Hour
-    - **Category of Work Done**: Research
-
-* **Task-2**: I have looked into some other softwares and apps that have similar features to our project, I have also added a [table](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-Related-Software-Systems) comparing that app (Instagram) and our app-to-be. 
+* **Task-2**: I have looked into some other softwares and apps that have similar features to our project, I have also added a [table](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-Related-Software-Systems) comparing that app (Instagram) and our app-to-be. [#Issue28](https://github.com/bounswe/2021SpringGroup9/issues/28)
     - **Duration**: 30 Minutes
     - **Category of Work Done**: Wiki Documentation, Research
 
-https://github.com/bounswe/2021SpringGroup9/issues/28
+* **Task-3**: I have added some requirements to the related wiki [page.](https://github.com/bounswe/2021SpringGroup9/wiki/Requirements) I was specifically responsible for adding the requirements related to user profile page, notification and privacy. [#Issue39](https://github.com/bounswe/2021SpringGroup9/issues/39)
+    - **Duration**: 1 Hour
+    - **Category of Work Done**: Wiki Documentation
 
+* **Task-4**: I have added some questions that I thought were useful to the questions to customer [page.](https://github.com/bounswe/2021SpringGroup9/wiki/Questions-To-Customer)[#Issue29](https://github.com/bounswe/2021SpringGroup9/issues/29)
+    - **Duration**: 1 Hour
+    - **Category of Work Done**: Wiki Documentation, Customer Satisfaction
 
-This week I've first read the description of our assigned project. (The second one) I've created a comparison table comparing our app's features and that of Instagram's. I've also edited parts assigned to me in our requirements wiki page. Other than I've added a question in the "Questions for our customers" page.
 </details>
  
 <details>
 <summary><b>Week 3(06.04.2021 - 13.04.2021)</b></summary>
 
+###  Meetings
+
+* **Meeting4**: We've had a meeting where we talked about details related to the questions to ask the customers and we edited some parts of the requirements.
+    - **Duration**: 1 hour  
+    - **Category of Work Done**: Weekly Meeting
 
 </details>
 
 <details>
 <summary><b>Week 4(13.04.2021 - 19.04.2021)</b></summary>
+
+###  Meetings
+
+* **Meeting5**: We've talked about the general outline of our project and decided to create a template to have some sort of visual representation of our ideas. We split into 3 groups, each of which were responsible for dealing with a mockup scenario and I was assigned to the group which dealt with the explore page.
+    - **Duration**: 1 hour  
+    - **Category of Work Done**: Weekly Meeting
+
+* **Meeting6**: We've talked about the scenarios that each team wrote. We created the template as discussed using the [diagrams.net's](diagrams.net) drawing tool which was quite useful. We made some modifications to the requirements page.
+    - **Duration**: 1 hour  
+    - **Category of Work Done**: Weekly Meeting
+
+* **Meeting7**: This was the meeting where me, [Ahmet](https://github.com/bounswe/2021SpringGroup9/wiki/Ahmet-%C4%B0brahim-%C5%9Eent%C3%BCrk) and [Niyazi](https://github.com/bounswe/2021SpringGroup9/wiki/Niyazi-%C3%9Clke) talked about how the explore page flow was going to look like and function. We've decided to add a tag menu to choose tags from, a slider to choose the date from and one calendar if one wishes to specifically state a date. Our hero was Mehmet, a political science student at Boğaziçi University, who is interested in basketball. So, we made him choose the sports tag in the scenario. We designed the mockups in both Android and Web, and we put the results on the related wiki [page.](https://github.com/bounswe/2021SpringGroup9/wiki/Searching-and-Filtering-Scenario-&-Mockup)
+    - **Duration**: 2.5 hour  
+    - **Category of Work Done**: Mockup Scenarios, Design, Meeting
+
+
+### Tasks
+
+* **Task-1**: I have created a scenario for the explore page (searching and filtering scenario).I have made use of different repositories and thought of a user that would make sense in that scenario. 
+    - **Duration**: 1 Hour
+    - **Category of Work Done**: Design, Scenario
+* **Task-2**: I have written down the acceptance criteria that are required in our scenario and I've added them to our mockup scenario [page.](https://github.com/bounswe/2021SpringGroup9/wiki/Searching-and-Filtering-Scenario-&-Mockup)
+    - **Duration**: 1 Hour
+    - **Category of Work Done**: Wiki Documentation
+
+* **Task-3**: Along with my group members, we designed and drew the pages that would come up in our scenario using [draw.io.](https://app.diagrams.net/) We tried making it pleasing to the eye and also functional. We have also created the related [page](https://github.com/bounswe/2021SpringGroup9/wiki/Searching-and-Filtering-Scenario-&-Mockup) and added the scenario along with the screenshots. [#Issue54](https://github.com/bounswe/2021SpringGroup9/issues/54)
+    - **Duration**: 1 Hour
+    - **Category of Work Done**: Wiki Documentation
+
+
+
+
 
 
 </details>
