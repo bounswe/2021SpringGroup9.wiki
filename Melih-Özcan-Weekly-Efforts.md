@@ -1,6 +1,8 @@
 <details>
 <summary><b>Week 1(23.03.2021 - 30.03.2021)</b></summary>
 
+## Meetings
+
 * **Meeting1**: We got to know each other, listed the tasks that should be handled. We then assigned a task for each individual member. Some tasks are to be done with every one contributing to the whole and some were individual tasks.
     - **Duration**: 1 hour  
     - **Category of Work Done**: Weekly Meeting
