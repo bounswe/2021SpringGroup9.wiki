@@ -93,3 +93,61 @@ He hears about the app from a friend, but wants to check it before signing up.
 </p> 
 
 </details>
+
+<details>
+<summary>   Web Mockup </summary>
+
+
+
+**Mehmet starts exploring posts.**
+
+<p>
+<img src = "https://user-images.githubusercontent.com/35606355/115277409-ed8d9f00-a14c-11eb-952a-555a0f8876fd.png">
+</p> 
+
+**Mehmet filters sports stories.**
+
+<p>
+<img src = "https://user-images.githubusercontent.com/35606355/115277470-00a06f00-a14d-11eb-97e6-44e9f164d535.png">
+</p> 
+
+**Mehmet uses calendar and slider to filter by date.**
+<p>
+<img src = "https://user-images.githubusercontent.com/35606355/115277511-08f8aa00-a14d-11eb-9ab5-1e8ff1b1575b.png">
+</p> 
+
+**Now, there are 3 relevant posts left. Mehmet clicks on one of them to see the preview.**
+<p>
+<img src = "https://user-images.githubusercontent.com/35606355/115277530-0f872180-a14d-11eb-95bf-863c0fe29432.png">
+</p> 
+
+5**Mehmet clicks on the post again to see it.**
+<p>
+<img src = "https://user-images.githubusercontent.com/35606355/115277560-19a92000-a14d-11eb-9ee7-858c621a4d5a.png>
+</p> 
+
+**He wants to make a comment and clicks the comment button. However, he's a guest. He has to sign up first.**
+
+<p>
+<img src = "https://user-images.githubusercontent.com/35606355/115277586-22015b00-a14d-11eb-8c18-a370ca8fffa9.png">
+</p> 
+
+**He fills in the fields to sign up.**
+
+<p>
+<img src = "https://user-images.githubusercontent.com/35606355/115277620-2d548680-a14d-11eb-8550-73708d5dbf15.png">
+</p> 
+
+**After signing up, he is redirected to the post.**
+
+<p>
+<img src = "https://user-images.githubusercontent.com/35606355/115277646-36ddee80-a14d-11eb-98cd-0185d49ab6db.png">
+</p> 
+
+**He is now able to like the post.**
+
+<p>
+<img src = "https://user-images.githubusercontent.com/35606355/115277673-3e04fc80-a14d-11eb-8277-22635103325d.png">
+</p> 
+
+</details>
