@@ -44,7 +44,6 @@
 
 </details>
 
-/details>
 
 <details> 
 <summary> <b> Week 4 (13.04.2021 - 20.04.2021) <\b></summary>
