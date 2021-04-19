@@ -37,7 +37,11 @@ He starts to think about it, he thinks about his good memories and how he decide
 <img src="https://user-images.githubusercontent.com/48022538/115274092-fa0ff880-a148-11eb-8475-cf75539e182f.jpg">
 
 2. He chooses Bogazici University as location to add to his story.
+<img src="https://user-images.githubusercontent.com/56360407/115276064-43f9de00-a14b-11eb-8b65-52f59ed225b1.jpg">
+
 3. He adds the date as "1982, December".
+<img src="https://user-images.githubusercontent.com/56360407/115276213-70155f00-a14b-11eb-82ef-559d01432e5f.jpg">
+
 4. He then tags his friends to the story, so that they remember that day together.
 5. He tags specific topics to the story.
 6. He clicks on "Multimedia" and chooses a picture of university.
@@ -49,6 +53,13 @@ He starts to think about it, he thinks about his good memories and how he decide
 
 ### Web
 
+1. He is on the main page and clicks on + button to post a story.
+2. He is on the creation page. He specifies the information of the story. (Specifying the information steps are the same ones for mobile app)
+<img src="https://user-images.githubusercontent.com/56360407/115276899-4d377a80-a14c-11eb-965b-fd127eeb3a94.jpg">
+
+3. He clicks the post button and now is on the page of the published story.
+<img src="https://user-images.githubusercontent.com/56360407/115276803-2bd68e80-a14c-11eb-9656-705b4e1d1487.jpg">
+
 ## References
 
 * https://www.hurriyet.com.tr/gundem/vapur-sefer-saatlerinde-degisiklik-40839878
@@ -56,3 +67,6 @@ He starts to think about it, he thinks about his good memories and how he decide
 * http://www.leblebitozu.com/eski-beyoglunu-anlatan-mutlaka-okumaniz-gereken-11-oyku/
 * https://haberler.boun.edu.tr/tr/haber/dunya-kentlerini-gezen-duvarlarin-otesinde-projesi-bogazicinde
 * https://tanitim.boun.edu.tr/nuri-bilge-ceylan
+* https://tr.wikipedia.org/wiki/Nuri_Bilge_Ceylan
+* https://universityinnovation.org/wiki/School:Boğaziçi_University
+* https://en.wikipedia.org/wiki/Boğaziçi_University
