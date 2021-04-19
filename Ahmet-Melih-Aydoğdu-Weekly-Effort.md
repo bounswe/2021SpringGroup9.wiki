@@ -98,15 +98,15 @@ job easier for the assignment of the week.
 ### Meeting
 * **Weekly Meeting - 1 hour - Meeting** 
 
-* **Arranged Meeting - 1 hour and 10 minutes - Meeting**
+* **Arranged Meeting 1 - 1 hour and 10 minutes - Meeting**
 
-* **Arranged Meeting - 1 hour and 20 minutes - Meeting**
+* **Arranged Meeting 2 - 1 hour and 20 minutes - Meeting**
  
 
 ### Tasks
 * **Research Drawing Application - 1 hour - Research**
 
-* **Meeting Notes for Arranged Meeting - 45 minutes - Wiki**
+* **Meeting Notes for Arranged Meeting 1 - 45 minutes - Wiki**
 
 * **Create User Persona - 30 minutes - Wiki**
 
