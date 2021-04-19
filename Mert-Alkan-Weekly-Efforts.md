@@ -88,7 +88,9 @@
 <summary><b>3rd week personal efforts</b></summary>
 
 
-*	Meetings and Customer Meeting (3.5 hours)
+-	Meetings and Customer Meeting (4.5 hours)
+>	We asked our questions to our TA. Questions and answers can be found [here](https://github.com/bounswe/2021SpringGroup9/wiki/Questions-To-Customer)
+
 >	Weekly routine meeting (1 hour). Decided on the scenario topics and split them to 3 people. I was in creating a post on mobile and web. That meeting report can be found [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-5-Report-15.04.2021)
 
 >	Meeting about mockups (1.16 hour). Decided on the templates etc. This meeting report can be found [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-6-Report-17.04.2021)
