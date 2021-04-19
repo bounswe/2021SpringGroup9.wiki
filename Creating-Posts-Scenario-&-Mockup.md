@@ -39,3 +39,11 @@ He starts to think about it, he thinks about his good memories and how he decide
 8. He clicks on "enter" and posts the story. 
 9. He has a public account so everyone can view his post. 
 10. He clicks post and views post.
+
+## Mockups
+
+### Android
+
+### Web
+
+## References
