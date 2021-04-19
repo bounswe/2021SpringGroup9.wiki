@@ -76,5 +76,13 @@ You can see the details of the works for the tasks also by clicking on the task 
 <br /> We asked our questions to the customer. The details of the meeting: [here](https://github.com/bounswe/2021SpringGroup9/wiki/Customer-Meeting-1-Report-14.04.2021)
 
 ### Tasks
+* **Creating The Searching and Filtering Scenario- 1 hour and 20 mins** 
+<br /> Melih Özcan, Niyazi Ülke and I worked on together as a small group to create a searching and filtering scenario for a guest persona. My job was to write down the scenario step by step whic can be seen [here](https://github.com/bounswe/2021SpringGroup9/wiki/Searching-and-Filtering-Scenario-&-Mockup#scenario).
+* **Creating The Android Mockup- 2 hours** 
+<br />Again with Melih Özcan and Niyazi Ülke we developed our mockup pages for andriod layout from our baseline template that we have decided before. Refer [here](https://github.com/bounswe/2021SpringGroup9/wiki/Searching-and-Filtering-Scenario-&-Mockup#mockups)
+* **Creating The Web Mockup- 2 hours and 30 mins** 
+<br />From anroid pages that we have created as a group, I developed the we mockup using the same resources with android mockup. Then I upload the we mockup pages to the wiki page.
+
+See [issue 58](https://github.com/bounswe/2021SpringGroup9/issues/58)
 
 </details>
