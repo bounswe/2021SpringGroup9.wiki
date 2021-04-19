@@ -121,7 +121,7 @@ He hears about the app from a friend, but wants to check it before signing up.
 <img src = "https://user-images.githubusercontent.com/35606355/115277530-0f872180-a14d-11eb-95bf-863c0fe29432.png">
 </p> 
 
-5**Mehmet clicks on the post again to see it.**
+**Mehmet clicks on the post again to see it.**
 <p>
 <img src = "https://user-images.githubusercontent.com/35606355/115277560-19a92000-a14d-11eb-9ee7-858c621a4d5a.png>
 </p> 
