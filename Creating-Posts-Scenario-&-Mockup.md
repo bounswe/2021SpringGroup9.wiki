@@ -23,7 +23,7 @@ He wants to inspire future generations by sharing his memories and experiences.
 * **1.1.2.4.7**: Users shall be able to tag their stories with specific topics.
 * **1.1.2.4.8**: There shall be a create post button in both android and web at the end of the main page.
 
-## Scenario:
+## Scenario
 
 Nuri Bilge Ceylan returns home from a alumni meeting.
 He lays down to get some rest, then a moment from university comes up to his head which reminds him cinema club of the university.
