@@ -1,4 +1,64 @@
 ## Week 1
 ## Week 2
 This week I've first read the description of our assigned project. (The second one) I've created a comparison table comparing our app's features and that of Instagram's. I've also edited parts assigned to me in our requirements wiki page. Other than I've added a question in the "Questions for our customers" page. 
-## Week 2
+<details>
+<summary><b>Week 3</b></summary>
+
+- Our first meeting was hold at 8PM-9PM 26th of March (1 hour)
+
+> We met each other and after that we talked about our jobs for this week's assignment.
+
+> We chose a communicator for our group.
+
+> We assigned different tasks to each one of us for this week.
+
+
+- I was issued with creating a homepage for our wiki. (20 minutes)
+
+> Link for the [issue.](https://github.com/bounswe/2021SpringGroup9/issues/5)
+
+> I watched a video about how to create a wiki page. This is the [link](https://www.youtube.com/watch?v=4B0XNThjO0E) for that video: 
+
+> I checked out some of the older repos for this course.
+
+> [Link](https://github.com/bounswe/2021SpringGroup9/wiki) for the wiki home page.
+
+- Each of us were to find GitHub repos that we thought was interesting. I searched on GitHub Explore and Google. (2 hours)
+
+> Link for the [issue.](https://github.com/bounswe/2021SpringGroup9/issues/12)
+
+> I came across Detectron first [here(betterprogramming.pub)](https://betterprogramming.pub/a-curated-list-of-57-amazing-github-repositories-for-every-python-developer-67dc2cd8d0bc) than [here(analyticsvidhya.com)](https://www.analyticsvidhya.com/blog/2018/02/top-5-github-repositories-january-2018/) aswell.
+
+> I found out there is a newer ground-up rewrite of this project named Detectron2.
+
+> Links for [Detectron](https://github.com/facebookresearch/Detectron) and [Detectron2 ](https://github.com/facebookresearch/detectron2)
+
+> Detectron2 has great documents here: [Detectron2 Documentation](https://detectron2.readthedocs.io/en/latest/)
+
+> I watched videos about this repository. These are the links: [AINetwork](https://www.youtube.com/watch?v=uZ5UR5aJubY) and [PyTorch](https://www.youtube.com/watch?v=egs0XN-xjA0)
+
+- Creating my own wiki page. (30 minutes) (Finding a photo took more time than the text)
+
+> Link for the [issue.](https://github.com/bounswe/2021SpringGroup9/issues/11)
+
+- Each of us were to research and learn about Git. (3 hours)
+
+> Link for the [issue.](https://github.com/bounswe/2021SpringGroup9/issues/15)
+
+> I watched videos about Git such as these:
+
+> [Traversy Media Youtube](https://www.youtube.com/watch?v=SWYqp7iY_Tc)
+
+> [David Mahler Youtube](https://www.youtube.com/watch?v=FyAAIHHClqI)
+
+> [Git for ages 4 and up](https://www.youtube.com/watch?v=1ffBJ4sVUb4)
+
+> I searched about a problem on the internet that has come up to my head whilst watching these videos.
+
+- Contributed to our [Research on Git](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-Git) page. (20 minutes)
+
+> I added text to [What is Git?](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-Git#what-is-git) section.
+
+- Writing down my personal efforts, refinding and listing the links. (1 hour)
+
+</details>
