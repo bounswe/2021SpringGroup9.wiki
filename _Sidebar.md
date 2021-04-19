@@ -15,7 +15,7 @@
 * [Questions to Customer](https://github.com/bounswe/2021SpringGroup9/wiki/Questions-To-Customer)
 * Scenarios and Mockups
   * Creating Posts
-  * Viewing Posts
+  * [Viewing Posts](https://github.com/bounswe/2021SpringGroup9/wiki/Viewing-Posts-Scenario-&-Mockup)
   * Exploring
 ### Meeting Reports
 * [Meeting 1 (26.03.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-1-Report-26.03.2021)
