@@ -1,4 +1,4 @@
-<img src="https://user-images.githubusercontent.com/48022538/112858624-b92d4280-90ba-11eb-803d-7cbc6b47d3d9.jpeg" width="100" height="100">
+<img src="https://user-images.githubusercontent.com/48022538/112858624-b92d4280-90ba-11eb-803d-7cbc6b47d3d9.jpeg" width="480" height="360">
 
 Hello, my name is Ahmet Melih. I prefer to be called Melih.
 
