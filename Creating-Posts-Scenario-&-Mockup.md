@@ -7,7 +7,7 @@ He was not a bright student but he was passionate about art.
 He improved himself in cinema, art and philosophy thanks to cinema club and university's library.
 He wants to inspire future generations by sharing his memories and experiences. 
 
-## Precondition
+## Preconditions
 * User is signed up and logged in.
 * User is on the main page.
 
