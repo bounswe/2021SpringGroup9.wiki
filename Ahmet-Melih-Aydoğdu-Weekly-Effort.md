@@ -118,10 +118,13 @@ job easier for the assignment of the week.
 * **Add Story to Mockup - 20 minutes - Wiki - [Issue #56](https://github.com/bounswe/2021SpringGroup9/issues/56)**
 <br /> I added a story for Creating Scenaorios mockup. I researched a text for our user persona.
 
-* **Create After Post Mockup - 40 minutes - Wiki - [Issue #56](https://github.com/bounswe/2021SpringGroup9/issues/56)**
+* **Create After Post Mockup - 50 minutes - Wiki - [Issue #56](https://github.com/bounswe/2021SpringGroup9/issues/56)**
 <br /> I created the mockup for after post screen. After posting the story, user will review the story. User can see the comments in this screen. It is added to Creating Scenarios page.
 
 * **Add Requiremements - 5 minutes - Wiki - [Issue #56](https://github.com/bounswe/2021SpringGroup9/issues/56)**
 <br /> I added the requirements that were specified in the meeting 6 notes to the requirement page.
+
+* **Add Mockups to Wiki - 15 minutes - Wiki - [Issue #56](https://github.com/bounswe/2021SpringGroup9/issues/56)**
+<br /> I added the mockups I created to the [Creating Post](https://github.com/bounswe/2021SpringGroup9/wiki/Creating-Posts-Scenario-&-Mockup) wiki page.
 
 </details>
