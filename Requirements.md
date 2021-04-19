@@ -25,6 +25,7 @@
   * **1.1.2.1 Sign Up** 
     * **1.1.2.1.1** Guests shall be able to sign up as a user via providing their name, surname and e-mail address, and choosing a username and password. 
     * **1.1.2.1.2** Guests shall be able to sign up via their Google or Facebook accounts.
+    * **1.1.2.1.3** Terms of use must be accepted to sign up.  
   * **1.1.2.2 Sign In**
     * **1.1.2.2.1** Users shall be able to sign in with their username or e-mail address and password.
     * **1.1.2.2.2** There shall be a "Forgotten Password" button in case user forgets her password.
@@ -53,21 +54,23 @@
     * **1.1.2.7.1** Users shall be able to leave comments on the posts.
     * **1.1.2.7.2** Users should be able to reference other comments, posts, or users in their comments.
     * **1.1.2.7.3** Users shall be able to like posts by clicking a button.
-  * **1.1.2.8 Following Users**
-    * **1.1.2.8.1** Users shall be able to follow the users with public profiles.
-    * **1.1.2.8.2** Users shall be able to send follow requests to private profiles.
-  * **1.1.2.9 User Profile Page**
-    * **1.1.2.9.1** Users shall be able to edit their bios and other information that is displayed.
-    * **1.1.2.9.2** Users shall have a feed to display their activities.
-    * **1.1.2.9.3** Users shall be able to choose whether the profile page will be accessible to other people and to which extent.
-  * **1.1.2.10 Notification**
-    * **1.1.2.10.1** Users shall be notified when they come across a place that is registered in the app's database. (You are passing by Mithat Alam Film Merkezi).
-    * **1.1.2.10.2** Users shall be notified when the anniversary of a certain event comes near. 
-    * **1.1.2.10.3** Users shall be notified for an upcoming or a past event nearby including a contact. 
-    * **1.1.2.10.4** Users shall be notified in the case that they are no too active on the app on a regular basis.
-  * **1.1.2.11 Reporting**
-    * **1.1.2.11.1** Users shall be able to report users, posts, or comments that they seem inappropriate.
-    * **1.1.2.11.2** Report of a content shall notify admins.
+ * **1.1.2.8 Saving Posts**
+    * **1.1.2.8.1** Users shall be able to save the posts that they like to easily access them later.
+  * **1.1.2.9 Following Users**
+    * **1.1.2.9.1** Users shall be able to follow the users with public profiles.
+    * **1.1.2.9.2** Users shall be able to send follow requests to private profiles.
+  * **1.1.2.10 User Profile Page**
+    * **1.1.2.10.1** Users shall be able to edit their bios and other information that is displayed.
+    * **1.1.2.10.2** Users shall have a feed to display their activities.
+    * **1.1.2.10.3** Users shall be able to choose whether the profile page will be accessible to other people and to which extent.
+  * **1.1.2.11 Notification**
+    * **1.1.2.11.1** Users shall be notified when they come across a place that is registered in the app's database. (You are passing by Mithat Alam Film Merkezi).
+    * **1.1.2.11.2** Users shall be notified when the anniversary of a certain event comes near. 
+    * **1.1.2.11.3** Users shall be notified for an upcoming or a past event nearby including a contact. 
+    * **1.1.2.11.4** Users shall be notified in the case that they are no too active on the app on a regular basis.
+  * **1.1.2.12 Reporting**
+    * **1.1.2.12.1** Users shall be able to report users, posts, or comments that they seem inappropriate.
+    * **1.1.2.12.2** Report of a content shall notify admins.
 </details>
 
 <details>
