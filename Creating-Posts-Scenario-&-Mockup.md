@@ -34,7 +34,7 @@ He starts to think about it, he thinks about his good memories and how he decide
 3. He adds the date as "1982, December".
 4. He then tags his friends to the story, so that they remember that day together.
 5. He tags specific topics to the story.
-6. He clicks on "add multimedia" and chooses a picture of university.
+6. He clicks on "Multimedia" and chooses a picture of university.
 7. He writes down his thoughts and memories about the university and adds a title.
 8. He clicks on "post" and posts the story.
 9. He reviews his own post after posting.
