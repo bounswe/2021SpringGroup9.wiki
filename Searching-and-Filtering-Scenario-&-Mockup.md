@@ -25,15 +25,14 @@ He hears about the app from a friend, but wants to check it before signing up.
 2. He realizes that there are too many stories posted from Bogazici University, so, he decides to use filters to see the posts that interest him more.
 3. Mehmet uses the sports tag since he is interested in basketball first.
 4. But again, Mehmet is not happy with the results, there are too many of them. 
-5. Mehmet then uses the slider to filter the dates of the stories, he wants to see the stories from 2010 when Turkey hosted Basketball World Championship and lost the final game to USA.
+5. Mehmet then uses the slider to filter the dates of the stories, he wants to see the stories from 2019 when there were heaps of friendly football games between universities.
 7. He then clicks to see the details of a story from the results and starts reading it. 
-8. He gets goosebumps while reading the story and wants to write a comment under the post.
-9. However because he is a guest user system does not allows him to comment on a post and navigates him to the sign-in page. 
-10. Since he does not have an account he clicks on the sign-up button.
-11. He then enters his name, surname, username, e-mail and password. 
-12. After that, the e-mail verification page is opened.
-13. Mehmet opens his mailbox, then sees the e-mail coming from the site.
-14. He then clicks the link for verification and the site navigates him to the story page where he can comment now!
+8. He gets goosebumps while reading the story of the Sultans game wishing to be a member of that team, and wants to like the post.
+9. However because he is a guest user system does not allows him to like a post and navigates him to the sign-up page.  
+10. He then enters his name, surname, username, e-mail and password. 
+11. After that, the e-mail verification page is opened.
+12. Mehmet opens his mailbox, then sees the e-mail coming from the site.
+13. He then clicks the link for verification and the site navigates him to the story page, he can like it now!
 
 ## Mockups
 <details>
