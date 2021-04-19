@@ -55,7 +55,7 @@ He starts to think about it, he thinks about his good memories and how he decide
 <img src="https://user-images.githubusercontent.com/48022538/115274204-1a3fb780-a149-11eb-8661-83b010d95716.jpg">
 
 8. He clicks on "post" and posts the story. Then, he reviews his own post after posting.
-<img src="https://user-images.githubusercontent.com/48022538/115274315-304d7800-a149-11eb-8a60-da3b044e3214.jpg" width="1500" height="730">
+<img src="https://user-images.githubusercontent.com/48022538/115274315-304d7800-a149-11eb-8a60-da3b044e3214.jpg" width="1600" height="700">
 
 ### Web
 
