@@ -34,3 +34,31 @@ He is a long time user of our app, so when he gets bored or tired, he opens the 
 7. He also likes the story, because he enjoyed reading her experiences and also he liked the photos that she took . 
 8. He returns to the main page. While scrolling, he sees a post that has an advertisement.
 9. He reports it to the admins.
+
+
+## Mockups
+- TODO
+
+
+## References
+<details>
+<summary> Image References </summary>
+
+[Profile photos](https://www.istockphoto.com/tr/foto%C4%9Fraf/happy-multiethnic-peoples-headshot-gm493763323-40467406)
+
+[Istanbul picture](https://www.aa.com.tr/en/pg/foto-galeri/sunrise-in-istanbul-)
+
+[Hagia Sophia picture](https://www.pexels.com/photo/hagia-sophia-museum-3969150/)
+
+[First ad](https://commons.wikimedia.org/wiki/File:McDonald%27s_Daegu-duryu-DT_branch_20161010_134812.jpg) 
+
+[Second ad](https://www.istockphoto.com/tr/foto%C4%9Fraf/porto-ayutthayview-gitmek-bangpa-i%C3%A7inde-mcdonalds-restoran-ayutthaya-tayland-bir-gm1040399894-278522816)
+
+[First picture of first Homepage post](https://www.thephoblographer.com/2019/03/29/the-6-best-places-for-street-photography-beginners-to-shoot-in-london/) 
+
+[Second picture of first Homepage post](https://tanselpolat.com/galeri/sokak-cekimleri/)
+
+[First picture of second Reporting post](https://www.pexels.com/photo/man-wearing-brown-bubble-jacket-standing-near-the-ocean-373902/) 
+
+[Second picture of second Reporting post](https://cityofpoughkeepsie.com/wp-content/uploads/2019/04/ymca_fb-1024x536.png)
+</details>
