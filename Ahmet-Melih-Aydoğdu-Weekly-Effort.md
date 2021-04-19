@@ -80,7 +80,7 @@ job easier for the assignment of the week.
 <br /> The requirements and questions to customer were reviewed. Some changes were made and some changes were distributed. A meeting with customer will be arranged. Meeting report is [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-4-Report-07.04.2021):
 
 ### Tasks
-* **Meeting Notes - 45 minutes - Wiki**
+* **Meeting Notes - 45 minutes - Wiki - [Issue #65](https://github.com/bounswe/2021SpringGroup9/issues/65)**
 <br /> I took notes in the meeting 4 and added it to wiki after editing. The meeting report is [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-4-Report-07.04.2021).
 
 * **Email to Assistan - 10 minutes - Communication - [Issue #45](https://github.com/bounswe/2021SpringGroup9/issues/45)**
