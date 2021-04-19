@@ -67,5 +67,7 @@ He is a long time user of our app, so when he gets bored or tired, he opens the 
 <summary> Travelling Blog </summary>
 
  [Münich](https://www.nomadicmatt.com/travel-guides/germany-travel-tips/munich/)
+
+ [McDonald's](https://www.charlotteburgerblog.com/mcdonalds/)
 </details>
 
