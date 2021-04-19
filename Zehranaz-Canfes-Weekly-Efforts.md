@@ -131,6 +131,14 @@ These are not entirely free so we decided on draw.io.
     - **Duration**: 10 minutes
     - **Type of Work**: Wiki
 
+5. **Task**: Add the created mockups to wiki [Creating Posts Scenario & Mockup](https://github.com/bounswe/2021SpringGroup9/wiki/Creating-Posts-Scenario-&-Mockup).
+    - **Duration**: 20 minutes
+    - **Type of Work**: Wiki
+
+6, **Task**: Create the web homepage for the Creating Posts Mockup. This can be accessed in [Creating Posts Scenario & Mockup](https://github.com/bounswe/2021SpringGroup9/wiki/Creating-Posts-Scenario-&-Mockup) under Web 1).
+    - **Duration**: 45 minutes
+    - **Type of Work**: Mockup
+
 
 ### Wiki Pages that I edited
 * [Requirements](https://github.com/bounswe/2021SpringGroup9/wiki/Requirements)
