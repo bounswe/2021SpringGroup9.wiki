@@ -83,6 +83,6 @@ You can see the details of the works for the tasks also by clicking on the task 
 * **Creating The Web Mockup- 2 hours and 30 mins** 
 <br />From anroid pages that we have created as a group, I developed the we mockup using the same resources with android mockup. Then I upload the we mockup pages to the wiki page.
 
-See [issue 58](https://github.com/bounswe/2021SpringGroup9/issues/58)
+_See [issue 58](https://github.com/bounswe/2021SpringGroup9/issues/58)_
 
 </details>
