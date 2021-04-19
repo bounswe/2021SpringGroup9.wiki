@@ -159,3 +159,5 @@ He hears about the app from a friend, but wants to check it before signing up.
 </p> 
 
 </details>
+
+[Source of photo](https://www.gazetebirlik.com/haber/hazirlik-macinin-galibi-bogazici-sultans-9631/)</sup></sub>
