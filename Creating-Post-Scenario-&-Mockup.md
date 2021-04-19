@@ -14,14 +14,14 @@ He wants to inspire future generations by sharing his memories and experiences.
 * He wants to create a post and add multimedia to it
 
 ## Acceptance Criteria:
-* 1.1.2.4.1 Users shall be able to create posts by selecting a location.
-* 1.1.2.4.2 Users shall allow location services to find their current location and add a story to it.
-* 1.1.2.4.3 Users shall be able to add pictures to their stories.
-* 1.1.2.4.4 Users shall be able to choose to share their posts via other social platforms after they create them.
-* 1.1.2.4.5 Users shall be able to add date and time to their posts as they remember their memories. This date and time may be in the form as the user remembers it.(date & time eklemek zorunlu olacak mi?)
-* 1.1.2.4.5 Users should add date and time to their posts as they remember their memories. This date and time can be in the form as the user remembers it. They can be entered at the desired specific level.
-* 1.1.2.4.6 Users shall be able to tag people and specific topics to stories.
-* 1.1.2.4.7 There shall be a create post button in both android and web.
+* **1.1.2.4.1**: Users shall be able to create posts by selecting a location.
+* **1.1.2.4.2**: Users shall allow location services to find their current location and add a story to it.
+* **1.1.2.4.3**: Users shall be able to add pictures to their stories.
+* **1.1.2.4.4**: Users shall be able to choose to share their posts via other social platforms after they create them.
+* **1.1.2.4.5**: Users shall be able to add date and time to their posts as they remember their memories. This date and time may be in the form as the user remembers it.(date & time eklemek zorunlu olacak mi?)
+* **1.1.2.4.5**: Users should add date and time to their posts as they remember their memories. This date and time can be in the form as the user remembers it. They can be entered at the desired specific level.
+* **1.1.2.4.6**: Users shall be able to tag people and specific topics to stories.
+* **1.1.2.4.7**: There shall be a create post button in both android and web.
 
 ## Scenario:
 
