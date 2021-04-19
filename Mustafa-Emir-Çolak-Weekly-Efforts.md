@@ -67,7 +67,7 @@
     - Type of Work: Requirements, Wiki Documentation
     - Relevant issues: https://github.com/bounswe/2021SpringGroup9/issues/61
 
-- Task: Outlined enumerated scenario steps for viewing posts scenario. After the sixth meeting, edited the scenario to make it follow scenario format and added the new requirements. 
+- Task: Outlined enumerated scenario steps for viewing posts scenario. After the sixth meeting, edited the scenario to make it follow scenario format and added the new requirements to acceptance criteria. 
     - Duration: 1 hour
     - Type of Work: Scenario&Mockup, Wiki Documentation
     - Relevant issues: https://github.com/bounswe/2021SpringGroup9/issues/60
