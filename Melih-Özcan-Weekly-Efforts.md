@@ -7,6 +7,8 @@
     - **Duration**: 1 hour  
     - **Category of Work Done**: Weekly Meeting
 
+### Tasks
+
 * **Task-1**: I have created a personal wiki page to describe and introduce me. The page includes a photo of me along with a brief desciption of who I am. 
     - **Duration**: 30 Minutes  
     - **Category of Work Done**: Wiki Documentation
