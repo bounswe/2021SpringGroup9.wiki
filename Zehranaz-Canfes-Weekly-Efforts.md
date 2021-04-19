@@ -99,3 +99,35 @@
 * [Requirements](https://github.com/bounswe/2021SpringGroup9/wiki/Requirements)
 
 </details>
+
+<details> 
+<summary> <b> Week 4 (13.04.2021 - 19.04.2021) </b></summary>
+
+* **Meeting #1**: Discussed the requirements and what to change about them. We decided on how the main page and other pages will look like and decided to create a template. We splitted the scenarios in 3 groups and I got the group to Create Posts Scenario. [Meeting 5](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-5-Report-15.04.2021).
+    - **Duration**: 1 hour
+    - **Type of Work**: Weekly Meeting
+
+* **Meeting #2**: Each team has written the scenarios and thus we start to decide on the mockups. We created an Android and Web template and shared via Discord. We decided to expand the Requirement. Each team continued with the mockups and I was with creating posts team. [Meeting 6](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-6-Report-17.04.2021).
+    - **Duration**: 70 minutes
+    - **Type of Work**: General Scenario and Mockup Meeting
+
+* **Meeting #3**: This meeting was among three people (Ahmet Melih Aydoğdu, Mert Alkan and me). We are the team to build the create posts scenario and mockups. We had a meeting where we decided on how **Creating Post** page on Android will look like and discussed how a user can add the date.We decided that there should be different sliders for each step. This way, users can add time as they remember it. We discussed the details of the scenario. We created a main page and create post template. Decided on how a user will create a post and share it. Some new requirements mentioned in [Meeting 6 Report](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-6-Report-17.04.2021) under Decisions 3. i, ii, iii, iv. will be added to the Requirements. Decided wiki page must be created for the mockup and scenario 1.
+     - **Duration**: 80 minutes
+     - **Type of Work**: Create Posts Scenario and Mockup Meeting
+
+1. **Task**: Create Scenario for Creating Posts ([Issue #57](https://github.com/bounswe/2021SpringGroup9/issues/57)). I have looked at different repositories and we talked within our team about the scenarios. We have built it step by step. I have written the Acceptance Criteria and expanded the scenario.
+    - **Duration**: 1 hour
+    - **Type of Work**: Scenario
+2. **Task**: Create Mockups for adding People, Tags and Multimedia to the new created post. I have used draw.io for this. [Creating Posts](https://github.com/bounswe/2021SpringGroup9/wiki/Creating-Posts-Scenario-&-Mockup).([Issue #57](https://github.com/bounswe/2021SpringGroup9/issues/57))
+    - **Duration**: 2 hours
+    - **Type of Work**: Mockup
+
+3. **Task**: Create wiki page for the mockups. [Creating Posts Scenario & Mockup](https://github.com/bounswe/2021SpringGroup9/wiki/Creating-Posts-Scenario-&-Mockup).
+    - **Duration**: 10 minutes
+    - **Type of Work**: Wiki
+
+
+### Wiki Pages that I edited
+* [Requirements](https://github.com/bounswe/2021SpringGroup9/wiki/Requirements)
+* [Creating Posts Scenario & Mockup](https://github.com/bounswe/2021SpringGroup9/wiki/Creating-Posts-Scenario-&-Mockup)
+</details>
