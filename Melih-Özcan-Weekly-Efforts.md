@@ -3,22 +3,22 @@
 
 * **Meeting1**: We got to know each other, listed the tasks that should be handled. We then assigned a task for each individual member. Some tasks are to be done with every one contributing to the whole and some were individual tasks.
     - **Duration**: 1 hour  
-    - **Type of Work**: Weekly Meeting
+    - **Category of Work Done**: Weekly Meeting
 
 * **Task-1**: I have created a personal wiki page to describe and introduce me. The page includes a photo of me along with a brief desciption of who I am. 
     - **Duration**: 30 Minutes  
-    - **Type of Work**: Wiki Documentation
+    - **Category of Work Done**: Wiki Documentation
 * **Task-2**: I have searched for useful and well-defined GitHub repositories. I've found Apache Spark's GitHub page very compelling and pleasing to the eye. I've added the description to the [Useful GitHub Repositories](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-GitHub-Repositories) page in our wiki document.
     - **Duration**: 30 Minutes  
-    - **Type of Work**: Research, Wiki Documentation
+    - **Category of Work Done**: Research, Wiki Documentation
 
 * **Task-3**: I have created a custom sidebar in our wiki to make it more convenient to navigate.
     - **Duration**: 40 Minutes  
-    - **Type of Work**: Wiki Documentation
+    - **Category of Work Done**: Wiki Documentation
 
 * **Task-4**: I have created a custom sidebar in our wiki to make it more convenient to navigate.
     - **Duration**: 40 Minutes  
-    - **Type of Work**: Wiki Documentation
+    - **Category of Work Done**: Wiki Documentation
 
 </details>
 <details>
