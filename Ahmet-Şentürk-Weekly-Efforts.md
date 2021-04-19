@@ -1,5 +1,31 @@
 <details> 
 <summary> <b> Week 1 (23.03.2021 - 30.03.2021) </b></summary>
+## Summary - Type of Work
+
+1. At the very first week of the Softwaree Engineering course, our team initially decided on a meeting day and time, to discuss the things that we have covered on the first class and the first assignment. We have agreed on some crucial details like the first version of our communication plan as well as the task allocation of the first assignment. You can see the our first meeting report, written by Niyazi Ulke, [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-1-Report-26.03.2021). 
+2. My task for this week was to create the wiki page for the documentation on our research for useful GitHub repositories. I have created the [page](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-GitHub-Repositories) and add the first comments. 
+3. Like my teammates, I conducted a research on GitHub repositories and document the my favorite one for out wiki page, Transformers GitHub repository. It is an NLP repository which is crucial for everybody dealing with ML/IE related subjects. You can see my detailed documentation about it [here](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-GitHub-Repositories#transformers)
+4. I have created [my personal wiki page](https://github.com/bounswe/2021SpringGroup9/wiki/Ahmet-İbrahim-Şentürk)
+5. Finally for this week, I have discovered the basics of GitHub from Wikipedia and various websites.
+
+
+
+## Time Table - Effort Tracking
+
+I kept track of the time I've spent on the tasks with a MacBook application "Be Focused". It is easy to use; you can open it from top bar and enter a task name for each task.
+
+You can see the details of the works for the tasks also by clicking on the task names.
+
+|| Task | Time Spent |
+| - | ------ | ------ |
+|1| [Team Meeting](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-1-Report-26.03.2021)^ | ~ 1 hr  |
+|2| Creating [Research Wiki Page about GitHub Repositories](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-GitHub-Repositories)| ~ 5 mins |
+|3| Conducting [Research on GitHub Repositories](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-GitHub-Repositories#transformers) | 1 hr 40 mins |
+|3| Creating [Personal Wiki Page](https://github.com/bounswe/2021SpringGroup9/wiki/Ahmet-İbrahim-Şentürk) on GitHub | 20 mins
+|5| [Research on GitHub Basics](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-Git)^^ | 30 mins |
+
+^ _The report of the meeting is written by Niyazi Ulke_
+^^ _This is our team's page, I did not contribute to this page. My teammates were faster than me filing the page_ 
 </details>
 
 <details> 
