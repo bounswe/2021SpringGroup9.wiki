@@ -24,7 +24,7 @@
 </details>
 
 <details> 
-<summary> <b> Week 2 (06.04.2021 - Current) <\b></summary>
+<summary> <b> Week 3 (06.04.2021 - 13.04.2021) <\b></summary>
 
 - Task: Attended our fourth group meeting.
     - Duration: 1 hour  
@@ -41,5 +41,32 @@
     - Type of Work: Documentation
     - Relevant links: https://github.com/bounswe/2021SpringGroup9/wiki/Questions-To-Customer
     - Relevant issues: https://github.com/bounswe/2021SpringGroup9/issues/48, https://github.com/bounswe/2021SpringGroup9/issues/29
+
+</details>
+
+/details>
+
+<details> 
+<summary> <b> Week 4 (13.04.2021 - 20.04.2021) <\b></summary>
+
+- Task: Attended our [fifth](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-5-Report-15.04.2021) and [sixth](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-6-Report-17.04.2021) group meetings.
+    - Duration: 2 hour 10 mins
+    - Type of Work: Weekly Meetings
+    - Relevant links: https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-5-Report-15.04.2021, https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-6-Report-17.04.2021
+
+- Task: Another meeting on discord for discussing viewing posts scenario with @kkadirkkalkan and @omarr09.
+    - Duration: 30 minutes
+    - Type of Work: Communication
+
+- Task: Edited Viewing Posts and Following Users requirements according to our discussions on the sixth and the scenario meetings.
+    - Duration: 40 minutes
+    - Type of Work: Requirements, Wiki Documentation
+    - Relevant issues: https://github.com/bounswe/2021SpringGroup9/issues/61
+
+- Task: Outlined enumerated scenario steps for viewing posts scenario. After the sixth meeting, edited the scenario to make it follow scenario format and added the new requirements. 
+    - Duration: 1 hour
+    - Type of Work: Scenario&Mockup, Wiki Documentation
+    - Relevant issues: https://github.com/bounswe/2021SpringGroup9/issues/60
+    - Relevant links: https://github.com/bounswe/2021SpringGroup9/wiki/Viewing-Posts-Scenario-&-Mockup
 
 </details>
