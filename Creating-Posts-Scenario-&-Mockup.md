@@ -1,4 +1,6 @@
 ## Persona
+<img src="https://user-images.githubusercontent.com/48022538/115275376-63dcd200-a14a-11eb-897e-f2f79e6e3d7c.jpg">
+
 Nuri Bilge Ceylan is 62 years old. He is graduated from Boğaziçi University, Department of Electrical and Electronics Engineering. 
 However, he is not an engineer, he is a film director, screenwriter and photographer.
 He was not a bright student but he was passionate about art. 
