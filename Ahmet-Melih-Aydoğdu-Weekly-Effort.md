@@ -107,16 +107,16 @@ job easier for the assignment of the week.
 
 ### Tasks
 * **Research Drawing Application - 1 hour - Research**
-<br /> I reserached some drawing applications for mockups. The applications that I looked are [figma](https://www.figma.com/), [lucidchart](https://www.lucidchart.com/pages/) and [balsamiq](https://balsamiq.com/). Unfortunately, these applications have trial versions. We decided to use [draw.io](https://app.diagrams.net/) in the meeting 6.
+<br /> I reserached some drawing applications for mockups. The applications that I looked are [figma](https://www.figma.com/), [lucidchart](https://www.lucidchart.com/pages/) and [balsamiq](https://balsamiq.com/). I used them to examine their features. Unfortunately, these applications have trial versions. We decided to use [draw.io](https://app.diagrams.net/) in the meeting 6.
 
 * **Meeting Notes for Arranged Meeting 1 - 45 minutes - Wiki - [Issue #66](https://github.com/bounswe/2021SpringGroup9/issues/66)**
 <br /> I took notes in the meeting 6 and added it to wiki after editing. The meeting report is [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-6-Report-17.04.2021).
 
-* **Create User Persona - 30 minutes - Wiki - [Issue #56](https://github.com/bounswe/2021SpringGroup9/issues/56)**
+* **Create User Persona - 40 minutes - Wiki - [Issue #56](https://github.com/bounswe/2021SpringGroup9/issues/56)**
 <br /> I created user persona for Creating Scenarios page. The persona is Nuri Bilge Ceylan. I thougth it would be a good idea to use a real person that graduated from our university.
 
 * **Add Story to Mockup - 20 minutes - Wiki - [Issue #56](https://github.com/bounswe/2021SpringGroup9/issues/56)**
-<br /> I added a story for Creating Scenaorios mockup. I researched a text for our user persona.
+<br /> I added a story for Creating Scenaorios mockup. I researched a text for our user persona. I used [this](https://tanitim.boun.edu.tr/nuri-bilge-ceylan) webpage.
 
 * **Create After Post Mockup - 50 minutes - Wiki - [Issue #56](https://github.com/bounswe/2021SpringGroup9/issues/56)**
 <br /> I created the mockup for after post screen. After posting the story, user will review the story. User can see the comments in this screen. It is added to Creating Scenarios page.
