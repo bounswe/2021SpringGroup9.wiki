@@ -42,8 +42,9 @@
     * **1.1.2.4.3** Users shall be able to add pictures to their stories.
     * **1.1.2.4.4** Users shall be able to choose to share their posts via other social platforms after they create them. 
     * **1.1.2.4.5** Users should add date and time to their posts as they remember their memories. This date and time can be in the form as the user remembers it. They can be entered at the desired specific level.
-    * **1.1.2.4.6** Users shall be able to tag people and specific topics to stories.
-    * **1.1.2.4.7** There shall be a create post button in both android and web. 
+    * **1.1.2.4.6** Users shall be able to tag other people to their stories.
+    * **1.1.2.4.7** Users shall be able to tag their stories with specific topics.
+    * **1.1.2.4.8** There shall be a create post button in both android and web at the end of the main page.
   * **1.1.2.5 Viewing Posts**
     * **1.1.2.5.1** Users shall be able to view public posts on a location selected by them.
     * **1.1.2.5.2** Users shall be able to view the posts of the users, places and tags that they follow.
