@@ -31,7 +31,8 @@ Nuri Bilge Ceylan returns home from a alumni meeting.
 He lays down to get some rest, then a moment from university comes up to his head which reminds him cinema club of the university.
 He starts to think about it, he thinks about his good memories and how he decided to be film director.
 
-### Android
+<details> 
+<summary> <b> Android </b></summary>
 
 1. He is on the main page and clicks on the create post button.
 <img src="https://user-images.githubusercontent.com/48022538/115274092-fa0ff880-a148-11eb-8475-cf75539e182f.jpg">
@@ -57,7 +58,10 @@ He starts to think about it, he thinks about his good memories and how he decide
 8. He clicks on "post" and posts the story. Then, he reviews his own post after posting.
 <img src="https://user-images.githubusercontent.com/48022538/115274315-304d7800-a149-11eb-8a60-da3b044e3214.jpg" width="1700" height="700">
 
-### Web
+</details>
+
+<details> 
+<summary> <b> Web </b></summary>
 
 1. He is on the main page and clicks on + button to post a story.
 <img src="https://user-images.githubusercontent.com/56366573/115280083-31ce6e80-a150-11eb-85ec-542823125241.png" width="1500" height="730">
@@ -67,6 +71,8 @@ He starts to think about it, he thinks about his good memories and how he decide
 
 3. He clicks the post button and now is on the page of the published story.
 <img src="https://user-images.githubusercontent.com/56360407/115276803-2bd68e80-a14c-11eb-9656-705b4e1d1487.jpg">
+
+</details>
 
 ## References
 
