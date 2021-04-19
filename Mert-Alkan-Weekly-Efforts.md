@@ -89,9 +89,9 @@
 
 
 *	Meetings and Customer Meeting (3.5 hours)
->	Weekly routine meeting (1 hour). Decided on the scenario topics and split them to 3 people. I was in creating a post on mobile and web (https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-5-Report-15.04.2021)
+>	Weekly routine meeting (1 hour). Decided on the scenario topics and split them to 3 people. I was in creating a post on mobile and web. That meeting report can be found [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-5-Report-15.04.2021)
 
->	Meeting about mockups (1.16 hour). Decided on the templates etc. (https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-6-Report-17.04.2021)
+>	Meeting about mockups (1.16 hour). Decided on the templates etc. This meeting report can be found [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-6-Report-17.04.2021)
 
 >	Meeting about our own assigned scenario (1.33 hour). We made the main structures of the app. Decided on the design of the post creation page. 
 -	Meeting report (1 hour)
