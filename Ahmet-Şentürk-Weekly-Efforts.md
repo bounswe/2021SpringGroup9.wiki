@@ -1,8 +1,8 @@
 <details> 
 <summary> <b> Week 1 (23.03.2021 - 30.03.2021) </b></summary>
-## Summary - Type of Work
+### Summary - Type of Work
 
-1. At the very first week of the Softwaree Engineering course, our team initially decided on a meeting day and time, to discuss the things that we have covered on the first class and the first assignment. We have agreed on some crucial details like the first version of our communication plan as well as the task allocation of the first assignment. You can see the our first meeting report, written by Niyazi Ulke, [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-1-Report-26.03.2021). 
+1. At the very first week of the Software Engineering course, our team initially decided on a meeting day and time, to discuss the things that we have covered on the first class and the first assignment. We have agreed on some crucial details like the first version of our communication plan as well as the task allocation of the first assignment. You can see the our first meeting report, written by Niyazi Ulke, [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-1-Report-26.03.2021). 
 2. My task for this week was to create the wiki page for the documentation on our research for useful GitHub repositories. I have created the [page](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-GitHub-Repositories) and add the first comments. 
 3. Like my teammates, I conducted a research on GitHub repositories and document the my favorite one for out wiki page, Transformers GitHub repository. It is an NLP repository which is crucial for everybody dealing with ML/IE related subjects. You can see my detailed documentation about it [here](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-GitHub-Repositories#transformers)
 4. I have created [my personal wiki page](https://github.com/bounswe/2021SpringGroup9/wiki/Ahmet-İbrahim-Şentürk)
