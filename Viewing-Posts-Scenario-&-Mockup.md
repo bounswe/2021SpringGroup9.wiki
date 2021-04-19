@@ -37,7 +37,43 @@ He is a long time user of our app, so when he gets bored or tired, he opens the 
 
 
 ## Mockups
-- TODO
+<details>
+<summary> Web </summary>
+
+## Homepage
+
+![Web-Homepage](https://raw.githubusercontent.com/omarr09/data/main/Mockups/Web/Homepage.png)
+
+## Post Details
+
+![Web-PostDetails](https://raw.githubusercontent.com/omarr09/data/main/Mockups/Web/Post%20Details.png)
+
+## Reporting
+
+![Web-Reporting1](https://raw.githubusercontent.com/omarr09/data/main/Mockups/Web/Reporting%201.png)
+
+![Web-Reporting2](https://raw.githubusercontent.com/omarr09/data/main/Mockups/Web/Reporting%202.png)
+</details>
+
+<details>
+<summary> Android </summary>
+
+## Homepage
+
+![Android-Homepage](https://raw.githubusercontent.com/omarr09/data/main/Mockups/Android/Homepage%20(Android).png)
+
+## Post Details
+
+![Android-PostDetails1](https://raw.githubusercontent.com/omarr09/data/main/Mockups/Android/Post%20Details%20(Android).png)
+
+![Android-PostDetails2](https://raw.githubusercontent.com/omarr09/data/main/Mockups/Android/Post%20Details%20(Android)%202.png)
+
+## Reporting
+
+![Android-Reporting1](https://raw.githubusercontent.com/omarr09/data/main/Mockups/Android/Reporting%201%20(Android).png)
+
+![Android-Reporting2](https://raw.githubusercontent.com/omarr09/data/main/Mockups/Android/Reporting%202%20(Android).png)
+</details>
 
 
 ## References
