@@ -44,7 +44,7 @@
     * **1.1.2.4.5** Users shall be able to add date and time to their posts as they remember their memories. This date and time may be in the form as the user remembers it. 
   * **1.1.2.5 Viewing Posts**
     * **1.1.2.5.1** Users shall be able to view public posts on a location selected by them.
-    * **1.1.2.5.2** Users shall be able to view the posts of the users that they follow.
+    * **1.1.2.5.2** Users shall be able to view the posts of the users, places and tags that they follow.
   * **1.1.2.6 Searching and Filtering**
     * **1.1.2.6.1** Users shall be able to search for other users and locations using search bar.
     * **1.1.2.6.2** Users shall be able to search for posts posted at a spesific time and date using search bar.
