@@ -23,11 +23,13 @@ He wants to inspire future generations by sharing his memories and experiences.
 * **1.1.2.4.7**: Users shall be able to tag their stories with specific topics.
 * **1.1.2.4.8**: There shall be a create post button in both android and web at the end of the main page.
 
-## Scenario
+## Scenario and Mockups
 
 Nuri Bilge Ceylan returns home from a alumni meeting.
 He lays down to get some rest, then a moment from university comes up to his head which reminds him cinema club of the university.
 He starts to think about it, he thinks about his good memories and how he decided to be film director.
+
+### Android
 
 1. He is on the main page and clicks on the create post button.
 <img src="https://user-images.githubusercontent.com/48022538/115274092-fa0ff880-a148-11eb-8475-cf75539e182f.jpg">
@@ -42,10 +44,6 @@ He starts to think about it, he thinks about his good memories and how he decide
 
 8. He clicks on "post" and posts the story. Then, he reviews his own post after posting.
 <img src="https://user-images.githubusercontent.com/48022538/115274315-304d7800-a149-11eb-8a60-da3b044e3214.jpg" width="1500" height="730">
-
-## Mockups
-
-### Android
 
 ### Web
 
