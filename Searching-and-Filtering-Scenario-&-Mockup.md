@@ -34,3 +34,62 @@ He hears about the app from a friend, but wants to check it before signing up.
 12. After that, the e-mail verification page is opened.
 13. Mehmet opens his mailbox, then sees the e-mail coming from the site.
 14. He then clicks the link for verification and the site navigates him to the story page where he can comment now!
+
+## Mockups
+<details>
+<summary>   Android Mockup </summary>
+
+
+
+**Mehmet starts exploring posts.**
+
+<p>
+<img src = "https://user-images.githubusercontent.com/52619088/115277290-c3d47800-a14c-11eb-9bfd-ef3bca43c32f.png">
+</p> 
+
+**Mehmet filters sports stories.**
+
+<p>
+<img src = "https://user-images.githubusercontent.com/52619088/115277344-d64eb180-a14c-11eb-936f-1ecba402a38d.png">
+</p> 
+
+**Mehmet uses calendar and slider to filter by date.**
+<p>
+<img src = "https://user-images.githubusercontent.com/35606355/115277963-8de3c380-a14d-11eb-8335-4a217d382b23.png">
+</p> 
+
+**Now, there are 3 relevant posts left. Mehmet clicks on one of them to see the preview.**
+<p>
+<img src = "https://user-images.githubusercontent.com/52619088/115277372-e1a1dd00-a14c-11eb-8a1e-8499790e1794.png">
+</p> 
+
+**Mehmet clicks on the post again to see it.**
+<p>
+<img src = "https://user-images.githubusercontent.com/52619088/115277436-f4b4ad00-a14c-11eb-926b-d858a2bdaf98.png">
+</p> 
+
+**He wants to make a comment and clicks the comment button. However, he's a guest. He has to sign up first.**
+
+<p>
+<img src = "https://user-images.githubusercontent.com/52619088/115277494-04cc8c80-a14d-11eb-82d9-29d0f08d79f3.png">
+</p> 
+
+**He fills in the fields to sign up.**
+
+<p>
+<img src = "https://user-images.githubusercontent.com/52619088/115277550-16ae2f80-a14d-11eb-96be-6123dfe12d59.png">
+</p> 
+
+**After signing up, he is redirected to the post.**
+
+<p>
+<img src = "https://user-images.githubusercontent.com/52619088/115277598-2594e200-a14d-11eb-8b8b-b8cd0ba11595.png">
+</p> 
+
+**He is now able to like the post.**
+
+<p>
+<img src = "https://user-images.githubusercontent.com/52619088/115279692-b1a80900-a14f-11eb-967e-58a38e9fd599.png">
+</p> 
+
+</details>
