@@ -57,3 +57,24 @@ You can see the details of the works for the tasks also by clicking on the task 
 ^ _The reports of the meeting are written by Niyazi Ulke and Zehranaz Canfes_
 
 </details>
+
+<details> 
+<summary> <b> Week 3 (06.04.2021 - 13.04.2021) <\b></summary>
+</details>
+<details> 
+<summary> <b> Week 4 (13.04.2021 - 20.04.2021) <\b></summary>
+
+### Meetings
+
+* **Regular Weekly Meeting - 1 hour** 
+<br /> We decided on the 3 scenarios which were: creating posts, viewing posts and exploring. Then we divided into 3 groups to do the mockups and each scenario is assigned to seperate group. The details of the meeting: [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-5-Report-15.04.2021).
+
+* **Mock-Up Template Meeting - 1 hour**
+<br /> After creating scenarios, we gathered to create template for both android an web pages. The details of the meeting: [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-6-Report-17.04.2021).
+
+* **Customer Meeting - 1 hour**
+<br /> We asked our questions to the customer. The details of the meeting: [here](https://github.com/bounswe/2021SpringGroup9/wiki/Customer-Meeting-1-Report-14.04.2021)
+
+### Tasks
+
+</details>
