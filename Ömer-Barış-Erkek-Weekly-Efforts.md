@@ -1,5 +1,5 @@
 <details>
-<summary>Week 1 (23.03.2021 - 30.03.2021)</summary>
+<summary>Week 1</summary>
 
 * **What Did I Do**
 	- Firstly, I attended a Discord meeting of our group, it was over voice chat. We discussed about tasks and who to assign them to. I was assigned to open a Trello team for our group.
@@ -43,7 +43,7 @@
 </details>
 
 <details>
-<summary>Week 2 (30.03.2021 - 06.04.2021)</summary>
+<summary>Week 2</summary>
 
 - Firstly, I have read the project descriptions, examined them, and ranked them. There was an issue assigned to me about ranking projects, I closed it.
 	- Type of work: Research
@@ -78,4 +78,65 @@
 	- [Related issue](https://github.com/bounswe/2021SpringGroup9/issues/29)
 - **Total Time Spent**
 		-	**3 hours and 35 minutes**
+</details>
+
+<details>
+<summary> Week 4 </summary>
+
+- Firstly, I attended a Discord meeting of our group at Wednesday. We decided to divide the three scenarios among subgroups of three people. Me and my 2 friends were responsible for **Viewing Posts** scenario and mockup. We also talked about the project and decided on some improvements
+	- Type of work: Weekly Meeting
+	- Time Spent: **120 minutes**
+
+
+- Then I created a persona and a scenario, and I posted it to wiki.
+	- Type of work: Research, Wiki Documentation
+	- Time Spent: **30 minutes**
+	- [Related Issue](https://github.com/bounswe/2021SpringGroup9/issues/62)
+	- [Wiki link of our scenario](https://github.com/bounswe/2021SpringGroup9/wiki/Viewing-Posts-Scenario-&-Mockup)
+
+- Then we organized another Discord meeting as the whole group. We discussed about details of scenarios, and we created mockup templates for Web and Android.
+	- Type of work: Weekly Meeting
+	- Time Spent: **60 minutes**
+
+
+- Then I created mockups for Viewing Posts scenario using [draw.io](https://app.diagrams.net/). I filled it with random text and empty pictures so me and my friends will complete it later.
+	- Type of work:  Research
+	- Time Spent: **70 minutes**
+	- Mockups: [1](https://drive.google.com/file/d/1rQeV6xEFXXLhvhvG45rQGREfgF9rc0vo/view?usp=sharing), [2](https://drive.google.com/file/d/1rQeV6xEFXXLhvhvG45rQGREfgF9rc0vo/view?usp=sharing), [3](https://drive.google.com/file/d/1rQeV6xEFXXLhvhvG45rQGREfgF9rc0vo/view?usp=sharing), [4](https://drive.google.com/file/d/1rQeV6xEFXXLhvhvG45rQGREfgF9rc0vo/view?usp=sharing)
+	- [Related Issue](https://github.com/bounswe/2021SpringGroup9/issues/64)
+
+
+- Then our subgroup organized another Discord meeting. It took little time and we divided rest of the work
+	- Type of work: Meeting
+	- Time spent: **20 minutes**
+
+
+- Then I added profile photos and photos of the posts to our mockups.
+	- Type of work: Research
+	- Time spent: **25 minutes**
+	- *Mockup links are the same*
+	- [Related Issue](https://github.com/bounswe/2021SpringGroup9/issues/63)
+
+
+- Then we realized that we should have created mockups for Android as well. I quickly created mockups and added the pictures there too. I didn't add any new issue for that as it is a part of 'Creating Mockups' task.
+	- Type of work: Research
+	- Time spent: **35 minutes**
+
+
+- After my friends made their contributions to the mockups, I had a look at them and made minor changes
+	- Type of work: Research
+	- Time spent: **40 minutes**
+
+
+- Then, we exported the mockups as images and posted them on the wiki.
+	- Type of work: Wiki documentation
+	- Time spent: **15 minutes**
+	- [Wiki link of our scenario and mockup](https://github.com/bounswe/2021SpringGroup9/wiki/Viewing-Posts-Scenario-&-Mockup)
+
+
+- I also spent some time writing this very document.
+	- Type of work: Documentation
+	- Time spent: **15 minutes**
+
+- Total time spent: **7 hours and 10 minutes**
 </details>
