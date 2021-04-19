@@ -59,8 +59,8 @@
 
 * **Scenario and Mockups**
     1. I worked with _Ahmet İbrahim Şentürk_ and _Melih Özcan_ to create a searching and filtering scenario for a guest persona. We brainstormed together and I focused on writing the persona and his background story. I also formatted what we wrote and uploaded to [our scenario page](https://github.com/bounswe/2021SpringGroup9/wiki/Searching-and-Filtering-Scenario-&-Mockup)  : _1 hour 20 minutes_
-    2. I worked with _Ahmet İbrahim Şentürk_ and _Melih Özcan_ to Android mockup. I was mostly assisting them and I added some features. : _2 hours_
-    3. _Ahmet İbrahim Şentürk_ created the web mockup. We went over it together and I did some changes. Then we uploaded the mockups. I wrote explanatory sentences for the mockups. : _1 hour 30 minutes_
+    2. I worked with _Ahmet İbrahim Şentürk_ and _Melih Özcan_ to Android mockup. I was mostly assisting them and I added some features : _2 hours_
+    3. _Ahmet İbrahim Şentürk_ created the web mockup. We went over it together and I did some changes. Then we uploaded the mockups. I wrote explanatory sentences for the mockups : _1 hour 30 minutes_
 
     Related Issues: [Issue #53](https://github.com/bounswe/2021SpringGroup9/issues/53)
 
@@ -68,8 +68,10 @@
     1. I did minor changes to requirements as mentioned in [Meeting on 17.04.2021](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-6-Report-17.04.2021) (saving posts, confidentiality agreement, slider in the explore page for time)
 : _10 minutes_
 
+* **Examining mockup design platforms**
+    1. I examined Figma, moqups.com and draw.io . Asked my friends who are experienced in creating mockups about these platforms. Our team finally decided to use draw.io as it's totally free : _15 minutes_
 
-### Total Time: 8 hours 30 minutes
+### Total Time: 8 hours 45 minutes
 
 
 </details> 
