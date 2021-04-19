@@ -31,6 +31,7 @@ He starts to think about it, he thinks about his good memories and how he decide
 
 1. He is on the main page and clicks on the create post button.
 <img src="https://user-images.githubusercontent.com/48022538/115273756-9ede0600-a148-11eb-9e8a-32617fbd3851.jpg">
+
 2. He chooses Bogazici University as location to add to his story.
 3. He adds the date as "1982, December".
 4. He then tags his friends to the story, so that they remember that day together.
