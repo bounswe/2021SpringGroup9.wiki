@@ -51,3 +51,4 @@ He starts to think about it, he thinks about his good memories and how he decide
 * http://evvel.org/rexx-reks-sinemasi-kapandi
 * http://www.leblebitozu.com/eski-beyoglunu-anlatan-mutlaka-okumaniz-gereken-11-oyku/
 * https://haberler.boun.edu.tr/tr/haber/dunya-kentlerini-gezen-duvarlarin-otesinde-projesi-bogazicinde
+* https://tanitim.boun.edu.tr/nuri-bilge-ceylan
