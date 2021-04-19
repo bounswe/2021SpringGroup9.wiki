@@ -103,6 +103,9 @@
 <details> 
 <summary> <b> Week 4 (13.04.2021 - 19.04.2021) </b></summary>
 
+* **Customer Meeting**: We had a meeting with our TA about the [Requirements](https://github.com/bounswe/2021SpringGroup9/wiki/Requirements) and [Questions to Customer](https://github.com/bounswe/2021SpringGroup9/wiki/Questions-To-Customer). We presented our questions and got answers. 
+    - **Duration**: 1 hour
+    - **Type of Work**: Customer Meeting
 * **Meeting #1**: Discussed the requirements and what to change about them. We decided on how the main page and other pages will look like and decided to create a template. We splitted the scenarios in 3 groups and I got the group to Create Posts Scenario. [Meeting 5](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-5-Report-15.04.2021).
     - **Duration**: 1 hour
     - **Type of Work**: Weekly Meeting
