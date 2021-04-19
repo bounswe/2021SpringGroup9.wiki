@@ -1,5 +1,6 @@
 <details> 
 <summary> <b> Week 1 (23.03.2021 - 30.03.2021) </b></summary>
+
 ### Summary - Type of Work
 
 1. At the very first week of the Software Engineering course, our team initially decided on a meeting day and time, to discuss the things that we have covered on the first class and the first assignment. We have agreed on some crucial details like the first version of our communication plan as well as the task allocation of the first assignment. You can see the our first meeting report, written by Niyazi Ulke, [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-1-Report-26.03.2021). 
