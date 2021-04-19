@@ -53,6 +53,11 @@
     - Type of Work: Weekly Meetings
     - Relevant links: https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-5-Report-15.04.2021, https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-6-Report-17.04.2021
 
+- Task: Attended the customer meeting.
+    - Duration: 1 hour  
+    - Type of Work: Customer communication
+    - Relevant links: https://github.com/bounswe/2021SpringGroup9/wiki/Questions-To-Customer
+
 - Task: Another meeting on discord for discussing viewing posts scenario with @kkadirkkalkan and @omarr09.
     - Duration: 30 minutes
     - Type of Work: Communication
