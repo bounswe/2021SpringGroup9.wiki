@@ -5,26 +5,28 @@
 <details> 
 <summary> <b> Week 2 (30.03.2021 - 06.04.2021) <\b></summary>
 
-### Meeting
-* **Weekly Meeting(Meeting 5) - 1 hour - Meeting** 
-<br /> We talked about the scenarios that we will create. We decided on 3 scenarios. These were creating posts, viewing posts and exploring. We talked about the content of these scenarios. The decided topics are in the meeting 5 notes. We are divided into 3 group and each scenario is assigned to seperate group. The deadline for creating scenarios were on Saturday. The meeting 5 notes is [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-5-Report-15.04.2021).
+### Summary - Type of Work
 
-* **Meeting 1(Meeting 6) - 1 hour and 10 minutes - Meeting**
-<br /> After creating scenarios, we gathered to create mockups. We decided on a template for scenarios. Also, we created templates for mockups so that everyone has a template to work on. Templates are designed for both android and web. When creating scenarios, there were some requirements that comes to mind. We determined these requirements to add to requirements page. The meeting 6 notes is [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-6-Report-17.04.2021).
+1. This week we had two meetings. In the first one we agreed on the requirements of our project and in the second one we discussed the details. We have distributed the tasks over the team members. You can see the  meeting reports, written by Niyazi Ulke and Zehranaz Canfes respectively: [1st]() and [2nd](). 
+2. My task for this week was to document the sign in/up and recommendation sections of requirements and to open an issue about it. 
+3. Find a similar software product [here](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-Related-Software-Systems#hearhere)
+4. Writing down questions for customers [here](https://github.com/bounswe/2021SpringGroup9/wiki/Ahmet-İbrahim-Şentürk)
+5. Creating team board on Trello 
 
-
-### Tasks
-* **Research Drawing Application - 1 hour - Research**
-<br /> 
+### Time Table - Effort Tracking
 
 
-* **Write Scenario - 40 minutes**
-<br /> 
+You can see the details of the works for the tasks also by clicking on the task names.
 
-* **Create Mockup
+|| Task | Time Spent |
+| - | ------ | ------ |
+|1| Team Meeting [#2](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-2-Report-01.04.2021) and  [#3](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-3-Report-04.04.2021)^ | 2 hr 30 mins  |
+|2| Documenting the [requirements](https://github.com/bounswe/2021SpringGroup9/wiki/Requirements) (sign up/in and recommendation)| ~ 30 mins |
+|3| Conducting [research on similar software products](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-Related-Software-Systems#hearhere) (HearHere)| 1 hr |
+|4| Writing down [questions for customers](https://github.com/bounswe/2021SpringGroup9/wiki/Questions-For-Customer) | 20 mins
+|5| Creating team board on Trello | 5 mins |
 
-* **Add Requirements
 
-* **Add Mockups to Wiki
+^ _The reports of the meeting are written by Niyazi Ulke and Zehranaz Canfes_
 
 </details>
