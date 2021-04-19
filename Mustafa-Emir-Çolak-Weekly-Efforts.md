@@ -62,7 +62,7 @@
     - Duration: 30 minutes
     - Type of Work: Communication
 
-- Task: Edited Viewing Posts and Following Users requirements according to our discussions on the sixth and the scenario meetings.
+- Task: Edited Viewing Posts and Following Users requirements according to our discussions on the sixth and the scenario meetings. To summarize the added requirements: Users now can follow the places and tags and there is a view counter that increases with each view.
     - Duration: 40 minutes
     - Type of Work: Requirements, Wiki Documentation
     - Relevant issues: https://github.com/bounswe/2021SpringGroup9/issues/61
