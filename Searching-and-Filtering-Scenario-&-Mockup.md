@@ -123,7 +123,7 @@ He hears about the app from a friend, but wants to check it before signing up.
 
 **Mehmet clicks on the post again to see it.**
 <p>
-<img src = "https://user-images.githubusercontent.com/35606355/115277560-19a92000-a14d-11eb-9ee7-858c621a4d5a.png>
+<img src = "https://user-images.githubusercontent.com/35606355/115277560-19a92000-a14d-11eb-9ee7-858c621a4d5a.png">
 </p> 
 
 **He wants to make a comment and clicks the comment button. However, he's a guest. He has to sign up first.**
