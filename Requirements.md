@@ -48,6 +48,7 @@
   * **1.1.2.5 Viewing Posts**
     * **1.1.2.5.1** Users shall be able to view public posts on a location selected by them.
     * **1.1.2.5.2** Users shall be able to view the posts of the users, places and tags that they follow.
+    * **1.1.2.5.3** For all posts there will be a counter that counts the views it receives.
   * **1.1.2.6 Searching and Filtering**
     * **1.1.2.6.1** Users shall be able to search for other users and locations using search bar.
     * **1.1.2.6.2** Users shall be able to search for posts posted at a spesific time and date using search bar.
