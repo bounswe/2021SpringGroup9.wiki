@@ -36,7 +36,7 @@ He starts to think about it, he thinks about his good memories and how he decide
 5. He tags specific topics to the story.
 6. He clicks on "Multimedia" and chooses a picture of university.
 7. He writes down his thoughts and memories about the university and adds a title.
-8. He clicks on "post" and posts the story.
+8. He clicks on "post" and pos*ts the story.
 9. He reviews his own post after posting.
 
 ## Mockups
@@ -46,3 +46,8 @@ He starts to think about it, he thinks about his good memories and how he decide
 ### Web
 
 ## References
+
+* https://www.hurriyet.com.tr/gundem/vapur-sefer-saatlerinde-degisiklik-40839878
+* http://evvel.org/rexx-reks-sinemasi-kapandi
+* http://www.leblebitozu.com/eski-beyoglunu-anlatan-mutlaka-okumaniz-gereken-11-oyku/
+* https://haberler.boun.edu.tr/tr/haber/dunya-kentlerini-gezen-duvarlarin-otesinde-projesi-bogazicinde
