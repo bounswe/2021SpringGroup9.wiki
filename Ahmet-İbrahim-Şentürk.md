@@ -3,7 +3,7 @@
 
 Hi, I'm Ahmet. 
 
-I am a senior computer engineering student at Boğaziçi University. Check out my LinkedIn profile for further information [here](https://www.linkedin.com/in/ahmetibrahimsenturk/).
+I am a senior computer engineering student at Boğaziçi University. I enjoy playing oud and I doing crossfit trainings. I am interested in networks. Check out my LinkedIn profile for further information [here](https://www.linkedin.com/in/ahmetibrahimsenturk/).
 
 
 ## Contact
