@@ -50,7 +50,7 @@ He is a long time user of our app, so when he gets bored or tired, he opens the 
 
 ## Reporting
 
-![Web-Reporting1](https://raw.githubusercontent.com/omarr09/data/main/Mockups/Web/Reporting%201.png)
+![Web-Reporting1](https://raw.githubusercontent.com/omarr09/data/main/Mockups/Web/Reporting%201_1.png)
 
 ![Web-Reporting2](https://raw.githubusercontent.com/omarr09/data/main/Mockups/Web/Reporting%202.png)
 </details>
