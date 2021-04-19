@@ -20,9 +20,10 @@
     - **Duration**: 40 Minutes  
     - **Category of Work Done**: Wiki Documentation
 
-* **Task-4**: I have created a custom sidebar in our wiki to make it more convenient to navigate.
-    - **Duration**: 40 Minutes  
-    - **Category of Work Done**: Wiki Documentation
+* **Task-4**: I have done general research on Git.
+    - **Duration**: 20 Minutes  
+    - **Category of Work Done**: Research
+
 
 </details>
 <details>
