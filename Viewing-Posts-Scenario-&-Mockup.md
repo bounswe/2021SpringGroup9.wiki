@@ -28,7 +28,7 @@ He is a long time user of our app, so when he gets bored or tired, he opens the 
 1. After he's confident his manager is not around, Alex opens the app on his phone or work computer. 
 2. As he has already logged in, he is redirected to the main page where he can see the posts of the users, places, and tags that he follows. 
 3. He skims through the posts, likes the posts of his friends because he is a good friend. 
-4. He sees a highly rated story from his friend in which she talks about her trip to Istanbul two years ago. Only one photo and the first few lines of the post are shown on the main page. 
+4. He sees a highly rated story from his friend in which she talks about her trip to Istanbul two years ago. Only two photos and the first few lines of the post are shown on the main page. 
 5. He clicks on the post to see its full text, images, and comments. 
 6. After reading the post, looking at the images, and reading the comments; he comments about the Hagia Sophia photo that she took.
 7. He also likes the story, because he enjoyed reading her experiences and also he liked the photos that she took . 
