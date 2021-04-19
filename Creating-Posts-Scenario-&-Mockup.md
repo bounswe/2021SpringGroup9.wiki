@@ -1,5 +1,5 @@
 ## Persona
-<img src="https://user-images.githubusercontent.com/48022538/115275376-63dcd200-a14a-11eb-897e-f2f79e6e3d7c.jpg">
+<img src="https://user-images.githubusercontent.com/48022538/115275376-63dcd200-a14a-11eb-897e-f2f79e6e3d7c.jpg" width="730" height="400">
 
 Nuri Bilge Ceylan is 62 years old. He is graduated from Boğaziçi University, Department of Electrical and Electronics Engineering. 
 However, he is not an engineer, he is a film director, screenwriter and photographer.
@@ -43,8 +43,14 @@ He starts to think about it, he thinks about his good memories and how he decide
 <img src="https://user-images.githubusercontent.com/56360407/115276213-70155f00-a14b-11eb-82ef-559d01432e5f.jpg">
 
 4. He then tags his friends to the story, so that they remember that day together.
+<img src="https://user-images.githubusercontent.com/56366573/115279448-6f7ec780-a14f-11eb-9fa6-51d36e96b937.png">
+
 5. He tags specific topics to the story.
+<img src="https://user-images.githubusercontent.com/56366573/115279859-e320d480-a14f-11eb-8f01-76b4121e4931.png">
+
 6. He clicks on "Multimedia" and chooses a picture of university.
+<img src="https://user-images.githubusercontent.com/56366573/115279955-051a5700-a150-11eb-93b4-133b7a01992e.png">
+
 7. He writes down his thoughts and memories about the university and adds a title.
 <img src="https://user-images.githubusercontent.com/48022538/115274204-1a3fb780-a149-11eb-8661-83b010d95716.jpg">
 
@@ -54,6 +60,8 @@ He starts to think about it, he thinks about his good memories and how he decide
 ### Web
 
 1. He is on the main page and clicks on + button to post a story.
+<img src="https://user-images.githubusercontent.com/56366573/115280083-31ce6e80-a150-11eb-85ec-542823125241.png" width="1500" height="730">
+
 2. He is on the creation page. He specifies the information of the story. (Specifying the information steps are the same ones for mobile app)
 <img src="https://user-images.githubusercontent.com/56360407/115276899-4d377a80-a14c-11eb-965b-fd127eeb3a94.jpg">
 
