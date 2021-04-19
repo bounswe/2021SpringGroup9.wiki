@@ -17,13 +17,15 @@
   * [Creating Posts](https://github.com/bounswe/2021SpringGroup9/wiki/Creating-Posts-Scenario-&-Mockup)
   * [Viewing Posts](https://github.com/bounswe/2021SpringGroup9/wiki/Viewing-Posts-Scenario-&-Mockup)
   * [Searching and Filtering Posts](https://github.com/bounswe/2021SpringGroup9/wiki/Searching-and-Filtering-Scenario-&-Mockup)
-### Meeting Reports
+### Planning Meeting Reports
 * [Meeting 1 (26.03.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-1-Report-26.03.2021)
 * [Meeting 2 (01.04.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-2-Report-01.04.2021)
 * [Meeting 3 (04.04.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-3-Report-04.04.2021)
 * [Meeting 4 (07.04.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-4-Report-07.04.2021)
 * [Meeting 5 (15.04.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-5-Report-15.04.2021)
 * [Meeting 6 (17.04.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-6-Report-17.04.2021)
+### Customer Meeting Reports
+* [Customer Meeting 1 (14.04.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Customer-Meeting-1-Report-14.04.2021)
 ### Communication
 * [Communication Plan](https://github.com/bounswe/2021SpringGroup9/wiki/Communication-Plan)
 ### Research
