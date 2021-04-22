@@ -150,5 +150,5 @@ These are not entirely free so we decided on draw.io.
 
 <details> 
 <summary> <b> Week 5 (20.04.2021 - 27.04.2021) </b></summary>
-Meeting notes -> 45 minutes
+Meeting notes -> 30 minutes
 </details>
