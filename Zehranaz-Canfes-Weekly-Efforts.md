@@ -147,3 +147,8 @@ These are not entirely free so we decided on draw.io.
 * [Requirements](https://github.com/bounswe/2021SpringGroup9/wiki/Requirements)
 * [Creating Posts Scenario & Mockup](https://github.com/bounswe/2021SpringGroup9/wiki/Creating-Posts-Scenario-&-Mockup)
 </details>
+
+<details> 
+<summary> <b> Week 4 (20.04.2021 - 27.04.2021) </b></summary>
+
+</details>
