@@ -23,11 +23,14 @@
 ## Personal Tasks
 | Assignee(s)| Task |
 |------------------|----------------------------------|
+|_Mert Alkan_           | |
 |_Ahmet Melih Aydoğdu_  | |
 |_Zehranaz Canfes_      | |
 |_Mustafa Emir Çolak_   | |
-|_Mustafa Çolak_        | |
+|_Ömer Barış Erkek_     | |
 |_Kadir Kalkan_         | |
+|_Melih Özcan_          | |
 |_Ahmet İbrahim Şentürk_| |
 |_Niyazi Ülke_          | |
+
 
