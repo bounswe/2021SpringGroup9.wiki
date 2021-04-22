@@ -42,4 +42,4 @@
 |_Ahmet İbrahim Şentürk_| **Classes**: Sign Up, Share <br /> **Sequence Diagram**: View User Profile |
 |_Niyazi Ülke_          | **Classes**: Search, Filter <br /> **Sequence Diagram**: Follow |
 
-** The deadline for the tasks is: Sunday, 25 April.
+** The deadline for the tasks is: Sunday, 25 April.**
