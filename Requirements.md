@@ -63,7 +63,7 @@
   * **1.1.2.9 Following**
     * **1.1.2.9.1** Users shall be able to follow the users with public profiles.
     * **1.1.2.9.2** Users shall be able to send follow requests to private profiles.
-    * **1.1.2.9.3** Users shall also be able to follow specific tags or places.
+    * **1.1.2.9.3** Users shall also be able to follow specific places.
     * **1.1.2.9.4** Posts from followed users or posts that contain the followed places or tags will show up on the user's main page.
   * **1.1.2.10 User Profile Page**
     * **1.1.2.10.1** Users shall be able to edit their bios and other information that is displayed.
