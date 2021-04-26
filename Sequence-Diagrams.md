@@ -35,3 +35,15 @@
 **Actions:**
  - Report a post that one thinks is inappropriate
 
+# Sign up
+**Actor:** Guest
+
+**Preconditions:**
+- Since this is user, he/she is not logged in.
+
+**Actions:**
+- Writes down an username, password, email and his/her name surname.
+
+![Untitled Diagram-Mert Alkan (4)](https://user-images.githubusercontent.com/56360407/116138425-77a1ae80-a6dd-11eb-9418-dcd18e641c7a.jpg)
+
+
