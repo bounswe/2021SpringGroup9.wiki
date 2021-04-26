@@ -13,8 +13,14 @@
 
 * **1.1.1 User Types**
   * **1.1.1.1 User**
-    * **1.1.1.1.1** Users should be able to fill their profile page with their information.
-    * **1.1.1.1.2** Users should be able to post events, comment on events and rate them.
+    * **1.1.1.1.1** Users shall be able to fill their profile page with their information.
+    * **1.1.1.1.2** Users shall be able to create post, edit their own posts, comment on posts, like posts, save posts, report posts and users, and follow users and locations.
+    * **1.1.1.1.2** Users shall be able to view posts.
+    * **1.1.1.1.2** Users shall receive notifications about their interactions.
+    * **1.1.1.1.2** Users shall be able to sign in by using their username or email, and password.
+    * **1.1.1.1.2** Users shall be able to sign out.
+    * **1.1.1.1.2** Users shall be able to search and filter the posts.
+    * **1.1.1.1.2** Users shall be able to search and filter the posts.
   * **1.1.1.2 Admin**
     * **1.1.1.2.1** Admins shall be able to check on posts and users.
     * **1.1.1.2.2** Admins shall be able to revise reports of inappropriate content.
@@ -26,7 +32,7 @@
     * **1.1.1.3.1** Guests shall be able to review the main page.
     * **1.1.1.3.1** Guests shall be able to view posts.
     * **1.1.1.3.1** Guests shall be able to search and filter the posts.
-    * **1.1.1.3.2** Guests shall be asked to sign up for posting, commenting, liking, reporting, saving posts and following users or locations.
+    * **1.1.1.3.2** Guests shall be asked to sign up for posting, commenting, liking, reporting, saving posts and following users and locations.
     * **1.1.1.3.3** Guests shall be able to sign up(1.1.2.1).
 * **1.1.2 User Interactions**
   * **1.1.2.1 Sign Up** 
