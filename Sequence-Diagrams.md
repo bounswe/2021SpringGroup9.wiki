@@ -61,3 +61,13 @@
 
 ![Comment sequence Diagram](https://user-images.githubusercontent.com/45361559/116140098-812c1600-a6df-11eb-9c2c-ac3ed8b53483.jpg)
 
+# Follow A User
+**Actor:** Registered User
+
+**Preconditions:**
+- The user is signed in and is checking profile of another user.
+
+**Actions:**
+- Clicks the follow button.
+
+![Follow_Diagram](https://user-images.githubusercontent.com/52619088/116140224-b173b480-a6df-11eb-8184-fe6cc760047a.png)
