@@ -35,6 +35,8 @@
 **Actions:**
  - Report a post that one thinks is inappropriate
 
+![image](https://user-images.githubusercontent.com/59609421/116138937-20500e00-a6de-11eb-9f39-18690e5d7cce.png)
+
 # Sign up
 **Actor:** Guest
 
