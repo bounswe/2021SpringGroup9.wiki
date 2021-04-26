@@ -3,7 +3,7 @@
 
 **Preconditions**: None
 
-**Actions**
+**Actions:**
 * Clicks on a profile to see the see the user's profile page.
 
 <p>
