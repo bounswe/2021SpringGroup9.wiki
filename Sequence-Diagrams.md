@@ -1,4 +1,4 @@
-# View a User's Profile
+# 1. View a User's Profile
 **Actor**: Guest, Registered User or Admin
 
 **Preconditions**: None
@@ -7,11 +7,11 @@
 * Clicks on a profile to see the see the user's profile page.
 
 <p>
-<img src = "https://user-images.githubusercontent.com/35606355/116109515-87a99600-a6bd-11eb-96d2-623309db672d.png">
+<img src = "https://user-images.githubusercontent.com/35606355/116109515-87a99600-a6bd-11eb-96d2-623309db672d.png" width="70%" height="70%">
 </p> 
 
 
-# View Posts on Homepage
+# 2. View Posts on Homepage
 **Actor:** Registered User or Admin
 
 **Preconditions:**
@@ -26,7 +26,7 @@
 
 
 
-# Report
+# 3. Report
 **Actor:** Registered User ,Admin or Guest
 
 **Preconditions:**
@@ -37,7 +37,7 @@
 
 ![image](https://user-images.githubusercontent.com/59609421/116138937-20500e00-a6de-11eb-9f39-18690e5d7cce.png)
 
-# Sign up
+# 4. Sign up
 **Actor:** Guest
 
 **Preconditions:**
@@ -48,7 +48,7 @@
 
 ![Untitled Diagram-Mert Alkan (4)](https://user-images.githubusercontent.com/56360407/116138425-77a1ae80-a6dd-11eb-9418-dcd18e641c7a.jpg)
 
-# Comment
+# 5. Comment
 **Actor:** Registered User or Admin
 
 **Preconditions:**
@@ -61,7 +61,7 @@
 
 ![Comment sequence Diagram](https://user-images.githubusercontent.com/45361559/116140098-812c1600-a6df-11eb-9c2c-ac3ed8b53483.jpg)
 
-# Follow A User
+# 6. Follow A User
 **Actor:** Registered User
 
 **Preconditions:**
@@ -72,7 +72,7 @@
 
 ![Follow_Diagram](https://user-images.githubusercontent.com/52619088/116140224-b173b480-a6df-11eb-8184-fe6cc760047a.png)
 
-# Search
+# 7. Search
 **Actor:** Guest, Registered User or Admin
 
 **Preconditions:** 
