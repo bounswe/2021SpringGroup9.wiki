@@ -11,7 +11,7 @@
 </p> 
 
 
-## View Posts on Homepage
+# View Posts on Homepage
 **Actor:** Registered User or Admin
 
 **Preconditions:**
