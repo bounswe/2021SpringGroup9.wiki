@@ -48,4 +48,16 @@
 
 ![Untitled Diagram-Mert Alkan (4)](https://user-images.githubusercontent.com/56360407/116138425-77a1ae80-a6dd-11eb-9418-dcd18e641c7a.jpg)
 
+# Comment
+**Actor:** Registered User or Admin
+
+**Preconditions:**
+ - User is registered to the application.
+ - Their login credentials are saved.
+ - They are at the page of a post.
+
+**Actions:**
+ - User comments on a post.
+
+![Comment sequence Diagram](https://user-images.githubusercontent.com/45361559/116140098-812c1600-a6df-11eb-9c2c-ac3ed8b53483.jpg)
 
