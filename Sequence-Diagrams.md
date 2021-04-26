@@ -94,3 +94,15 @@
 
 ![Search Diagram](https://user-images.githubusercontent.com/56366573/116149915-6364ae00-a6eb-11eb-98ab-38a9d405be50.jpg)
 
+# 9. Create Post
+**Actor:** Registered User or Admin
+
+**Preconditions:** 
+- User is registered to the application.
+
+**Actions:** 
+- Clicks to create post button
+
+![Create post](https://user-images.githubusercontent.com/56558169/116159977-dd9c2f00-a6f9-11eb-946d-0bfc436b0361.png)
+
+
