@@ -71,3 +71,15 @@
 - Clicks the follow button.
 
 ![Follow_Diagram](https://user-images.githubusercontent.com/52619088/116140224-b173b480-a6df-11eb-8184-fe6cc760047a.png)
+
+# Search
+**Actor:** Guest, Registered User or Admin
+
+**Preconditions:** 
+- The user is on search page. 
+
+**Actions:** 
+- Writes a location and searchs for posts containing that location
+
+![Search Diagram](https://user-images.githubusercontent.com/56366573/116149915-6364ae00-a6eb-11eb-98ab-38a9d405be50.jpg)
+
