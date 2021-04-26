@@ -75,3 +75,34 @@
     - Relevant links: https://github.com/bounswe/2021SpringGroup9/wiki/Viewing-Posts-Scenario-&-Mockup
 
 </details>
+
+<details> 
+<summary> <b> Week 5 (20.04.2021 - 27.04.2021) <\b></summary>
+
+- Task: Attended our [seventh](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-7-Report-21.04.2021) and [eighth](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-8-Report-25.04.2021) group meetings.
+    - Duration: (Total) 2 hour 40 mins
+    - Type of Work: Weekly Meetings
+    - Relevant links: https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-7-Report-21.04.202), https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-8-Report-25.04.2021
+
+- Task: I took the meeting notes of meeting 8. Formatted it according to our meeting notes template.
+    - Duration: 1 hour  
+    - Type of Work: Meeting Documentation
+    - Relevant links: https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-8-Report-25.04.2021
+
+- Task: Draw the sequence diagram of commenting on a post using drawio.
+    - Duration: 40 minutes
+    - Type of Work: Wiki Documentation
+    - Relevant issues: https://github.com/bounswe/2021SpringGroup9/issues/73
+    - Relevant links: https://github.com/bounswe/2021SpringGroup9/wiki/Sequence-Diagrams#comment
+
+- Task: Started writing the class diagram of classes Mention and Location, will put a link when the whole diagram is completed. 
+    - Duration: 30 minutes
+    - Type of Work: Wiki Documentation
+    - Relevant issues: https://github.com/bounswe/2021SpringGroup9/issues/73
+    - Relevant links: -
+
+- Task: Did some research to learn UML found these videos (by lucid chart) helpful: [UML for class diagram](https://www.youtube.com/watch?v=UI6lqHOVHic), [UML sequence diagram](https://www.youtube.com/watch?v=pCK6prSq8aw).
+    - Duration: 30 minutes
+    - Type of Work: Research
+
+</details>
