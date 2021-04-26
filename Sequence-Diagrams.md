@@ -48,7 +48,18 @@
 
 ![Untitled Diagram-Mert Alkan (4)](https://user-images.githubusercontent.com/56360407/116138425-77a1ae80-a6dd-11eb-9418-dcd18e641c7a.jpg)
 
-# 5. Comment
+# 5. Sign in
+**Actor:** Registered User/Admin
+
+**Preconditions:**
+- Registered User/Admin is not logged in.
+
+**Actions:**
+- Enter username or email, and password. Then, sign in.
+
+<img src="https://user-images.githubusercontent.com/48022538/116153786-8b0a4500-a6f0-11eb-97cb-791c386b9c2d.jpg">
+
+# 6. Comment
 **Actor:** Registered User or Admin
 
 **Preconditions:**
@@ -61,7 +72,7 @@
 
 ![Comment sequence Diagram](https://user-images.githubusercontent.com/45361559/116140098-812c1600-a6df-11eb-9c2c-ac3ed8b53483.jpg)
 
-# 6. Follow A User
+# 7. Follow A User
 **Actor:** Registered User
 
 **Preconditions:**
@@ -72,7 +83,7 @@
 
 ![Follow_Diagram](https://user-images.githubusercontent.com/52619088/116140224-b173b480-a6df-11eb-8184-fe6cc760047a.png)
 
-# 7. Search
+# 8. Search
 **Actor:** Guest, Registered User or Admin
 
 **Preconditions:** 
