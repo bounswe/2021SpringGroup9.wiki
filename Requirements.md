@@ -16,11 +16,18 @@
     * **1.1.1.1.1** Users should be able to fill their profile page with their information.
     * **1.1.1.1.2** Users should be able to post events, comment on events and rate them.
   * **1.1.1.2 Admin**
-    * **1.1.1.2.1** Admins should be able to check on posts and users.
-    * **1.1.1.2.2** Admins should revise reports of inappropriate content.
+    * **1.1.1.2.1** Admins shall be able to check on posts and users.
+    * **1.1.1.2.2** Admins shall be able to revise reports of inappropriate content.
+    * **1.1.1.2.3** Admins shall be able to ban users.
+    * **1.1.1.2.4** Admins shall be able to remove a post.
+    * **1.1.1.2.5** Admins shall be able to remove a comment in a post.
+    * **1.1.1.2.6** Admins shall be able to message users.
   * **1.1.1.3 Guest**
-    * **1.1.1.3.1** Guests should review the main page and shall be asked to sign up for posting, commenting (things that users can do) etc.
-    * **1.1.1.3.2** Guests should be able to sign up(1.1.2.1).
+    * **1.1.1.3.1** Guests shall be able to review the main page.
+    * **1.1.1.3.1** Guests shall be able to view posts.
+    * **1.1.1.3.1** Guests shall be able to search and filter the posts.
+    * **1.1.1.3.2** Guests shall be asked to sign up for posting, commenting, liking, reporting, saving posts and following users or locations.
+    * **1.1.1.3.3** Guests shall be able to sign up(1.1.2.1).
 * **1.1.2 User Interactions**
   * **1.1.2.1 Sign Up** 
     * **1.1.2.1.1** Guests shall be able to sign up as a user via providing their name, surname and e-mail address, and choosing a username and password. 
