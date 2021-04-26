@@ -23,3 +23,15 @@
  - Opens app/website to see their homepage
 
 ![Viewing Posts Sequence Diagram](https://raw.githubusercontent.com/omarr09/data/main/Diagrams/ViewingPostsSequenceDiagram.png)
+
+
+
+# Report
+**Actor:** Registered User ,Admin or Guest
+
+**Preconditions:**
+ - User is registered to the application
+
+**Actions:**
+ - Report a post that one thinks is inappropriate
+
