@@ -71,6 +71,7 @@
     * **1.1.2.7.1** Users shall be able to leave comments on the posts.
     * **1.1.2.7.2** Users should be able to reference other comments, posts, or users in their comments.
     * **1.1.2.7.3** Users shall be able to like posts by clicking a button.
+    * **1.1.2.7.4** Users shall be able to like comments under a post.
  * **1.1.2.8 Saving Posts**
     * **1.1.2.8.1** Users shall be able to save the posts that they like to easily access them later.
   * **1.1.2.9 Following**
@@ -78,6 +79,8 @@
     * **1.1.2.9.2** Users shall be able to send follow requests to private profiles.
     * **1.1.2.9.3** Users shall also be able to follow specific places.
     * **1.1.2.9.4** Posts from followed users or posts that contain the followed places or tags will show up on the user's main page.
+    * **1.1.2.9.5** Users should send request to a private account to follow them.
+    * **1.1.2.9.6** Users will be able to follow a private account only if the owner of the private account approves the follow request.
   * **1.1.2.10 User Profile Page**
     * **1.1.2.10.1** Users shall be able to edit their bios and other information that is displayed.
     * **1.1.2.10.2** Users shall have a feed to display their activities.
@@ -86,7 +89,11 @@
     * **1.1.2.11.1** Users shall be notified when they come across a place that is registered in the app's database. (You are passing by Mithat Alam Film Merkezi).
     * **1.1.2.11.2** Users shall be notified when the anniversary of a certain event comes near. 
     * **1.1.2.11.3** Users shall be notified for an upcoming or a past event nearby including a contact. 
-    * **1.1.2.11.4** Users shall be notified in the case that they are no too active on the app on a regular basis.
+    * **1.1.2.11.4** Users shall be notified in the case that they are not too active on the app on a regular basis.
+    * **1.1.2.11.5** Users with private account will receive notification when they receive a follow request.
+    * **1.1.2.11.6** Users shall be notified when someone starts to follow them.
+    * **1.1.2.11.7** Users shall be notified when someone likes their posts.
+    * **1.1.2.11.8** Users shall be notified when someone comments on their posts.
   * **1.1.2.12 Reporting**
     * **1.1.2.12.1** Users shall be able to report users, posts, or comments that they seem inappropriate.
     * **1.1.2.12.2** Report of a content shall notify admins.
