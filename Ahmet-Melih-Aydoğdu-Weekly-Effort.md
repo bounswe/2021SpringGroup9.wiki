@@ -153,6 +153,6 @@ job easier for the assignment of the week.
 
 * **Complete the Class Diagram - 1 hour - Documentation - [Issue #82](https://github.com/bounswe/2021SpringGroup9/issues/82)**
 
-* **Update Sequence Diagram - .. hour - Wiki - [Issue #83](https://github.com/bounswe/2021SpringGroup9/issues/83)**
+* **Update Sequence Diagram - 10 minutes - Wiki - [Issue #83](https://github.com/bounswe/2021SpringGroup9/issues/83)**
 
 </details>
