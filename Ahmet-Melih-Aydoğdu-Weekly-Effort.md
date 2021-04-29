@@ -128,3 +128,31 @@ job easier for the assignment of the week.
 <br /> I added the mockups I created to the [Creating Post](https://github.com/bounswe/2021SpringGroup9/wiki/Creating-Posts-Scenario-&-Mockup) wiki page.
 
 </details>
+
+<details> 
+<summary> <b> Week 5 (20.04.2021 - 30.04.2021) </b></summary>
+
+### Meeting
+* **Weekly Meeting (Meeting 7) - 1 hour and 10 minutes - Meeting** 
+
+
+* **Arranged Meeting 1 (Meeting 8) - 1 hour and 30 minutes - Meeting**
+
+
+* **Arranged Meeting 2 (Meeting 9) - 2 hour and 25 minutes - Meeting**
+
+
+### Tasks
+* **Create Class Diagrams - 30 minutes - Documentation - [Issue #71](https://github.com/bounswe/2021SpringGroup9/issues/71)**
+
+* **Create Sequence Diagram - 30 minutes - Documentation - [Issue #71](https://github.com/bounswe/2021SpringGroup9/issues/71)**
+
+* **Study Use Case Diagram and Class Diagram - 1 hour - Research**
+
+* **Edit Requirements - 20 minutes - Wiki - [Issue #78](https://github.com/bounswe/2021SpringGroup9/issues/78)**
+
+* **Complete the Class Diagram - .. hour - Documentation - [Issue #82](https://github.com/bounswe/2021SpringGroup9/issues/82)**
+
+* **Update Sequence Diagram - .. hour - Wiki - [Issue #83](https://github.com/bounswe/2021SpringGroup9/issues/83)**
+
+</details>
