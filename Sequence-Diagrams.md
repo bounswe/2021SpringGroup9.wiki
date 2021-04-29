@@ -83,7 +83,7 @@
 
 ![Follow_Diagram](https://user-images.githubusercontent.com/52619088/116140224-b173b480-a6df-11eb-8184-fe6cc760047a.png)
 
-# 8. Search User
+# 8. Search a User
 **Actor:** Guest, Registered User or Admin
 
 **Preconditions:** 
@@ -94,7 +94,19 @@
 
 ![Search Diagram](https://user-images.githubusercontent.com/56366573/116542645-8e225280-a8f5-11eb-9e71-3da30294afa5.jpg)
 
-# 9. Create Post
+# 9. Search a Location
+
+**Actor:** Guest, Registered User or Admin
+
+**Preconditions:** 
+- The user is on explore page for locations.
+
+**Actions:** 
+- Writes a location name and searchs for posts with that location.
+
+![Search Diagram](https://user-images.githubusercontent.com/56366573/116617867-ffd6bc80-a946-11eb-8dea-abc2a491eb8e.jpg)
+
+# 10. Create Post
 **Actor:** Registered User or Admin
 
 **Preconditions:** 
