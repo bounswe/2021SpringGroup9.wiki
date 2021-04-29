@@ -94,7 +94,7 @@
 
 ![Search Diagram](https://user-images.githubusercontent.com/56366573/116542645-8e225280-a8f5-11eb-9e71-3da30294afa5.jpg)
 
-# 9. Search a Location
+# 9. Search Posts Containing a Location
 
 **Actor:** Guest, Registered User or Admin
 
