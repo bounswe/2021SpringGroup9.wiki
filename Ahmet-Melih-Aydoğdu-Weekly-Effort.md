@@ -151,7 +151,7 @@ job easier for the assignment of the week.
 
 * **Edit Requirements - 20 minutes - Wiki - [Issue #78](https://github.com/bounswe/2021SpringGroup9/issues/78)**
 
-* **Complete the Class Diagram - .. hour - Documentation - [Issue #82](https://github.com/bounswe/2021SpringGroup9/issues/82)**
+* **Complete the Class Diagram - 1 hour - Documentation - [Issue #82](https://github.com/bounswe/2021SpringGroup9/issues/82)**
 
 * **Update Sequence Diagram - .. hour - Wiki - [Issue #83](https://github.com/bounswe/2021SpringGroup9/issues/83)**
 
