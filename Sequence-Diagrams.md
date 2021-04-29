@@ -83,16 +83,16 @@
 
 ![Follow_Diagram](https://user-images.githubusercontent.com/52619088/116140224-b173b480-a6df-11eb-8184-fe6cc760047a.png)
 
-# 8. Search
+# 8. Search User
 **Actor:** Guest, Registered User or Admin
 
 **Preconditions:** 
-- The user is on search page. 
+- The user is on search page for users.
 
 **Actions:** 
-- Writes a location and searchs for posts containing that location
+- Writes a user name and searchs for users with that name.
 
-![Search Diagram](https://user-images.githubusercontent.com/56366573/116149915-6364ae00-a6eb-11eb-98ab-38a9d405be50.jpg)
+![Search Diagram](https://user-images.githubusercontent.com/56366573/116542645-8e225280-a8f5-11eb-9e71-3da30294afa5.jpg)
 
 # 9. Create Post
 **Actor:** Registered User or Admin
