@@ -57,7 +57,7 @@
 **Actions:**
 - Enter username or email, and password. Then, sign in.
 
-<img src="https://user-images.githubusercontent.com/48022538/116153786-8b0a4500-a6f0-11eb-97cb-791c386b9c2d.jpg">
+<img src="https://user-images.githubusercontent.com/48022538/116631238-4fc07e00-a95d-11eb-9888-e2da1395c164.jpg">
 
 # 6. Comment
 **Actor:** Registered User or Admin
