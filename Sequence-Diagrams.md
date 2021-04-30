@@ -22,7 +22,7 @@
 **Actions:**
  - Opens app/website to see their homepage
 
-![Viewing Posts Sequence Diagram](https://raw.githubusercontent.com/omarr09/data/main/Diagrams/ViewingPostsSequenceDiagram.png)
+![Viewing Posts Sequence Diagram](https://raw.githubusercontent.com/omarr09/data/main/Diagrams/ViewingPostsSequenceDiagram_2.png)
 
 
 
