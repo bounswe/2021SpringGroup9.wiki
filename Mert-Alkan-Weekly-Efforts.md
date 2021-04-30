@@ -142,6 +142,7 @@ Details can be found here: [Meeting 4](https://github.com/bounswe/2021SpringGrou
 
 - Creation of Sign Up Sequence Diagram. (40 minutes)
 > I created the sequence diagram but it was not so explaining. I edited it accordingly to be more precise and clear. Issue can be found here: [Issue#70](https://github.com/bounswe/2021SpringGroup9/issues/70), Sequence diagram can be found here: [Sequence diagrams](https://github.com/bounswe/2021SpringGroup9/wiki/Sequence-Diagrams)
+
 > Updated it. Issue here [Issue#87](https://github.com/bounswe/2021SpringGroup9/issues/87)
 
 
