@@ -82,7 +82,7 @@
 - Task: Attended our [seventh](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-7-Report-21.04.2021) and [eighth](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-8-Report-25.04.2021) group meetings.
     - Duration: (Total) 2 hour 40 mins
     - Type of Work: Weekly Meetings
-    - Relevant links: https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-7-Report-21.04.202), https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-8-Report-25.04.2021
+    - Relevant links: https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-7-Report-21.04.2021), https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-8-Report-25.04.2021
 
 - Task: I took the meeting notes of meeting 8. Formatted it according to our meeting notes template.
     - Duration: 1 hour  
