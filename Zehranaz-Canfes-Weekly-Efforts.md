@@ -162,7 +162,7 @@ Meeting notes -> 30 minutes
     - **Type of Work**: General Scenario and Mockup Meeting
 
 * **Meeting #3**: 
-     - **Duration**: 80 minutes
+     - **Duration**: 2 hours 25 minutes
      - **Type of Work**: Create Posts Scenario and Mockup Meeting
 
 1. **Task**: 
