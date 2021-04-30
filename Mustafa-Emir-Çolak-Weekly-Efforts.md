@@ -106,3 +106,26 @@
     - Type of Work: Research
 
 </details>
+
+<details> 
+<summary> <b> Week 5 (27.04.2021 - Current) <\b></summary>
+
+- Task: Attended our [ninth](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-9-Report-28.04.2021) group meeting.
+    - Duration: (Total) 2 hour 25 mins
+    - Type of Work: Weekly Meetings
+    - Relevant links: https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-9-Report-28.04.2021
+
+- Task: Edited my sequence diagram according to our discussions.
+    - Duration: 10 minutes
+    - Type of Work: Wiki Documentation
+    - Relevant issues: https://github.com/bounswe/2021SpringGroup9/issues/73
+    - Relevant links: https://github.com/bounswe/2021SpringGroup9/wiki/Sequence-Diagrams#comment
+
+- Task: Mention and class diagrams are finished, it can be seen from [this link](https://github.com/bounswe/2021SpringGroup9/wiki/Class-Diagram). 
+    - Duration: 30 minutes
+    - Type of Work: Wiki Documentation
+    - Relevant issues: https://github.com/bounswe/2021SpringGroup9/issues/73
+    - Relevant links: https://github.com/bounswe/2021SpringGroup9/wiki/Class-Diagram
+
+
+</details>
