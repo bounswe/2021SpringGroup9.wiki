@@ -134,25 +134,31 @@ job easier for the assignment of the week.
 
 ### Meeting
 * **Weekly Meeting (Meeting 7) - 1 hour and 10 minutes - Meeting** 
-
+<br /> We talked about which classes that we will need for the project. The classes are decided and distributed to team members. Also, we talked about which sequence diagrams that we should create. These sequence diagrams are also distributed. While discussing these topics, we found some requirements that should be added. After the task distribution, the meeting ended and we decided to meet on saturday (25.04) so that we can combine class diagrams, create use case diagram and discuss the sequence diagrams. Meeting note is [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-7-Report-21.04.2021).
 
 * **Arranged Meeting 1 (Meeting 8) - 1 hour and 30 minutes - Meeting**
-
+<br /> The classes that we will use for class diagram are created as well as sequence diagrams. We decided to add sequence diagrams to [wiki page](https://github.com/bounswe/2021SpringGroup9/wiki/Sequence-Diagrams). We started to create class diagram and use case diagram. However, we could not complete the diagrams because of lack of knowledge in these topics. We decided to learn more about class diagram and use case diagram so that we can complete these diagrams on our next meeting. In addition, we decided on the requirements that we discussed on our previous meeting. These requirements are distributed to some of our team members. Meeting note is [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-8-Report-25.04.2021).
 
 * **Arranged Meeting 2 (Meeting 9) - 2 hour and 25 minutes - Meeting**
-
+<br /> We started by completing use case diagram. In the previous meeting, we added some use cases but we did not connect the use cases. We completed most of the use case diagram. The task of final adjustment is given to Ahmet İbrahim Şentürk. Then, we started to complete the class diagram. We brought together the classes that we created and connected them. We completed most of the class diagram. The task of final adjustment is given to me. In addition, because the sequence diagrams that we created previously did not have a common design, we reviewed the sequence diagrams. Fixing errors and checking their consistency is given as a task to all group members. Meeting note is [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-9-Report-28.04.2021).
 
 ### Tasks
 * **Create Class Diagrams - 30 minutes - Documentation - [Issue #71](https://github.com/bounswe/2021SpringGroup9/issues/71)**
+<br /> I created clases for User, Admin and Guest. In the meetings, we decided that there should be User, Registered User, Admin and Guest. Registered User, Admin and Guest will be a type of User. These changes are made in the meeting 9.
 
-* **Create Sequence Diagram - 30 minutes - Documentation - [Issue #71](https://github.com/bounswe/2021SpringGroup9/issues/71)**
+* **Create Sequence Diagram - 30 minutes - Documentation and Wiki - [Issue #71](https://github.com/bounswe/2021SpringGroup9/issues/71)**
+<br /> I was responsible for creating Sign In diagram. It is created and added to [Sequence Diagram](https://github.com/bounswe/2021SpringGroup9/wiki/Sequence-Diagrams) page. After meeting 9, the sequence diagram is changed slightly.
 
 * **Study Use Case Diagram and Class Diagram - 1 hour - Research**
+<br /> I researched some websites that explain the diagrams descriptively. These websites were [microtool](https://www.microtool.de/en/knowledge-base/what-is-a-use-case-diagram/), [visual-paradigm](https://www.visual-paradigm.com/guide/uml-unified-modeling-language/uml-class-diagram-tutorial/) and [wiki](https://en.wikipedia.org/wiki/Class_diagram) page for class diagram.
 
-* **Edit Requirements - 20 minutes - Wiki - [Issue #78](https://github.com/bounswe/2021SpringGroup9/issues/78)**
+* **Edit Requirements - 30 minutes - Wiki - [Issue #78](https://github.com/bounswe/2021SpringGroup9/issues/78)**
+<br /> 
 
 * **Complete the Class Diagram - 1 hour - Documentation - [Issue #82](https://github.com/bounswe/2021SpringGroup9/issues/82)**
+<br /> 
 
 * **Update Sequence Diagram - 10 minutes - Wiki - [Issue #83](https://github.com/bounswe/2021SpringGroup9/issues/83)**
+<br /> 
 
 </details>
