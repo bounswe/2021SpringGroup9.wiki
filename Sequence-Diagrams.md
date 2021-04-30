@@ -46,7 +46,7 @@
 **Actions:**
 - Writes down an username, password, email and his/her name surname.
 
-![Untitled Diagram-Mert Alkan (4)](https://user-images.githubusercontent.com/56360407/116138425-77a1ae80-a6dd-11eb-9418-dcd18e641c7a.jpg)
+![Untitled Diagram-Mert Alkan](https://user-images.githubusercontent.com/56360407/116704081-acf71680-a9d3-11eb-864e-27bdf2703fdb.jpg)
 
 # 5. Sign in
 **Actor:** Registered User/Admin
