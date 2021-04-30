@@ -153,39 +153,37 @@ These are not entirely free so we decided on draw.io.
 <summary> <b> Week 5 (20.04.2021 - 27.04.2021) </b></summary>
 Meeting notes -> 30 minutes
 
-* **Meeting #1**: This meeting I took notes. Discussed the requirements and what to change about them. We decided to update the requirements every week especially after we finish our diagrams. We talked about the diagrams and how to split the tasks. We decided that everybody should think of a group name this week and we will vote on the possibilities next week. We listed the classes and sequences we will need in the diagrams. We decided to use [draw.io](http://draw.io/). [Meeting 7](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-7-Report-21.04.2021)
+* **Meeting #1**: This meeting I took notes. Discussed the requirements and what to change about them. We decided to update the requirements every week especially after we finish our diagrams. We talked about the diagrams and how to split the tasks. We decided that everybody should think of a group name this week and we will vote on the possibilities next week. We listed the classes and sequences we will need in the diagrams. We decided to use [draw.io](http://draw.io/). We distributed sequence diagrams and classes among us. [Meeting 7](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-7-Report-21.04.2021)
     - **Duration**: 70 minutes
     - **Type of Work**: Weekly Meeting
 
-* **Meeting #2**: 
+* **Meeting #2**: We held another meeting to come together and discuss the sequence diagrams and classes we created. We decided to merge them. We decided to add new requirements and created a task to learn more about UML for use case and class diagrams. We decided to have another meeting on Tuesday. [Meeting 8](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-8-Report-25.04.2021)
     - **Duration**: 1.5 hours
-    - **Type of Work**: General Scenario and Mockup Meeting
+    - **Type of Work**: Weekly Metting 2
 
-* **Meeting #3**: 
-     - **Duration**: 2 hours 25 minutes
-     - **Type of Work**: Create Posts Scenario and Mockup Meeting
+1. **Task**: Create Sequence Diagrams for search. Create classes for comment and tag. [Issue #72](https://github.com/bounswe/2021SpringGroup9/issues/72)
+    - **Duration**: 3 hours
+    - **Type of Work**: Diagrams
 
-1. **Task**: 
-    - **Duration**: 30 minutes
+2. **Task**: Think about use cases and research other repositories.
+    - **Duration**: 45 minutes
+    - **Type of Work**: Use cases
+
+3. **Task**: Properly learn UML for use case and class diagrams. I have done research on UML by using [this](https://www.omg.org/spec/UML/2.5.1/PDF) Document of UML. I have done more research on Use Case diagram that can be accessed in the "Links for Research" under this week. [Issue #80](https://github.com/bounswe/2021SpringGroup9/issues/80)
+    - **Duration**: 1 hour
     - **Type of Work**: Research
 
-2. **Task**: 
-    - **Duration**: 1 hour
-    - **Type of Work**: Scenario
-3. **Task**:
-    - **Duration**: 2 hours
-    - **Type of Work**: Mockup
-
-4. **Task**: 
+4. **Task**: I have uploaded the sequence diagrams to wiki.
     - **Duration**: 10 minutes
     - **Type of Work**: Wiki
 
-5. **Task**: 
+5. **Task**: Adding liking comments and following private accounts requirements. [Issue #79](https://github.com/bounswe/2021SpringGroup9/issues/79)
     - **Duration**: 20 minutes
     - **Type of Work**: Wiki
 
-6. **Task**: 
-    - **Duration**: 45 minutes
-    - **Type of Work**: Mockup
+## Links for Research
+
+* [Unified Modeling Language](https://www.omg.org/spec/UML/2.5.1/PDF)
+* https://creately.com/blog/diagrams/use-case-diagram-tutorial/#object 
 
 </details>
