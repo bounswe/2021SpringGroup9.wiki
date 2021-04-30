@@ -18,6 +18,8 @@
   * [Viewing Posts](https://github.com/bounswe/2021SpringGroup9/wiki/Viewing-Posts-Scenario-&-Mockup)
   * [Searching and Filtering Posts](https://github.com/bounswe/2021SpringGroup9/wiki/Searching-and-Filtering-Scenario-&-Mockup)
 * Diagrams
+  * Use Case Diagram
+  * [Class Diagram](https://github.com/bounswe/2021SpringGroup9/wiki/Class-Diagram)
   * [Sequence Diagrams](https://github.com/bounswe/2021SpringGroup9/wiki/Sequence-Diagrams)
 ### Planning Meeting Reports
 * [Meeting 1 (26.03.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-1-Report-26.03.2021)
