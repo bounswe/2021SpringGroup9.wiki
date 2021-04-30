@@ -108,7 +108,7 @@
 </details>
 
 <details> 
-<summary> <b> Week 5 (27.04.2021 - Current) <\b></summary>
+<summary> <b> Week 6 (27.04.2021 - Current) <\b></summary>
 
 - Task: Attended our [ninth](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-9-Report-28.04.2021) group meeting.
     - Duration: (Total) 2 hour 25 mins
