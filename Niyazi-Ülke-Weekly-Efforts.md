@@ -78,25 +78,33 @@
 
 <details> 
 <summary> <b> Week 4 (20.04.2021 - 30.04.2021) </b></summary>
+
 * **Meetings**
+
     Attended three meetings this week.
 
     1. [Meeting 7 on 21.04.2021](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-7-Report-21.04.2021) : _1 hour 10 minutes_
     2. [Meeting 8 on 25.04.2021](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-8-Report-25.04.2021) : _1 hour 30 minutes_
     3. [Meeting 9 on 28.04.2021](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-9-Report-28.04.2021) : _2 hours 25 minutes_
 
-* ** "Follow a user" Sequence Diagram**
-    I created the sequence diagram for following users (diagram 7) . Later, I edited it to fit the diagram schema of the team : _1 hour 10 minutes_
+* **Follow A User Sequence Diagram**
+    
+     1. I created the sequence diagram for following users (diagram 7) . Later, I edited it to fit the diagram schema of the team : _1 hour 10 minutes_
+    
 
-    Related Issues: [Issue #74](https://github.com/bounswe/2021SpringGroup9/issues/74)
+    
+   Related Issues: [Issue #74](https://github.com/bounswe/2021SpringGroup9/issues/74)
 
 * **Search and Filter Classes**
-    I designed Search and Filter classes in the class diagram : _1 hour_
+    
+    1. I designed Search and Filter classes in the class diagram : _1 hour_
 
-    Related Issues: [Issue #74](https://github.com/bounswe/2021SpringGroup9/issues/74)
 
+  Related Issues: [Issue #74](https://github.com/bounswe/2021SpringGroup9/issues/74)
+    
 * **Research on Diagrams**
     I did some research on class and use case diagrams : _1 hour 10 minutes_ 
+    
     Sources are:
      1. Lecture Slides
      2. https://www.omg.org/spec/UML/2.5.1/PDF
