@@ -81,7 +81,7 @@
 **Actions:**
 - Clicks the follow button.
 
-![Follow_Diagram](https://user-images.githubusercontent.com/52619088/116140224-b173b480-a6df-11eb-8184-fe6cc760047a.png)
+![Follow Diagram](https://user-images.githubusercontent.com/52619088/116671227-5ecd1d80-a9a9-11eb-917e-58e0851caf2a.png)
 
 # 8. Search a User
 **Actor:** Guest, Registered User or Admin
