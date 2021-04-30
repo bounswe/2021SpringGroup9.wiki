@@ -142,7 +142,6 @@ These are not entirely free so we decided on draw.io.
     - **Duration**: 45 minutes
     - **Type of Work**: Mockup
 
-
 ### Wiki Pages that I edited
 * [Requirements](https://github.com/bounswe/2021SpringGroup9/wiki/Requirements)
 * [Creating Posts Scenario & Mockup](https://github.com/bounswe/2021SpringGroup9/wiki/Creating-Posts-Scenario-&-Mockup)
@@ -151,7 +150,6 @@ These are not entirely free so we decided on draw.io.
 
 <details> 
 <summary> <b> Week 5 (20.04.2021 - 27.04.2021) </b></summary>
-Meeting notes -> 30 minutes
 
 * **Meeting #1**: This meeting I took notes. Discussed the requirements and what to change about them. We decided to update the requirements every week especially after we finish our diagrams. We talked about the diagrams and how to split the tasks. We decided that everybody should think of a group name this week and we will vote on the possibilities next week. We listed the classes and sequences we will need in the diagrams. We decided to use [draw.io](http://draw.io/). We distributed sequence diagrams and classes among us. [Meeting 7](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-7-Report-21.04.2021)
     - **Duration**: 70 minutes
@@ -169,11 +167,11 @@ Meeting notes -> 30 minutes
     - **Duration**: 45 minutes
     - **Type of Work**: Use cases
 
-3. **Task**: Properly learn UML for use case and class diagrams. I have done research on UML by using [this](https://www.omg.org/spec/UML/2.5.1/PDF) Document of UML. I have done more research on Use Case diagram that can be accessed in the "Links for Research" under this week. [Issue #80](https://github.com/bounswe/2021SpringGroup9/issues/80)
+3. **Task**: Properly learn UML for use case and class diagrams. I have done research on Use Case diagram that can be accessed in the "Links for Research" under this week. [Issue #80](https://github.com/bounswe/2021SpringGroup9/issues/80)
     - **Duration**: 1 hour
     - **Type of Work**: Research
 
-4. **Task**: I have uploaded the sequence diagrams to wiki.
+4. **Task**: I have uploaded the sequence diagrams to wiki. [Sequence Diagrams](https://github.com/bounswe/2021SpringGroup9/wiki/Sequence-Diagrams)
     - **Duration**: 10 minutes
     - **Type of Work**: Wiki
 
@@ -181,9 +179,46 @@ Meeting notes -> 30 minutes
     - **Duration**: 20 minutes
     - **Type of Work**: Wiki
 
+6. **Task**: Take meeting notes of the first meeting. 
+    - **Duration**: 30 minutes
+    - **Type of Work**: Wiki
+
 ## Links for Research
 
-* [Unified Modeling Language](https://www.omg.org/spec/UML/2.5.1/PDF)
 * https://creately.com/blog/diagrams/use-case-diagram-tutorial/#object 
 
+### Wiki Pages that I edited
+* [Requirements](https://github.com/bounswe/2021SpringGroup9/wiki/Requirements)
+* [Meeting 7](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-7-Report-21.04.2021)
+* [Sequence Diagrams](https://github.com/bounswe/2021SpringGroup9/wiki/Sequence-Diagrams)
+
+</details>
+
+<details> 
+<summary> <b> Week 6 (27.04.2021 - 04.05.2021) </b></summary>
+
+* **Meeting #1**: We had a meeting with the TA at the offical PS hours. We discussed how our diagrams look and mistakes that we made. We decided that our sequence diagrams look different from each other and that there is no standard in our group. We designed the use cases wrongly and learned that we should add systems to our diagram. 
+    - **Duration**: 30 minutes
+    - **Type of Work**: TA Meeting
+
+* **Meeting #2**: After the meeting with TA, we have realized the mistakes we made. We added more use cases and created subsystems. We grouped up and I was in the team to organize the sequence diagrams. We changed the diagrams to a standard by using [this]((https://www.omg.org/spec/UML/2.5.1/PDF)) Document. After we organized the sequence diagram we joined the other group to merge the classes into the class diagram. We decided on the relationships between classes and finished the class diagram. 
+    - **Duration**: 2.5 hours
+    - **Type of Work**: Weekly Metting 2
+
+1. **Task**: I have seperated the Search Sequence Diagram into User search and Location search.  [Issue #72](https://github.com/bounswe/2021SpringGroup9/issues/72)
+    - **Duration**: 45 minutes
+    - **Type of Work**: Diagrams
+
+2. **Task**: I have done more research on UML by using offical documentation of [Unified Modeling Language](https://www.omg.org/spec/UML/2.5.1/PDF)
+    - **Duration**: 45 minutes
+    - **Type of Work**: Use cases
+
+4. **Task**: I have uploaded the new version of the sequence diagrams to wiki.
+    - **Duration**: 10 minutes
+    - **Type of Work**: Wiki
+
+### Wiki Pages that I edited
+
+* [Meeting 7](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-7-Report-21.04.2021)
+* [Sequence Diagrams](https://github.com/bounswe/2021SpringGroup9/wiki/Sequence-Diagrams)
 </details>
