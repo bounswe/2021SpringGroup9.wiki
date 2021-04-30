@@ -1,10 +1,10 @@
 ## Glossary
-* **Admin:** The administrator of the project who evaulates the reported posts and who is responsible of management. 
+* **Admin:** The administrator of the project who evaluates the reported posts and who is responsible of management. 
 * **Guest:** The people visiting the app but not yet signed up.
 * **Report:** Informing against a content that may be inappropriate to the admins to be evaluated and deleted if necessary. 
 * **Sign in:** Entering the application by providing the correct password and email. 
 * **Sign up:** Creating an account via providing email, username, password to use the application not as a guest.
-* **User:** The people who have signed up. 
+* **Registered User:** The people who have signed up. 
 
 ## 1. Functional Requirements
 
@@ -12,15 +12,15 @@
 <summary>  <b>1.1 User Requirements</b>  </summary>
 
 * **1.1.1 User Types**
-  * **1.1.1.1 User**
-    * **1.1.1.1.1** Users shall be able to fill their profile page with their information.
-    * **1.1.1.1.2** Users shall be able to create post, edit their own posts, comment on posts, like posts, save posts, report posts and users, and follow users and locations.
-    * **1.1.1.1.2** Users shall be able to view posts.
-    * **1.1.1.1.2** Users shall receive notifications about their interactions.
-    * **1.1.1.1.2** Users shall be able to sign in by using their username or email, and password.
-    * **1.1.1.1.2** Users shall be able to sign out.
-    * **1.1.1.1.2** Users shall be able to search and filter the posts.
-    * **1.1.1.1.2** Users shall be able to search and filter the posts.
+  * **1.1.1.1 Registered User**
+    * **1.1.1.1.1** Registered Users shall be able to fill their profile page with their information.
+    * **1.1.1.1.2** Registered Users shall be able to create post, edit their own posts, comment on posts, like posts, save posts, report posts and users, and follow users and locations.
+    * **1.1.1.1.2** Registered Users shall be able to view posts.
+    * **1.1.1.1.2** Registered Users shall receive notifications about their interactions.
+    * **1.1.1.1.2** Registered Users shall be able to sign in by using their username or email, and password.
+    * **1.1.1.1.2** Registered Users shall be able to sign out.
+    * **1.1.1.1.2** Registered Users shall be able to search and filter the posts.
+    * **1.1.1.1.2** Registered Users shall be able to search and filter the posts.
   * **1.1.1.2 Admin**
     * **1.1.1.2.1** Admins shall be able to check on posts and users.
     * **1.1.1.2.2** Admins shall be able to revise reports of inappropriate content.
