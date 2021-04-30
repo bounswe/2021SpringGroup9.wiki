@@ -149,7 +149,7 @@ job easier for the assignment of the week.
 * **Create Sequence Diagram - 30 minutes - Documentation and Wiki - [Issue #71](https://github.com/bounswe/2021SpringGroup9/issues/71)**
 <br /> I was responsible for creating Sign In diagram. It is created and added to [Sequence Diagram](https://github.com/bounswe/2021SpringGroup9/wiki/Sequence-Diagrams) page. After meeting 9, the sequence diagram is changed slightly.
 
-* **Study Use Case Diagram and Class Diagram - 1 hour - Research**
+* **Study Use Case Diagram and Class Diagram - 1 hour 30 minutes - Research**
 <br /> I researched some websites that explain the diagrams descriptively. These websites were [microtool](https://www.microtool.de/en/knowledge-base/what-is-a-use-case-diagram/), [visual-paradigm](https://www.visual-paradigm.com/guide/uml-unified-modeling-language/uml-class-diagram-tutorial/) and [wiki](https://en.wikipedia.org/wiki/Class_diagram) page for class diagram.
 
 * **Edit Requirements - 30 minutes - Wiki - [Issue #78](https://github.com/bounswe/2021SpringGroup9/issues/78)**
