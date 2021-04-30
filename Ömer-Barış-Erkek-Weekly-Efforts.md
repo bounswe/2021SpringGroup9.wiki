@@ -140,3 +140,31 @@
 
 - Total time spent: **7 hours and 10 minutes**
 </details>
+
+
+<details>
+<summary>Week 5</summary>
+
+- Firstly, I attended a Discord meeting of our group. We split tasks among the group members. My tasks were creating **Time** and **Notification** classes, and **View posts** sequence diagrams.
+	- Type of work: Weekly meeting
+	- Time spent: **70 minutes**
+
+
+- Then I created class diagrams and also the sequnce diagram
+	- Type of work: Research
+	- Time spent: **60 minutes**
+	- [Related issue](https://github.com/bounswe/2021SpringGroup9/issues/75)
+	- [Diagrams](https://drive.google.com/file/d/1dqlsql6hwKRM5oAW6lyFFfEooxmbyGBJ/view)
+
+
+- Then I attended another Discord meeting of our group. We talked about class diagrams and the use case diagram, we also decided to upload sequence diagrams to the wiki.
+	- Type of work: Meeting
+	- Time spent: **90 minutes** 
+
+
+- Then I attended yet another Discord meeting. We completed use case diagram and class diagrams
+	- Type of work: Meeting
+	- Time spent: **145 minutes**
+
+- **Total time spent: 6 hours and 5 minutes**
+</details>
