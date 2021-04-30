@@ -148,7 +148,44 @@ These are not entirely free so we decided on draw.io.
 * [Creating Posts Scenario & Mockup](https://github.com/bounswe/2021SpringGroup9/wiki/Creating-Posts-Scenario-&-Mockup)
 </details>
 
+
 <details> 
 <summary> <b> Week 5 (20.04.2021 - 27.04.2021) </b></summary>
 Meeting notes -> 30 minutes
+
+* **Meeting #1**: This meeting I took notes. Discussed the requirements and what to change about them. We decided to update the requirements every week especially after we finish our diagrams. We talked about the diagrams and how to split the tasks. We decided that everybody should think of a group name this week and we will vote on the possibilities next week. We listed the classes and sequences we will need in the diagrams. We decided to use [draw.io](http://draw.io/). [Meeting 7](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-7-Report-21.04.2021)
+    - **Duration**: 70 minutes
+    - **Type of Work**: Weekly Meeting
+
+* **Meeting #2**: 
+    - **Duration**: 1.5 hours
+    - **Type of Work**: General Scenario and Mockup Meeting
+
+* **Meeting #3**: 
+     - **Duration**: 80 minutes
+     - **Type of Work**: Create Posts Scenario and Mockup Meeting
+
+1. **Task**: 
+    - **Duration**: 30 minutes
+    - **Type of Work**: Research
+
+2. **Task**: 
+    - **Duration**: 1 hour
+    - **Type of Work**: Scenario
+3. **Task**:
+    - **Duration**: 2 hours
+    - **Type of Work**: Mockup
+
+4. **Task**: 
+    - **Duration**: 10 minutes
+    - **Type of Work**: Wiki
+
+5. **Task**: 
+    - **Duration**: 20 minutes
+    - **Type of Work**: Wiki
+
+6. **Task**: 
+    - **Duration**: 45 minutes
+    - **Type of Work**: Mockup
+
 </details>
