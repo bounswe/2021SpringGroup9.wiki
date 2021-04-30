@@ -64,9 +64,9 @@
 <summary><b>2nd week personal efforts</b></summary>
 
 
-- Meetings (3.5 hours)
+- Meetings (2.5 hours)
 
-> First meeting was hold for 2 hours, second meeting was 30 minutes long and third was 1 for one hour.
+> First meeting was hold for 2 hours, second meeting was 30 minutes long.
 
 - Project Selection ([Issue#24](https://github.com/bounswe/2021SpringGroup9/issues/24)) (1 hour)
 
@@ -86,6 +86,15 @@
 
 <details>
 <summary><b>3rd week personal efforts</b></summary>
+
+- Meeting (1 hour) <br/>
+Details can be found here: [Meeting 4](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-4-Report-07.04.2021)
+
+</details>
+
+
+<details>
+<summary><b>4th week personal efforts</b></summary>
 
 
 -	Meetings and Customer Meeting (4.5 hours)
@@ -111,5 +120,29 @@
 >	Issue can be found [here](https://github.com/bounswe/2021SpringGroup9/issues/57)
 -	Adding the mockups I have done to the wiki page. (15 minutes)
 >	Wiki page can be found here: [Creating Post](https://github.com/bounswe/2021SpringGroup9/wiki/Creating-Posts-Scenario-&-Mockup)
+
+</details>
+
+<details>
+
+<summary><b>5th week personal efforts</b></summary>
+
+- Meetings (5 hours 10 minutes) 
+> Meeting 1 was for 70 minutes long. We talked about requirements, split the work of class and sequence diagrams, which app to use. Details can be found here: [Meeting 7](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-7-Report-21.04.2021) 
+
+> Meeting 2 was for 1.5 hours. We listed the related class diagrams, talked about changes to requirements and decided that everyone should complete their assigned work. Meeting report can be found here: [Meeting 8](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-8-Report-25.04.2021) 
+
+> Meeting 3 took 2 hours and 25 minutes. We (mostly) completed the class diagrams. Did some changes to sequence diagrams to have a standard. Meeting report can be found here: [Meeting 9](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-9-Report-28.04.2021)
+
+- Research about UML (1 hour) 
+> I watched some videos ([link](https://www.youtube.com/watch?v=UI6lqHOVHic)), checked out Suzan Uskudarli's slides and looked at [UML Documentation](https://www.omg.org/spec/UML/2.5.1/PDF). Issue can be found here: [Issue#84](https://github.com/bounswe/2021SpringGroup9/issues/84)
+
+- Creation of Post, Like and Media Class Diagrams. (1 hour)
+> I thought about features of these classes and created them. Issue can be found here: [Issue#70](https://github.com/bounswe/2021SpringGroup9/issues/70)
+
+- Creation of Sign Up Sequence Diagram. (40 minutes)
+> I created the sequence diagram but it was not so explaining. I edited it accordingly to be more precise and clear. Issue can be found here: [Issue#70](https://github.com/bounswe/2021SpringGroup9/issues/70), Sequence diagram can be found here: [Sequence diagrams](https://github.com/bounswe/2021SpringGroup9/wiki/Sequence-Diagrams)
+
+
 
 </details>
