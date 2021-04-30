@@ -115,6 +115,6 @@
 **Actions:** 
 - Clicks to create post button
 
-![Create post](https://user-images.githubusercontent.com/56558169/116159977-dd9c2f00-a6f9-11eb-946d-0bfc436b0361.png)
+![Create Post](https://user-images.githubusercontent.com/56558169/116728989-48e24b80-a9ef-11eb-9506-1bb0aa5759bc.png)
 
 
