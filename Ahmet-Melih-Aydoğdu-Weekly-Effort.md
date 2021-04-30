@@ -161,6 +161,4 @@ job easier for the assignment of the week.
 * **Update Sequence Diagram - 10 minutes - Wiki - [Issue #83](https://github.com/bounswe/2021SpringGroup9/issues/83)**
 <br /> After meeting 9, it is decided to check the inconsistencies and fix the errors. After making some correction, I updated Sign In sequence diagram in [Sequence Diagram](https://github.com/bounswe/2021SpringGroup9/wiki/Sequence-Diagrams) page.
 
-* **Personal Effort - 1 hour - Report - 
-
 </details>
