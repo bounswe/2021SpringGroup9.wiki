@@ -11,6 +11,8 @@
 2. Reviewing sequence diagrams and fixing small errors
 3. Reviewing class diagrams and connecting them to each other via associations
 
+All our diagrams can be seen [here](https://drive.google.com/file/d/1dqlsql6hwKRM5oAW6lyFFfEooxmbyGBJ/view).
+
 
 ## Decisions
 1. We grouped use cases in the use case diagram using subsystems, we also showed relations between these subsystems via imports. There is still some work to do with the use case diagram, so we decided to complete the diagram and upload the final version until Friday.
