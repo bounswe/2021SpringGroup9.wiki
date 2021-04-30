@@ -7,7 +7,7 @@
 * Clicks on a profile to see the see the user's profile page.
 
 <p>
-<img src = "https://user-images.githubusercontent.com/35606355/116109515-87a99600-a6bd-11eb-96d2-623309db672d.png" width="80%" height="80%">
+<img src = "https://user-images.githubusercontent.com/35606355/116699452-41f71100-a9ce-11eb-9daf-3bd0524e519a.png" width="80%" height="80%">
 </p> 
 
 
