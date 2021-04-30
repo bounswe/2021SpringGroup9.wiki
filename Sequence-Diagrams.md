@@ -70,7 +70,7 @@
 **Actions:**
  - User comments on a post.
 
-![Comment sequence Diagram](https://user-images.githubusercontent.com/45361559/116140098-812c1600-a6df-11eb-9c2c-ac3ed8b53483.jpg)
+![Comment sequence Diagram](https://user-images.githubusercontent.com/45361559/116728863-205a5180-a9ef-11eb-8908-7d8a3ee0b5b4.png)
 
 # 7. Follow A User
 **Actor:** Registered User
