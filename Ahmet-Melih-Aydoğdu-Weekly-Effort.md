@@ -153,12 +153,14 @@ job easier for the assignment of the week.
 <br /> I researched some websites that explain the diagrams descriptively. These websites were [microtool](https://www.microtool.de/en/knowledge-base/what-is-a-use-case-diagram/), [visual-paradigm](https://www.visual-paradigm.com/guide/uml-unified-modeling-language/uml-class-diagram-tutorial/) and [wiki](https://en.wikipedia.org/wiki/Class_diagram) page for class diagram.
 
 * **Edit Requirements - 30 minutes - Wiki - [Issue #78](https://github.com/bounswe/2021SpringGroup9/issues/78)**
-<br /> 
+<br /> In meeting 8, we decided to add some requirements. I updated the user, admin and guest's requirements. 
 
-* **Complete the Class Diagram - 1 hour - Documentation - [Issue #82](https://github.com/bounswe/2021SpringGroup9/issues/82)**
-<br /> 
+* **Complete the Class Diagram - 1 hour and 20 minutes - Documentation - [Issue #82](https://github.com/bounswe/2021SpringGroup9/issues/82)**
+<br /> After meeting 9, the class diagram was not fully completed. Some classes were not connected and the desing of the some classes were not the same as others. I connected the classes and made some final adjustments. Then, I added the class diagram to [Class Diagram](https://github.com/bounswe/2021SpringGroup9/wiki/Class-Diagram) page.
 
 * **Update Sequence Diagram - 10 minutes - Wiki - [Issue #83](https://github.com/bounswe/2021SpringGroup9/issues/83)**
-<br /> 
+<br /> After meeting 9, it is decided to check the inconsistencies and fix the errors. After making some correction, I updated Sign In sequence diagram in [Sequence Diagram](https://github.com/bounswe/2021SpringGroup9/wiki/Sequence-Diagrams) page.
+
+* **Personal Effort - 1 hour - Report - 
 
 </details>
