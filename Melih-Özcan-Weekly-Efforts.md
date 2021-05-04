@@ -97,7 +97,8 @@
     - **Duration**: 1 Hour
     - **Category of Work Done**: Wiki Documentation
 
-<details> 
+</details>
+
 <details> 
 <summary> <b> Week 5 (20.04.2021 - 27.04.2021) </b></summary>
 
