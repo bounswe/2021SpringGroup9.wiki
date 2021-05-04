@@ -102,7 +102,7 @@
 <details> 
 <summary> <b> Week 5 (20.04.2021 - 27.04.2021) </b></summary>
 
-* **Meeting #7 and #7 **: I couldn't attend the meetings because I was overwhelmed with other things. I read the meeting reports and I found out that some requirements were modified and the diagram tasks were divided. My tasks was to complete the class diagram for Sign Up and Saved Posts and the sequence diagram for report.
+* **Meeting#7and#8**: I couldn't attend the meetings because I was overwhelmed with other things. I read the meeting reports and I found out that some requirements were modified and the diagram tasks were divided. My tasks was to complete the class diagram for Sign Up and Saved Posts and the sequence diagram for report.
     - **Duration**: 150 minutes
     - **Category**: Weekly Meeting
 
