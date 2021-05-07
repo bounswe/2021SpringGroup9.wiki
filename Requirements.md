@@ -20,7 +20,6 @@
     * **1.1.1.1.5** Registered Users shall be able to sign in by using their username or email, and password.
     * **1.1.1.1.6** Registered Users shall be able to sign out.
     * **1.1.1.1.7** Registered Users shall be able to search and filter the posts.
-    * **1.1.1.1.8** Registered Users shall be able to search and filter the posts.
   * **1.1.1.2 Admin**
     * **1.1.1.2.1** Admins shall be able to check on posts and users.
     * **1.1.1.2.2** Admins shall be able to revise reports of inappropriate content.
