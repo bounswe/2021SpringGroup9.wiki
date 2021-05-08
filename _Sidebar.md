@@ -43,3 +43,5 @@
 * [Related Software Systems](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-Related-Software-Systems)
 ### Effort Tracking
 * [Weekly Efforts](https://github.com/bounswe/2021SpringGroup9/wiki/Weekly-Efforts)
+### Templates
+* [Meeting Report Template](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-Report-Template)
