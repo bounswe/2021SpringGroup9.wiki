@@ -15,23 +15,13 @@
 2. We have completed the RAM together via reviewing the project plan.
 
 
-## Common Tasks
-| Assignee(s)| Task |
-|------------------|----------------------------------|
-|_Each team member_|  x|
+
 
 
 ## Personal Tasks
 | Assignee(s)| Task |
 |------------------|----------------------------------|
-|_Mert Alkan_           | x |
-|_Ahmet Melih Aydoğdu_  | x |
-|_Zehranaz Canfes_      | x |
-|_Mustafa Emir Çolak_   |  x|
-|_Ömer Barış Erkek_     | x|
-|_Kadir Kalkan_         | x |
-|_Melih Özcan_          | x|
-|_Ahmet İbrahim Şentürk_|x |
-|_Niyazi Ülke_          | x|
+|_Ahmet Melih Aydoğdu_  | Upload the deliverables to the Milestone report |
+
 
 
