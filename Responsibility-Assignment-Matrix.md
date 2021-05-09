@@ -1,0 +1,5 @@
+![CMPE 352 - RAM - Sheet1-1](https://user-images.githubusercontent.com/48022538/117570985-51b0dc80-b0d5-11eb-956a-6815d238d7c0.png)
+![CMPE 352 - RAM - Sheet1-2](https://user-images.githubusercontent.com/48022538/117570987-52497300-b0d5-11eb-8051-d5b8b7544c6f.png)
+![CMPE 352 - RAM - Sheet1-3](https://user-images.githubusercontent.com/48022538/117570988-52e20980-b0d5-11eb-978d-7a34351789f7.png)
+![CMPE 352 - RAM - Sheet1-4](https://user-images.githubusercontent.com/48022538/117570990-537aa000-b0d5-11eb-8118-4968565986ca.png)
+![CMPE 352 - RAM - Sheet1-5](https://user-images.githubusercontent.com/48022538/117570992-54133680-b0d5-11eb-8cd2-c5663bab2647.png)
