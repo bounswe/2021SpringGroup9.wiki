@@ -162,3 +162,34 @@ job easier for the assignment of the week.
 <br /> After meeting 9, it is decided to check the inconsistencies and fix the errors. After making some correction, I updated Sign In sequence diagram in [Sequence Diagram](https://github.com/bounswe/2021SpringGroup9/wiki/Sequence-Diagrams) page.
 
 </details>
+
+<details> 
+<summary> <b> Week 6 (01.05.2021 - 09.05.2021) </b></summary>
+
+### Meeting
+* **Arranged Meeting 1 (Meeting 10) - 1 hour and 45 minutes - Meeting** 
+<br /> 
+
+* **Arranged Meeting 2 (Meeting 11) - 1 hour and 35 minutes - Meeting**
+<br /> 
+
+* **Arranged Meeting 3 (Meeting 12) - 30 minutes - Meeting**
+<br /> 
+
+### Tasks
+* **Project Status part of Executive Summary - 1 hour - Milestone Report - [Issue #95](https://github.com/bounswe/2021SpringGroup9/issues/95)**
+
+* **Summary of Work Done - 15 minutes - Milestone Report - [Issue #96](https://github.com/bounswe/2021SpringGroup9/issues/96)**
+
+* **Study ProjectLibre - 1 hour - Research**
+
+* **Future Plan of the Project - 30 minutes - Project Plan and RAM - [Issue #97](https://github.com/bounswe/2021SpringGroup9/issues/97)**
+
+* **Upload Deliverables - 1 hour - Milestone Report - [Issue #105](https://github.com/bounswe/2021SpringGroup9/issues/105)**
+
+* **Upload Project Plan and RAM to Wiki - 10 minutes - Wiki - [Issue #105](https://github.com/bounswe/2021SpringGroup9/issues/105)**
+
+* **Submit Milestone Report - ... - Submission - [Issue #106](https://github.com/bounswe/2021SpringGroup9/issues/106)**
+
+
+</details>
