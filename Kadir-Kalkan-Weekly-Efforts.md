@@ -125,7 +125,7 @@ was with assistant and the other three meetings were group meeting.
    * Type of Work: Organizing wiki
 
 * iii.
-   * Task: Milestsone Report 
+   * Task: Milestsone Report [Issue #108](https://github.com/bounswe/2021SpringGroup9/issues/108) and [Issue #109](https://github.com/bounswe/2021SpringGroup9/issues/109)  
    * Explanation: I wrote communication plan, meeting notes and requirements parts of the "Evaluation of Deliverables" and wrote my part of the "Individual Work" in Milestsone Report
    * Duration: 60 mins
    * Type of Work: Report
