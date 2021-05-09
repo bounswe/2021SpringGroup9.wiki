@@ -105,7 +105,36 @@
    * Duration: 40 mins 
    * Type of Work: Report and organizing wiki  
 
-   
+</details>
+<details>
+<summary> <b> Week 7 (03.05.2021- 09.05.2021) </b></summary> 
+
+* i.
+   * Task: Team meeting
+   * Explanation: I attended 4 meetings for this task. One of the meetings
+was with assistant and the other three meetings were group meeting.
+   * Group meeting reports links: [Meeting 10](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-10-Report-03.05.2021), [Meeting 11](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-11-Report-06.05.2021), [Meeting 12](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-12-Report-07.05.2021) 
+   * Duration: 290 mins
+   * Type of Work: Group work 
+
+* ii.
+   * Task: Meeting Notes
+   * Explanation: I took the notes of meeting 10 and uploaded its report to wiki
+   * Link: [Meeting 10](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-10-Report-03.05.2021)
+   * Duration: 40 mins
+   * Type of Work: Organizing wiki
+
+* iii.
+   * Task: Milestsone Report 
+   * Explanation: I wrote communication plan, meeting notes and requirements parts of the "Evaluation of Deliverables" and wrote my part of the "Individual Work" in Milestsone Report
+   * Duration: 60 mins
+   * Type of Work: Report
+
+* iv.
+   * Task: Reporting personal effort
+   * Explanation: I created this page and report my personal efforts.
+   * Duration: 25 mins 
+   * Type of Work: Report and organizing wiki     
   
        
 
