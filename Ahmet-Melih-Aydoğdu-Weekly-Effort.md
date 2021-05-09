@@ -171,10 +171,10 @@ job easier for the assignment of the week.
 <br /> We talked about milestone report and determined the topics that must be done. Deliverables had already been done except project plan and responsibility assignment matrix. Project plan and RAM is decided to be created later that week because that week was very busy for group members. Except deliverables, there were 5 parts of milestone report that must be done. These were executive summary, list and status of deliverables, evaluation of deliverables, evaluation of tools and individual work of each member. These tasks were distributed among group members and my tasks was writing "project status" part of executive summary and completing my part of the individual work table. Meeting note is [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-10-Report-03.05.2021).
 
 * **Arranged Meeting 2 (Meeting 11) - 1 hour and 35 minutes - Meeting**
-<br /> We started to make project plan in ProjectLibre in meeting. I was sharing my screen. By looking at the old meeting reports, we wrote the task names and their assignees in ProjectLibre. 
+<br /> We started to make project plan in ProjectLibre in meeting. I was sharing my screen. By looking at the old meeting reports, we wrote the task names and their assignees in ProjectLibre. After going through all the meeting notes, we prepared the project plan. However, we had some difficulties when planning the future. Therefore, planning the future and creating responsibility assignment matrix will be done in the next meeting. Meeting note is [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-11-Report-06.05.2021).
 
 * **Arranged Meeting 3 (Meeting 12) - 30 minutes - Meeting**
-<br /> 
+<br /> We first started with creating responsibility assignment matrix. I was sharing my screen. We moved the tasks in ProjectLibre to a Google Sheet. Everybody completed their own column in meeting and after that, the matrix was reviewed in the meeting. Then, we planned the future in ProjectLibre and RAM. After this meeting, my task was uploading the deliverables to milestone report and submitting the milestone report via Moodle. Meeting note is [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-12-Report-07.05.2021).
 
 ### Tasks
 * **Project Status part of Executive Summary - 1 hour - Milestone Report - [Issue #95](https://github.com/bounswe/2021SpringGroup9/issues/95)**
@@ -189,7 +189,7 @@ job easier for the assignment of the week.
 
 * **Upload Project Plan and RAM to Wiki - 10 minutes - Wiki - [Issue #105](https://github.com/bounswe/2021SpringGroup9/issues/105)**
 
-* **Submit Milestone Report - ... - Submission - [Issue #106](https://github.com/bounswe/2021SpringGroup9/issues/106)**
+* **Submit Milestone Report - 10 minutes - Submission - [Issue #106](https://github.com/bounswe/2021SpringGroup9/issues/106)**
 
 
 </details>
