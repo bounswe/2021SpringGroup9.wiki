@@ -40,5 +40,11 @@ This is the wiki for group 9 of CmpE352 Spring 2021.
 
 [Meeting 9 (28.04.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-9-Report-28.04.2021)
 
+[Meeting 10 (03.05.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-10-Report-03.05.2021)
+
+[Meeting 11 (06.05.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-11-Report-06.05.2021)
+
+[Meeting 12 (07.05.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-12-Report-07.05.2021)
+
 ### Customer Meetings
 [Customer Meeting 1 (14.04.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Customer-Meeting-1-Report-14.04.2021)
