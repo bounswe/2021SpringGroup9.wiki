@@ -267,6 +267,10 @@ These are not entirely free so we decided on draw.io.
     - **Duration**: 30 minutes
     - **Type of Work**: Research
 
+8. **Task**: I have thought about a group name and shared it on [Discussions](https://github.com/bounswe/2021SpringGroup9/discussions/91).
+    - **Duration**: 20 minutes
+    - **Type of Work**: Research
+
 ## Links for Research
 
 ### Resize Images:
