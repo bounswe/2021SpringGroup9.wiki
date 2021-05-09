@@ -259,7 +259,7 @@ These are not entirely free so we decided on draw.io.
     - **Duration**: 2 hours
     - **Type of Work**: Milestone 1 Report & Research
 
-6. **Task**: I have copied the collabratively written part of the Milestone Report to Typora and organized the headings. I have chosen a theme for the document and asked my team for their opinion. I have changed the CSS file of the theme to avoid page breaks, misunderstandings in the report. I have added more html to md file and edited the layout. To do that, I have done research on HTML and CSS. As updates came, I have updated the document. I have resized the Mockup, Sequence Diagram, Class Diagram, Use Case Diagram images in the document and converted it to PDF at the end. I have compressed the file 2 times at the end: The smallest one is for moodle and the medium size is for GitHub. [Issue #107](https://github.com/bounswe/2021SpringGroup9/issues/107)
+6. **Task**: I have copied the collabratively written part of the Milestone Report to Typora and organized the headings. I have chosen a theme for the document and asked the group for their opinion. I have changed the CSS file of the theme to avoid page breaks, misunderstandings in the report. I have added more html to md file and edited the layout. To do that, I have done research on HTML and CSS. As updates came, I have updated the document. I have resized the Mockup, Sequence Diagram, Class Diagram, Use Case Diagram images in the document and converted it to PDF at the end. I have compressed the file 2 times at the end: The smallest one is for moodle and the medium size is for GitHub. [Issue #107](https://github.com/bounswe/2021SpringGroup9/issues/107)
     - **Duration**: 5 hours
     - **Type of Work**: Milestone 1 Report & Research
 
