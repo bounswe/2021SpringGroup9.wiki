@@ -168,10 +168,10 @@ job easier for the assignment of the week.
 
 ### Meeting
 * **Arranged Meeting 1 (Meeting 10) - 1 hour and 45 minutes - Meeting** 
-<br /> 
+<br /> We talked about milestone report and determined the topics that must be done. Deliverables had already been done except project plan and responsibility assignment matrix. Project plan and RAM is decided to be created later that week because that week was very busy for group members. Except deliverables, there were 5 parts of milestone report that must be done. These were executive summary, list and status of deliverables, evaluation of deliverables, evaluation of tools and individual work of each member. These tasks were distributed among group members and my tasks was writing "project status" part of executive summary and completing my part of the individual work table. Meeting note is [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-10-Report-03.05.2021).
 
 * **Arranged Meeting 2 (Meeting 11) - 1 hour and 35 minutes - Meeting**
-<br /> 
+<br /> We started to make project plan in ProjectLibre in meeting. I was sharing my screen. By looking at the old meeting reports, we wrote the task names and their assignees in ProjectLibre. 
 
 * **Arranged Meeting 3 (Meeting 12) - 30 minutes - Meeting**
 <br /> 
