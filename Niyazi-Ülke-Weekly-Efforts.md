@@ -115,3 +115,40 @@
 ### Total Time: 8 hours 25 minutes
 
 </details>
+<details> 
+<summary> <b> Week 5 (01.05.2021 - 09.05.2021) </b></summary>
+
+* **Meetings**
+
+    Attended three meetings this week.
+
+    1. [Meeting 10 on 03.05.2021](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-10-Report-03.05.2021) : _45 minutes_
+    2. [Meeting 11 on 06.05.2021](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-11-Report-06.05.2021) We added previously completed tasks to ProjectLibre  : _1 hour 35 minutes_
+    3. [Meeting 12 on 07.05.2021](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-12-Report-07.05.2021) We discussed future steps and completed project plan. Also, we created [RAM](https://github.com/bounswe/2021SpringGroup9/wiki/Responsibility-Assignment-Matrix) by checking the [Project Plan](https://github.com/bounswe/2021SpringGroup9/wiki/Project-Plan) : _1 hour 30 minutes_
+
+
+* **Evaluation of Tools and Processes**
+    
+     1. I wrote evaluation of tools and processes part(4.) in [Milestone Report 1](https://github.com/bounswe/2021SpringGroup9/blob/master/deliverables/M1-Group9.pdf) :  _3 hours 10 minutes_
+
+     Related Issues: [Issue #92](https://github.com/bounswe/2021SpringGroup9/issues/92)
+
+* **Thinking on Next Steps**
+     
+      1. I thought what our next steps can be and did some research : _35 minutes_ 
+ 
+* **Documenting Individual Work**
+    
+     1. I wrote my individual work (5.) in [Milestone Report 1](https://github.com/bounswe/2021SpringGroup9/blob/master/deliverables/M1-Group9.pdf) :  _40 minutes_
+     
+   Related Issues: [Issue #102](https://github.com/bounswe/2021SpringGroup9/issues/102)
+
+* **Editing Communication Plan**
+    
+      1. I added routine TA meetings to our communication plan : _5 minutes_
+
+
+
+### Total Time: 8 hours 20 minutes
+
+</details>
