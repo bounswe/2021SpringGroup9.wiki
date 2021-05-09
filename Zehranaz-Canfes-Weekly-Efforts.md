@@ -187,7 +187,7 @@ These are not entirely free so we decided on draw.io.
 
 * https://creately.com/blog/diagrams/use-case-diagram-tutorial/#object 
 
-### Wiki Pages that I edited
+## Wiki Pages that I edited
 * [Requirements](https://github.com/bounswe/2021SpringGroup9/wiki/Requirements)
 * [Meeting 7](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-7-Report-21.04.2021)
 * [Sequence Diagrams](https://github.com/bounswe/2021SpringGroup9/wiki/Sequence-Diagrams)
@@ -221,7 +221,7 @@ These are not entirely free so we decided on draw.io.
     - **Duration**: 10 minutes
     - **Type of Work**: Wiki
 
-### Wiki Pages that I edited
+## Wiki Pages that I edited
 
 * [Meeting 7](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-7-Report-21.04.2021)
 * [Sequence Diagrams](https://github.com/bounswe/2021SpringGroup9/wiki/Sequence-Diagrams)
@@ -239,12 +239,12 @@ These are not entirely free so we decided on draw.io.
     - **Duration**: 1 hour 35 minutes
     - **Type of Work**: Weekly Metting 1
 
-* **Meeting #2**: We have discussed the future of the project and finished RAM together. Left of the parts of the Milestone Report will be done individually. [Meeting 12](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-12-Report-07.05.2021)
+* **Meeting #2**: We have discussed the future of the project and finished RAM together. Left out the parts of the Milestone Report will be done individually. [Meeting 12](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-12-Report-07.05.2021)
     - **Duration**: 1.5 hours
     - **Type of Work**: Weekly Metting 2
 
 1. **Task**: Write "Moving Forward" part of the Executive Summary [Issue #93](https://github.com/bounswe/2021SpringGroup9/issues/93). I have written the final part of the executive summary where I summarized and explained our future plans.
-    - **Duration**: 45 minutes
+    - **Duration**: 30 minutes
     - **Type of Work**: Milestone 1 Report
 
 2. **Task**: I have done research on CI/CD. I have used the things I learned in the executive summary. 
@@ -252,15 +252,15 @@ These are not entirely free so we decided on draw.io.
     - **Type of Work**: Research
 
 4. **Task**: I have created the "Individual Work" part in the Milestone 1 Report where I have written my individual tasks and explained them. [Issue #103](https://github.com/bounswe/2021SpringGroup9/issues/103)
-    - **Duration**: 10 minutes
+    - **Duration**: 20 minutes
     - **Type of Work**: Milestone 1 Report
 
-5. **Task**: I have started to write the Table of Contents (ToC) in the Milestone Report but realized that there is a short way of writing it. I have made research about md files and how to write the ToC in html. I have used my knowledge to write it. While I was creating the ToC, I have organized the layout of the Milestone Report. Moreover, after I finished ToC, I realized that .md to pdf convertion disables the short cut of the ToC. So I have researched some software to convert .md to pdf: [Typora](https://typora.io/). I have organized the headings so that there is a standard in the ToC. [Issue #99](https://github.com/bounswe/2021SpringGroup9/issues/99) 
+5. **Task**: I have started to write the Table of Contents (ToC) in the Milestone Report but realized that there is a short way of writing it. I have made research about md files and how to write the ToC in html. I have used my knowledge to write it. While I was creating the ToC, I have organized the layout of the Milestone Report. Moreover, after I finished ToC, I realized that .md to pdf convertion disables the auto generation of the ToC. So I have researched some software to convert .md to pdf: [Typora](https://typora.io/). I have organized the headings so that there is a standard in the ToC. [Issue #99](https://github.com/bounswe/2021SpringGroup9/issues/99) 
     - **Duration**: 2 hours
     - **Type of Work**: Milestone 1 Report & Research
 
 6. **Task**: I have copied the collabratively written part of the Milestone Report to Typora and organized the headings. I have chosen a theme for the document and asked my team for their opinion. I have changed the CSS file of the theme to avoid page breaks, misunderstandings in the report. I have added more html to md file and edited the layout. To do that, I have done research on HTML and CSS. As updates came, I have updated the document. I have resized the Mockup, Sequence Diagram, Class Diagram, Use Case Diagram images in the document and converted it to PDF at the end. I have compressed the file 2 times at the end: The smallest one is for moodle and the medium size is for GitHub. [Issue #107](https://github.com/bounswe/2021SpringGroup9/issues/107)
-    - **Duration**: 4 hours
+    - **Duration**: 5 hours
     - **Type of Work**: Milestone 1 Report & Research
 
 7. **Task**: I have done research on Project Plan and RAM. I have researched Gantt charts and software to do the Project Plan on. I have looked at other repositories to learn. I have learned about ProjectLibre. We have finished the Project Plan in the meeting together. 
@@ -269,12 +269,46 @@ These are not entirely free so we decided on draw.io.
 
 ## Links for Research
 
-* 
+### Resize Images:
+* https://www.computerhope.com/issues/ch000055.htm
+* https://meta.discourse.org/t/quick-image-resizing-and-markdown-image-dimensions/66812/19
+* https://stackoverflow.com/questions/14675913/changing-image-size-in-markdown
+* https://github.com/hakimel/reveal.js/issues/1349
 
-### Pages that I edited
+### HTML & CSS & Markdown
+* https://stackoverflow.com/questions/9238868/how-do-i-avoid-a-page-break-immediately-after-a-heading
+* https://www.princexml.com/forum/topic/3538/avoid-page-break-after-heading
+* https://developer.mozilla.org/en-US/docs/Web/CSS/overflow-wrap
+* https://css-tricks.com/text-blocks-over-image/
+* https://stackoverflow.com/questions/44434797/page-break-after-page-break-after-property-for-div-elements
+* https://pandoc.org/faqs.html
+* https://stackoverflow.com/questions/11948245/markdown-to-create-pages-and-table-of-contents
+* https://www.setcorrect.com/portfolio/work11/
+* https://alexharv074.github.io/2018/08/28/auto-generating-markdown-tables-of-contents.html
+* https://superuser.com/questions/601654/generate-document-with-table-of-contents-containing-page-numbers-using-markdown
+* https://www.w3schools.com/cssref/pr_dim_line-height.asp
+* https://www.invisionapp.com/inside-design/line-spacing/
+* https://www.w3schools.com/cssref/pr_border-collapse.asp
+* https://stackoverflow.com/questions/52983676/increase-the-editor-width-or-viewable-area-in-typora
+* https://stackoverflow.com/questions/36121672/set-table-column-width-via-markdown/51701842
+* https://developer.mozilla.org/en-US/docs/Web/CSS/white-space
+* https://developer.mozilla.org/en-US/docs/Web/CSS/table-layout
+* https://stackoverflow.com/questions/40213703/fixed-width-for-table-first-column
+* https://css-tricks.com/almanac/properties/t/table-layout/
+* https://www.w3schools.com/colors/colors_shades.asp
+* https://developer.mozilla.org/en-US/docs/Web/CSS/fit-content
+* https://www.w3schools.com/css/css_table.asp
+* https://support.typora.io/Add-Custom-CSS/
+* https://stackoverflow.com/questions/18621567/css-styling-a-table-of-contents
+
+### Gantt Charts
+* https://www.gantt.com/
+* https://www.projectmanager.com/gantt-chart
+* Lecture Slides
+
+## Pages that I edited
 
 * [Milestone 1 Report](https://github.com/bounswe/2021SpringGroup9/blob/master/deliverables/M1-Group9.pdf)
 * [RAM](https://github.com/bounswe/2021SpringGroup9/wiki/Responsibility-Assignment-Matrix)
-
 
 </details>
