@@ -178,18 +178,24 @@ job easier for the assignment of the week.
 
 ### Tasks
 * **Project Status part of Executive Summary - 1 hour - Milestone Report - [Issue #95](https://github.com/bounswe/2021SpringGroup9/issues/95)**
+<br /> I explained the work we done throughout the project briefly in the [milestone report](https://github.com/bounswe/2021SpringGroup9/blob/master/deliverables/M1-Group9.pdf). I divided the work in different steps as we did it. These steps are setting up infrastructure, determining requirements, creating scenarios and mockups, software desing with UML and preparing project plan and responsibility assignment matrix. I explained each step.
 
 * **Summary of Work Done - 15 minutes - Milestone Report - [Issue #96](https://github.com/bounswe/2021SpringGroup9/issues/96)**
+<br /> I wrote my individual work in the [milestone report](https://github.com/bounswe/2021SpringGroup9/blob/master/deliverables/M1-Group9.pdf). When doing it, I looked at this weekly effort page, meeting notes and the issues. 
 
 * **Study ProjectLibre - 1 hour - Research**
+<br /> As a project management software, it is advised to use ProjectLibre. I downloaded the program and trying to get use to it. First, I watched a [youtube video](https://www.youtube.com/watch?v=oiVnWX-J5Mo&ab_channel=HelenBradley) that explains ProjectLibre briefly. Then, I had difficulty when changing the calendar and watched another [video](https://www.youtube.com/watch?v=97cih-bWyNs&ab_channel=PhillipSimon) to solve it. At the end, I figured out that we can add calender to the tasks. We change every task's calendar to 24 hours so that working with it is more flexible.
 
 * **Future Plan of the Project - 30 minutes - Project Plan and RAM - [Issue #97](https://github.com/bounswe/2021SpringGroup9/issues/97)**
+<br /> After meeting 11, we are not sure about the future of the project so that we decided to meet the other day after making some research. I researched some older GitHub repositories about this.
 
 * **Upload Deliverables - 1 hour - Milestone Report - [Issue #105](https://github.com/bounswe/2021SpringGroup9/issues/105)**
+<br /> I copy paste the deliverables in the Wiki page to our [milestone report](https://github.com/bounswe/2021SpringGroup9/blob/master/deliverables/M1-Group9.pdf). Because we were using [hackmd.io](hackmd.io), I could directly copy and paste. After this, I had to make some adjustments so that the headers are consistent with each other. I deleted some html markings. Also, I converted the pdf versions of project plan and responsibility assignment matrix to png and added to report.
 
 * **Upload Project Plan and RAM to Wiki - 10 minutes - Wiki - [Issue #105](https://github.com/bounswe/2021SpringGroup9/issues/105)**
+<br /> I added the pngs of [project plan](https://github.com/bounswe/2021SpringGroup9/wiki/Project-Plan) and [responsibility assignment matrix](https://github.com/bounswe/2021SpringGroup9/wiki/Responsibility-Assignment-Matrix) to wiki.
 
 * **Submit Milestone Report - 10 minutes - Submission - [Issue #106](https://github.com/bounswe/2021SpringGroup9/issues/106)**
-
+<br /> I submitted the pdf version of the [milestone report](https://github.com/bounswe/2021SpringGroup9/blob/master/deliverables/M1-Group9.pdf) to Moodle and added to **deliverables** folder in **Code** section of GitHub.
 
 </details>
