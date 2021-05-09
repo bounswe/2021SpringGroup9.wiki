@@ -168,3 +168,30 @@
 
 - **Total time spent: 6 hours and 5 minutes**
 </details>
+
+<details>
+<summary> Week 6 </summary>
+
+- I attended meeting of our team. We discussed about the Milestone Report and split tasks. My task was to fill List and Status of Deliverables section. 
+	- Time spent: **45 minutes**
+	- Type of work: Meeting
+
+
+- I attended another meeting of our team. We filled most of the Project Plan.
+	- Time spent: **1 hour and 35 minutes**
+	- Type of work: Meeting
+
+
+- I filled List and Status of Deliverables table
+	- Time spent: **15 minutes**
+	- Type of work: Documentation
+	- [Related issue](https://github.com/bounswe/2021SpringGroup9/issues/100)
+
+
+- I attended another meeting of our team. We completed Project Plan and also RAM.
+	- Time spent: **1 hour and 30 minutes**
+	- Type of work: Meeting
+
+- **Total time spent: 4 hours and 5 minutes**
+- [Milestone report of our team](https://github.com/bounswe/2021SpringGroup9/blob/master/deliverables/M1-Group9.pdf)
+</details>
