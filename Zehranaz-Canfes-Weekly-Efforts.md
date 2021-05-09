@@ -201,8 +201,12 @@ These are not entirely free so we decided on draw.io.
     - **Duration**: 30 minutes
     - **Type of Work**: TA Meeting
 
-* **Meeting #2**: After the meeting with TA, we have realized the mistakes we made. We added more use cases and created subsystems. We grouped up and I was in the team to organize the sequence diagrams. We changed the diagrams to a standard by using [this]((https://www.omg.org/spec/UML/2.5.1/PDF)) Document. After we organized the sequence diagram we joined the other group to merge the classes into the class diagram. We decided on the relationships between classes and finished the class diagram. 
+* **Meeting #2**: After the meeting with TA, we have realized the mistakes we made. We added more use cases and created subsystems. We grouped up and I was in the team to organize the sequence diagrams. We changed the diagrams to a standard by using [this]((https://www.omg.org/spec/UML/2.5.1/PDF)) Document. After we organized the sequence diagram we joined the other group to merge the classes into the class diagram. We decided on the relationships between classes and finished the class diagram. [Meeting 9](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-9-Report-28.04.2021)
     - **Duration**: 2.5 hours
+    - **Type of Work**: Weekly Metting 1
+
+* **Meeting #3**: After the diagrams are finished, we started with the Milestone Report. We have distributed the parts of the Milestone Report and decided to do the Project Plan and RAM together in the next meeting. [Meeting 10](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-10-Report-03.05.2021)
+    - **Duration**: 45 minutes
     - **Type of Work**: Weekly Metting 2
 
 1. **Task**: I have seperated the Search Sequence Diagram into User search and Location search.  [Issue #72](https://github.com/bounswe/2021SpringGroup9/issues/72)
@@ -221,4 +225,56 @@ These are not entirely free so we decided on draw.io.
 
 * [Meeting 7](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-7-Report-21.04.2021)
 * [Sequence Diagrams](https://github.com/bounswe/2021SpringGroup9/wiki/Sequence-Diagrams)
+</details>
+
+
+<details> 
+<summary> <b> Week 7 (04.05.2021 - 11.05.2021) </b></summary>
+
+* **Meeting #1**: We had a meeting with the TA at the offical PS hours. We discussed how our diagrams look. We talked about the Milestone 1 Report and how to write Executive Summary, Gantt Chart etc. We asked our questions. We decided to learn more about Project Plan and RAM.
+    - **Duration**: 1 hour
+    - **Type of Work**: TA Meeting
+
+* **Meeting #2**: We have started with the Project Plan. We left out the future plans for the next meeting. [Meeting 11[(https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-11-Report-06.05.2021)
+    - **Duration**: 1 hour 35 minutes
+    - **Type of Work**: Weekly Metting 1
+
+* **Meeting #2**: We have discussed the future of the project and finished RAM together. Left of the parts of the Milestone Report will be done individually. [Meeting 12](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-12-Report-07.05.2021)
+    - **Duration**: 1.5 hours
+    - **Type of Work**: Weekly Metting 2
+
+1. **Task**: Write "Moving Forward" part of the Executive Summary [Issue #93](https://github.com/bounswe/2021SpringGroup9/issues/93). I have written the final part of the executive summary where I summarized and explained our future plans.
+    - **Duration**: 45 minutes
+    - **Type of Work**: Milestone 1 Report
+
+2. **Task**: I have done research on CI/CD. I have used the things I learned in the executive summary. 
+    - **Duration**: 30 minutes
+    - **Type of Work**: Research
+
+4. **Task**: I have created the "Individual Work" part in the Milestone 1 Report where I have written my individual tasks and explained them. [Issue #103](https://github.com/bounswe/2021SpringGroup9/issues/103)
+    - **Duration**: 10 minutes
+    - **Type of Work**: Milestone 1 Report
+
+5. **Task**: I have started to write the Table of Contents (ToC) in the Milestone Report but realized that there is a short way of writing it. I have made research about md files and how to write the ToC in html. I have used my knowledge to write it. While I was creating the ToC, I have organized the layout of the Milestone Report. Moreover, after I finished ToC, I realized that .md to pdf convertion disables the short cut of the ToC. So I have researched some software to convert .md to pdf: [Typora](https://typora.io/). I have organized the headings so that there is a standard in the ToC. [Issue #99](https://github.com/bounswe/2021SpringGroup9/issues/99) 
+    - **Duration**: 2 hours
+    - **Type of Work**: Milestone 1 Report & Research
+
+6. **Task**: I have copied the collabratively written part of the Milestone Report to Typora and organized the headings. I have chosen a theme for the document and asked my team for their opinion. I have changed the CSS file of the theme to avoid page breaks, misunderstandings in the report. I have added more html to md file and edited the layout. To do that, I have done research on HTML and CSS. As updates came, I have updated the document. I have resized the Mockup, Sequence Diagram, Class Diagram, Use Case Diagram images in the document and converted it to PDF at the end. I have compressed the file 2 times at the end: The smallest one is for moodle and the medium size is for GitHub. [Issue #107](https://github.com/bounswe/2021SpringGroup9/issues/107)
+    - **Duration**: 4 hours
+    - **Type of Work**: Milestone 1 Report & Research
+
+7. **Task**: I have done research on Project Plan and RAM. I have researched Gantt charts and software to do the Project Plan on. I have looked at other repositories to learn. I have learned about ProjectLibre. We have finished the Project Plan in the meeting together. 
+    - **Duration**: 30 minutes
+    - **Type of Work**: Research
+
+## Links for Research
+
+* 
+
+### Pages that I edited
+
+* [Milestone 1 Report](https://github.com/bounswe/2021SpringGroup9/blob/master/deliverables/M1-Group9.pdf)
+* [RAM](https://github.com/bounswe/2021SpringGroup9/wiki/Responsibility-Assignment-Matrix)
+
+
 </details>
