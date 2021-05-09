@@ -21,6 +21,8 @@
   * [Use Case Diagram](https://github.com/bounswe/2021SpringGroup9/wiki/Use-Case-Diagram)
   * [Class Diagram](https://github.com/bounswe/2021SpringGroup9/wiki/Class-Diagram)
   * [Sequence Diagrams](https://github.com/bounswe/2021SpringGroup9/wiki/Sequence-Diagrams)
+* Project Plan
+* RAM
 ### Planning Meeting Reports
 * [Meeting 1 (26.03.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-1-Report-26.03.2021)
 * [Meeting 2 (01.04.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-2-Report-01.04.2021)
