@@ -108,10 +108,10 @@
 </details>
 
 <details> 
-<summary> <b> Week 6 (27.04.2021 - Current) <\b></summary>
+<summary> <b> Week 6 (27.04.2021 - 04.05.2021) <\b></summary>
 
-- Task: Attended our [ninth](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-9-Report-28.04.2021) group meeting.
-    - Duration: (Total) 2 hour 25 mins
+- Task: Attended our [ninth](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-9-Report-28.04.2021) and tenth group meeting.
+    - Duration: (Total) 3 hours 10 mins
     - Type of Work: Weekly Meetings
     - Relevant links: https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-9-Report-28.04.2021
 
@@ -126,6 +126,27 @@
     - Type of Work: Wiki Documentation
     - Relevant issues: https://github.com/bounswe/2021SpringGroup9/issues/73
     - Relevant links: https://github.com/bounswe/2021SpringGroup9/wiki/Class-Diagram
+
+
+</details>
+
+<details> 
+<summary> <b> Week 7 (04.05.2021 - 11.05.2021) <\b></summary>
+
+- Task: Attended our [eleventh](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-11-Report-06.05.2021) and [twelfth](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-12-Report-07.05.2021) group meetings where we discussed about the first milestone report.
+    - Duration: (Total) ~3 hours.
+    - Type of Work: Weekly Meetings
+    - Relevant links: https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-11-Report-06.05.2021, https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-12-Report-07.05.2021
+
+- Task: Written my part on RAM and individual work for the first milestone report.
+    - Duration: 30 minutes
+    - Type of Work: First milestone
+    - Relevant links: https://github.com/bounswe/2021SpringGroup9/blob/master/deliverables/M1-Group9.pdf
+
+- Task: Reviewed the list and status of deliverables.
+    - Duration: 10 minutes
+    - Type of Work: First milestone
+    - Relevant links: https://github.com/bounswe/2021SpringGroup9/blob/master/deliverables/M1-Group9.pdf
 
 
 </details>
