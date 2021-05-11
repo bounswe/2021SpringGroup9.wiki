@@ -147,3 +147,24 @@ Details can be found here: [Meeting 4](https://github.com/bounswe/2021SpringGrou
 
 
 </details>
+
+<details>
+<summary><b>6th week personal efforts</b></summary>
+
+- Meetings (3 hours 50 minutes)
+> [Meeting 10](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-10-Report-03.05.2021) (45 minutes)
+
+> [Meeting 11](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-11-Report-06.05.2021) (1 hour 35 minutes)
+
+> [Meeting 12](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-12-Report-07.05.2021) (1 hour 30 minutes)
+
+- Researched older GitHub repositories.(30 minutes)
+
+- Wrote introduction part in the executive summary of Milestone 1 report. (35 minutes)
+> Issue can be found [here.](https://github.com/bounswe/2021SpringGroup9/issues/98)
+
+- Wrote individual work part in the Milestone 1 report. (30 minutes)
+> Issue can be found [here.](https://github.com/bounswe/2021SpringGroup9/issues/104)
+
+- As we all were assigned on the meeting, I tried to figure out the next steps for our project.(30 minutes)
+</details>
