@@ -151,7 +151,7 @@
 
 </details>
 <details> 
-<summary> <b> Week 7 (25.05.2021 - 01.06.2021) <\b></summary>
+<summary> <b> Week 10 (25.05.2021 - 01.06.2021) <\b></summary>
 
 - Task: Attended our fourteenth and fifteenth]group meetings where we discussed about the implementation details.
     - Duration: (Total) ~3 hours.
