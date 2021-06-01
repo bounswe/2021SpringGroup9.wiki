@@ -150,3 +150,28 @@
 
 
 </details>
+<details> 
+<summary> <b> Week 7 (25.05.2021 - 01.06.2021) <\b></summary>
+
+- Task: Attended our fourteenth and fifteenth]group meetings where we discussed about the implementation details.
+    - Duration: (Total) ~3 hours.
+    - Type of Work: Weekly Meetings
+    - Relevant links: 
+
+- Task: Learned about Django and how to use third party API's.
+    - Duration: 2 hours
+    - Type of Work: Research
+    - Relevant issues: 
+
+- Task: Written post_story api endpoint for POST requests.
+    - Duration: 2 hours
+    - Type of Work: Implementation
+    - Relevant issues: https://github.com/bounswe/2021SpringGroup9/issues/114
+
+- Task: Written unit tests for the post_story api.
+    - Duration: 30 minutes
+    - Type of Work: First Implementation
+    - Relevant issues: https://github.com/bounswe/2021SpringGroup9/issues/122
+
+
+</details>
