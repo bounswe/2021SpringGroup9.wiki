@@ -1,4 +1,4 @@
-**Time: 21.00-23.20**
+**Time: 21.00-00.20**
 
 **Attendance: All students**
 
