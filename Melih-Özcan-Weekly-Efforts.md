@@ -134,6 +134,8 @@
 <details> 
 <summary> <b> Week 6 (27.04.2021 - 04.05.2021) </b></summary>
 
+### Meetings
+
 * [Meeting 10 ](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-10-Report-03.05.2021) (45 Minutes)
 
 * [Meeting 11 ](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-11-Report-06.05.2021) (90 Minutes)
@@ -141,23 +143,20 @@
 * [Meeting 12 ](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-12-Report-07.05.2021) (90 Minutes)
 
 
+### Tasks
 
-1. **Task**: I have seperated the Search Sequence Diagram into User search and Location search.  [Issue #72](https://github.com/bounswe/2021SpringGroup9/issues/72)
+
+1. **Task**: I have done research on older Git repositories.
     - **Duration**: 45 minutes
-    - **Type of Work**: Diagrams
+    - **Category**: Research
 
-2. **Task**: I have done more research on UML by using offical documentation of [Unified Modeling Language](https://www.omg.org/spec/UML/2.5.1/PDF)
-    - **Duration**: 45 minutes
-    - **Type of Work**: Use cases
+2. **Task**: I have contributed to the milestone report by completing the Scenarios and Mockups and Software Design Documents in UML under the Evaluation of Deliverables section. [Issue #101](https://github.com/bounswe/2021SpringGroup9/issues/101)
+    - **Duration**: 60 Minutes
+    - **Category**: Milestone Report
 
-4. **Task**: I have uploaded the new version of the sequence diagrams to wiki.
+3. **Task**: I have thought about next steps in our project. 
     - **Duration**: 10 minutes
-    - **Type of Work**: Wiki
-
-## Wiki Pages that I edited
-
-* [Meeting 7](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-7-Report-21.04.2021)
-* [Sequence Diagrams](https://github.com/bounswe/2021SpringGroup9/wiki/Sequence-Diagrams)
+    - **Type of Work**: Research, Brain Storming
 </details>
 
 
