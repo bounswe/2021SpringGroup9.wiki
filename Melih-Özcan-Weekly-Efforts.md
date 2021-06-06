@@ -165,7 +165,7 @@
 
 
 <details> 
-<summary> <b> Week 7 (18.04.2021 - 25.05.2021) </b></summary>
+<summary> <b> Week 7 (18.05.2021 - 25.05.2021) </b></summary>
 
 ### Meetings
 
@@ -184,7 +184,7 @@
 
 
 <details> 
-<summary> <b> Week 8 (25.04.2021 - 01.06.2021) </b></summary>
+<summary> <b> Week 8 (25.05.2021 - 01.06.2021) </b></summary>
 
 ### Meetings
 
