@@ -131,6 +131,36 @@
 
 </details>
 
+<details> 
+<summary> <b> Week 6 (27.04.2021 - 04.05.2021) </b></summary>
+
+* ** [Meeting 10 ](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-10-Report-03.05.2021) (45 Minutes)
+
+* **Meeting #2**: After the meeting with TA, we have realized the mistakes we made. We added more use cases and created subsystems. We grouped up and I was in the team to organize the sequence diagrams. We changed the diagrams to a standard by using [this]((https://www.omg.org/spec/UML/2.5.1/PDF)) Document. After we organized the sequence diagram we joined the other group to merge the classes into the class diagram. We decided on the relationships between classes and finished the class diagram. [Meeting 9](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-9-Report-28.04.2021)
+    - **Duration**: 2.5 hours
+    - **Type of Work**: Weekly Metting 1
+
+* **Meeting #3**: After the diagrams are finished, we started with the Milestone Report. We have distributed the parts of the Milestone Report and decided to do the Project Plan and RAM together in the next meeting. [Meeting 10](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-10-Report-03.05.2021)
+    - **Duration**: 45 minutes
+    - **Type of Work**: Weekly Metting 2
+
+1. **Task**: I have seperated the Search Sequence Diagram into User search and Location search.  [Issue #72](https://github.com/bounswe/2021SpringGroup9/issues/72)
+    - **Duration**: 45 minutes
+    - **Type of Work**: Diagrams
+
+2. **Task**: I have done more research on UML by using offical documentation of [Unified Modeling Language](https://www.omg.org/spec/UML/2.5.1/PDF)
+    - **Duration**: 45 minutes
+    - **Type of Work**: Use cases
+
+4. **Task**: I have uploaded the new version of the sequence diagrams to wiki.
+    - **Duration**: 10 minutes
+    - **Type of Work**: Wiki
+
+## Wiki Pages that I edited
+
+* [Meeting 7](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-7-Report-21.04.2021)
+* [Sequence Diagrams](https://github.com/bounswe/2021SpringGroup9/wiki/Sequence-Diagrams)
+</details>
 
 
 
