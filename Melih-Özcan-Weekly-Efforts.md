@@ -157,8 +157,54 @@
 3. **Task**: I have thought about next steps in our project. 
     - **Duration**: 10 minutes
     - **Type of Work**: Research, Brain Storming
+
+4. **Task**: I took the meeting notes.
+    - **Duration**: 50 minutes
+    - **Type of Work**: Taking Notes
 </details>
 
 
+<details> 
+<summary> <b> Week 7 (18.04.2021 - 25.05.2021) </b></summary>
+
+### Meetings
+
+* [Meeting 13 ](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-13-Report-22.05.2021) (45 Minutes)
+
+
+
+### Tasks
+
+
+1. **Task**: I have done research on Django and REST Framework. [Issue #123](https://github.com/bounswe/2021SpringGroup9/issues/123)
+    - **Duration**: 30 minutes
+    - **Category**: Research
+
+</details>
+
+
+<details> 
+<summary> <b> Week 8 (25.04.2021 - 01.06.2021) </b></summary>
+
+### Meetings
+
+* [Meeting 14 ](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-14-Report-26.05.2021) (75 Minutes)
+
+* [Meeting 15 ](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-15-Report-01.06.2021) (90 Minutes)
+
+
+
+### Tasks
+
+
+1. **Task**: Use an API to write a daily joke. [Issue #124](https://github.com/bounswe/2021SpringGroup9/issues/124)
+    - **Duration**: 2 hours
+    - **Category**: API Implementation, Django
+
+2. **Task**: Implement unit tests to test the functionality of the API.     - **Duration**: 2 hours
+    - **Category**: Unit Test Implementation, Django
+
+
+</details>
 
 
