@@ -136,7 +136,9 @@
 
 * [Meeting 10 ](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-10-Report-03.05.2021) (45 Minutes)
 
-* [Meeting 11 ](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-10-Report-03.05.2021) (90 Minutes)
+* [Meeting 11 ](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-11-Report-06.05.2021) (90 Minutes)
+
+* [Meeting 12 ](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-12-Report-07.05.2021) (90 Minutes)
 
 
 
