@@ -168,3 +168,51 @@ Details can be found here: [Meeting 4](https://github.com/bounswe/2021SpringGrou
 
 - As we all were assigned on the meeting, I tried to figure out the next steps for our project.(30 minutes)
 </details>
+
+<details>
+<summary><b>7th week personal efforts (first week after Spring break)</b></summary>
+
+- Meetings (45 minutes)
+> [Meeting 13](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-13-Report-22.05.2021) (45 minutes)
+
+- Research on an API (1 hour)
+> Checked out different API's. Most of them are paid services. 
+
+- Learned Django (3.5 hours)
+> Watched [this](https://www.youtube.com/watch?v=F5mRW0jo-U4&t=7618s), [this](https://www.youtube.com/watch?v=WimXjp0ryOo&t=1045s), [this](https://www.youtube.com/watch?v=5zNR3E6WRLE) and [this](https://www.youtube.com/watch?v=JD-age0BPVo&t=979s)
+
+</details>
+
+<details>
+<summary><b>8th week personal efforts</b></summary>
+
+- Meetings (1 hour 45 minutes)
+> [Meeting 14](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-14-Report-26.05.2021) (1 hour 15 minutes)
+
+> Creating meeting report for this meeting. (30 minutes)
+
+- Searched about the process of getting API key for Twitter (1 hour)
+> After the meeting we decided to use different API's.
+
+- Finding an API that might be related to our API (1.5 hour)
+> I decided to use OpenWeatherAPI.
+
+</details>
+
+<details>
+<summary><b>9th week personal efforts</b></summary>
+
+- Meetings (4 hours 50 minutes)
+> [Meeting 15](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-15-Report-01.06.2021) (1 hour 30 minutes)
+
+> [Meeting 16](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-16-Report-04.06.2021) (3 hours 20 minutes)
+
+- Created my own API functionality, tests for it and pull request. (3.5 hours)
+> It took a bit long because we did not create model beforehand. After deciding on same model, I needed to make some changes.
+
+- Reviewed group members' pull requests. (1 hour)
+
+- Created initial template for front end (1 hour)
+
+
+</details>
