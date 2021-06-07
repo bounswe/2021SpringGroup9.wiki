@@ -208,7 +208,10 @@ Details can be found here: [Meeting 4](https://github.com/bounswe/2021SpringGrou
 > [Meeting 16](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-16-Report-04.06.2021) (3 hours 20 minutes)
 
 - Created my own API functionality, tests for it and pull request. (4 - 4.5 hours)
-> It took a bit long because we did not create model beforehand. After deciding on same model, I needed to make some changes.
+> Getting familiar with Postman, Django (admin page,views,tests,models), sending requests to API's, API keys etc.
+
+> We did not create model beforehand. After deciding on same model, I needed to make some changes.
+
 
 
 - Reviewed group members' pull requests. (1 hour)
