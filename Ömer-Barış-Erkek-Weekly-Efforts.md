@@ -195,3 +195,53 @@
 - **Total time spent: 4 hours and 5 minutes**
 - [Milestone report of our team](https://github.com/bounswe/2021SpringGroup9/blob/master/deliverables/M1-Group9.pdf)
 </details>
+<details>
+<summary> Week 7 </summary>
+
+- I attended a Discord meeting of our group. We discussed about tools to use for our practice app
+    - Type of work: Meeting
+    - Time spent: 45 minutes
+    - [Meeting Report](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-13-Report-22.05.2021)
+
+- I learned Django, and also reviewed my Git knowledge
+    - Type of work: Research
+    - Time spent: 2 hours and 30 minutes
+
+- Total time spent: 3 hours and 1 minutes
+</details>
+<details>
+<summary> Week 8 </summary>
+
+- I attended a Discord meeting of our group. We have found API functionalities to implement and split them among team members.
+    - Type of work: Meeting
+    - Time spent: 1 hour and 15 minutes
+    - [Meeting Report](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-14-Report-26.05.2021)
+
+- I learned more about Django, I also researched about RESTful APIs and Google Maps API
+    - Type of work: Research
+    - Time spent: 3 hours
+
+- Total time spent: 4 hours and 1 minutes
+</details>
+<details>
+<summary> Week 9 </summary>
+
+- I attended a Discord meeting of our group. We initiated the base of the project, we also decided to create branches for our functionalities and merge them after finishing them.
+    - Type of work: Meeting
+    - Time spent: 1 hour and 30 minutes
+    - [Meeting Report](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-15-Report-01.06.2021)
+
+- Then I created the API functionality for getting nearby places using Google Maps API in my own branch.
+    - Type of work: Research
+    - Time spent: 2 hours and 45 minutes
+    - [Related issue](https://github.com/bounswe/2021SpringGroup9/issues/112)
+    - [My branch](https://github.com/bounswe/2021SpringGroup9/tree/nearbyplaces-omar)
+
+- Then I attended another Discord meeting in which we merged branches for our API functionalities and also discussed what to do next.
+    - Type of work: Meeting
+    - Time spent: 3 hours and 20 minutes
+    - [Meeting Report](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-16-Report-04.06.2021)
+    - [Pull request for my branch](https://github.com/bounswe/2021SpringGroup9/pull/131)
+
+- Total time spent: 7 hours and 35 minutes
+</details>
