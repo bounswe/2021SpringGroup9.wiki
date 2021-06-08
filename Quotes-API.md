@@ -193,9 +193,7 @@ More information about the status codes can be found in: [https://httpstatuses.c
 
 <details> <summary> Models Used in Quotes API </summary>
 
-Models can be used to test the API functionalities and understand the code. 
-
-* Quote: 
+Models can be used to test the API functionalities and understand the code. There are two models used for this API: Quote and Story. Other models are used in general practice app and can be found in the general documenation.  
 
 ```python
 class Quote(models.Model):
@@ -208,8 +206,6 @@ class Quote(models.Model):
         return self.body
 ```
 Here, a row in Quote table is created in the database when a quote is posted using `postquote/<int:pk>`. Here, Quote['id'] is the id of quote retrieved from FavQs API. The quote model has an author-to whom the quote belongs-, a body-Quote's main body, the quote itself- and likes-the number of likes associated with that Quote. 
-
-* Story:
 
 ```python
 class Story(models.Model):
@@ -228,5 +224,43 @@ class Story(models.Model):
 ```
 Here, a row in Story table is created when a story is posted using our Practice App `storypost/`. User needs to specify the fields title, story-content of the story-, name-user's name who posts the story-, longitude, latitude, location of the story, tag-a word to describe the story-, date of the story, notifyAdmin when admin is to be notifed to check the content of the story. 
 
+
+</details>
+
+<details> <summary> Views </summary> 
+
+```python
+
+class GetQuoteTag(APIView):    
+    """
+    Get quotes that are tagged with the tag of the given story. 
+    """    
+    def get(self, request, pk):
+        likemax = -1
+        likeselect = -1
+        try:
+            story=Story.objects.get(id=pk)
+        except: 
+            return Response(status=status.HTTP_400_BAD_REQUEST)
+        tag = story.tag
+        param = {'filter': tag, 'type': "tag"}
+        url = "https://favqs.com/api/quotes/"
+        headers = {"Authorization": 'Token token="{}"'.format(QUOTE_API_KEY)}
+        try:
+            response = requests.get(url, headers=headers, params=param)
+            quote = response.json()
+            for i in range(len(quote['quotes'])):
+                if quote['quotes'][i]['favorites_count'] > likemax: # get the quote with the most likes tagged with the story's tag in the Favqs API
+                    likemax = quote['quotes'][i]['favorites_count']
+                    likeselect = i
+            q = quote['quotes'][likeselect]
+            if q['body'] == 'No quotes found': # If a quote with that tag doesn't exist
+                return Response(q['body']+" tagged with " + tag)
+            
+            qselect = {'id': q['id'],'Quote': q['body'], 'Author': q['author'], 'Likes': q['favorites_count']}
+            return Response(qselect, status=status.HTTP_200_OK)
+        except:
+            return Response(response.status)
+```
 
 </details>
