@@ -88,6 +88,7 @@ story_id = The id of the Story
 ```bash
 "GET /api/quote/location/2 HTTP/1.1" 200 9988
 ```
+
 **Data:**
 
 ```bash
@@ -117,10 +118,25 @@ quote_id = The id of the quote same as in FavQs API
 }
 
 **Response:** 
+* GET not allowed:
 ``` bash
+[08/Jun/2021 14:14:39] "GET /api/postquote/4 HTTP/1.1" 405 10181
+```
+
+* POST allowed:
+```bash
 "POST /api/postquote/4 HTTP/1.1" 200 10279
 ```
-** Data:**
+
+**Data:**
+
+* GET not allowed:
+```bash
+{
+"detail": "Method \"GET\" not allowed."
+}
+```
+* POST allowed:
 ```bash
 {
 "id":Quote['id'],
