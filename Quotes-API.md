@@ -37,7 +37,7 @@ After running the dockerized practice-app, the API's base url is: [http://localh
 ## 3. Features
 
 <details>
-  <summary> a. Get Quote that is tagged with the story's tag</summary>
+  <summary> Get Quote that is tagged with the story's tag</summary>
 
 **Request:**
 
@@ -70,7 +70,7 @@ story_id = The id of the Story
 ```
 </details>
 <details>
-  <summary> b. Get Quote that contains the Location name of the story </summary>
+  <summary> Get Quote that contains the Location name of the story </summary>
 
 **Request:**
 
@@ -102,7 +102,7 @@ story_id = The id of the Story
 </details>
 
 <details>
-  <summary>c. Like a quote and add to Database</summary>
+  <summary> Like a quote and add to Database</summary>
 
 **Request:**
 
