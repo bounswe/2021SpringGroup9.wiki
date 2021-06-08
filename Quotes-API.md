@@ -40,7 +40,7 @@ After running the dockerized practice-app, the API's base url is: [http://localh
 
 **Request:**
 
-GET [http://localhost:8000/api/quote/](http://localhost:8000/api/quote/)
+`GET` [http://localhost:8000/api/quote/](http://localhost:8000/api/quote/)
 
 **Parameters:**
 
