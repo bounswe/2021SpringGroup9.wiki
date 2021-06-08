@@ -1,6 +1,6 @@
 # Table of contents
 * [Practice App Documentation](#Practice-App-API-Documentation)
-* [API Components](#API-Components)
+* [APIs](#APIs)
     1. [City API](##City-API)
     2. [Covid API](##Covid-API)
     3. [Joke API](##Joke-API)
@@ -14,7 +14,7 @@
 # Practice App API Documentation
 Here the general API documentation, how to run the app
 
-# API Components
+# APIs
 ## 1. City API
 ## 2. Covid API
 ## 3. Joke API
