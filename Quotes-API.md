@@ -334,4 +334,84 @@ class FavQuote(APIView):
 <details> <summary> Tests </summary> 
 
 
+```python
+
+def setUp(self):
+        self.client = Client()
+        self.story = Story.objects.create(
+                title = "A Wonderful Day in Istanbul", 
+                story = "It was my first time visiting Istanbul. It is full of places to see and enjoy. Can't wait to visit Istanbul again!",
+                name = "Leyla", 
+                longitude = 41,
+                latitude = 28,
+                location = "Istanbul",
+                tag = "Joy"
+        )
+        self.quote = Quote.objects.create(
+                id = 700,
+                author = "John Keats",
+                body = "A thing of beauty is a joy forever: its loveliness increases it will never pass into nothingness.",
+                likes = 0
+        )
+
+```
+
+```python
+
+def test_get_quote_tag(self):
+        response = self.client.get(reverse('get_quote_tag', args=(self.story.id,)))
+        self.assertNotEqual(response.status_code, 400)
+
+```
+
+```python
+
+def test_get_quote_tag_success(self):
+        response = self.client.get(reverse('get_quote_tag', args=(self.story.id,)))
+        self.assertEqual(response.status_code, 200)
+
+```
+
+```python
+    def test_quote_tag_exist(self):
+        response = self.client.get(reverse('get_quote_tag', args=(self.story.id,)))
+        self.assertEquals(response.data, "No quotes found tagged with " + self.story.tag)
+
+```
+
+```python
+    def test_get_quote_loc(self):
+        response = self.client.get(reverse('get_quote_loc', args=(self.story.id,)))
+        self.assertNotEqual(response.status_code, 400)
+    
+```
+
+```python
+    def test_get_quote_loc_success(self):
+        response = self.client.get(reverse('get_quote_loc', args=(self.story.id,)))
+        self.assertEqual(response.status_code, 200)
+
+```
+
+```python
+    def test_quote_loc_exist(self):
+        response = self.client.get(reverse('get_quote_loc', args=(self.story.id,)))
+        self.assertIsNotNone(response.data['Quote'])
+
+```
+
+```python
+    def test_quote_response(self):
+        response = self.client.post(reverse('fav_quote', args=(self.quote.id,)))
+        self.assertNotEqual(response.status_code, 400)
+
+```
+
+```python
+    def test_post_success(self): 
+        response = self.client.post(reverse('fav_quote', args=(self.quote.id,)))
+        self.assertEqual(response.status_code, 200)
+
+```
+
 </details>
