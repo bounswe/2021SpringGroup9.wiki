@@ -22,6 +22,7 @@
     - **likes**: How many times the quote is liked.
 - **quote_id**: Quote id as in FavQs API.
 - **story_id**: Story id as in database.
+- **FavQs API**: An API to get quotes on different topics by different people. One can use filters to get quotes with specific tag or word. 
 
 ## 2. API Reference
 
