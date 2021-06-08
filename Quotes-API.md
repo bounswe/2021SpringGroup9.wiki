@@ -264,3 +264,8 @@ class GetQuoteTag(APIView):
 ```
 
 </details>
+
+<details> <summary> Tests </summary> 
+
+
+</details>
