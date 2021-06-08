@@ -190,3 +190,43 @@ More information about the status codes can be found in: [https://httpstatuses.c
 
 
 ## 7. Code Documenation
+
+<details> <summary> Models Used in Quotes API </summary>
+
+Models can be used to test the API functionalities and understand the code. 
+
+* Quote: 
+
+```python
+class Quote(models.Model):
+    id = models.IntegerField(primary_key=True)
+    author = models.CharField(max_length=255)
+    body = models.CharField(max_length=2047)
+    likes = models.IntegerField()
+
+    def __str__(self):
+        return self.body
+```
+Here, a row in Quote table is created in the database when a quote is posted using `postquote/<int:pk>`. Here, Quote['id'] is the id of quote retrieved from FavQs API. The quote model has an author-to whom the quote belongs-, a body-Quote's main body, the quote itself- and likes-the number of likes associated with that Quote. 
+
+* Story:
+
+```python
+class Story(models.Model):
+    title = models.CharField(max_length=200)
+    story = models.CharField(max_length=1000)
+    name = models.CharField(max_length=200)
+    longitude = models.FloatField()
+    latitude = models.FloatField()
+    location = models.CharField(max_length=200)
+    tag = models.CharField(max_length=200)
+    date = models.DateTimeField(auto_now_add=True)
+    notifyAdmin = models.BooleanField(default=False)
+
+    def __str__(self):
+        return self.title
+```
+Here, a row in Story table is created when a story is posted using our Practice App `storypost/`. User needs to specify the fields title, story-content of the story-, name-user's name who posts the story-, longitude, latitude, location of the story, tag-a word to describe the story-, date of the story, notifyAdmin when admin is to be notifed to check the content of the story. 
+
+
+</details>
