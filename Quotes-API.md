@@ -53,6 +53,12 @@ story_id = The id of the Story
 **Response:**
 
 ```bash
+[08/Jun/2021 13:57:21] "GET /api/quote/1 HTTP/1.1" 200 9893
+```
+
+**Data:**
+
+```bash
 {
 'id': Quote['id'],
 'Quote': Quote['body'],
@@ -77,6 +83,10 @@ story_id = The id of the Story
 }
 
 **Response:**
+```bash
+"GET /api/quote/location/2 HTTP/1.1" 200 9988
+```
+**Data:**
 
 ```bash
 {
@@ -103,7 +113,10 @@ quote_id = The id of the quote same as in FavQs API
 }
 
 **Response:** 
-
+``` bash
+"POST /api/postquote/4 HTTP/1.1" 200 10279
+```
+** Data:**
 ```bash
 {
 "id":Quote['id'],
