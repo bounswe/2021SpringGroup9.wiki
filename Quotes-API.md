@@ -27,7 +27,7 @@
 
 Quote API is a RESTful API used to get quotes that is tagged with a story's tag or contains its location name. If the quote is posted (liked), it is added to the database by increasing number of likes. 
 
-It uses FavQs API as external API and sends requests according to the feature wanted by the Quotes API. The features to get a quote with tag and filter from FavQs are used. 
+It uses [FavQs API](https://favqs.com/api) as external API and sends requests according to the feature wanted by the Quotes API. The features to get a quote with tag and filter from FavQs are used. 
 
 Quote API has a list URLs that it accepts which can be easily approached with the help of their functional name conventions and returns JSON-encoded responses as well as HTTP response codes. 
 
@@ -151,7 +151,7 @@ More information about the status codes can be found in: [https://httpstatuses.c
 |HTTP_200_OK|Successful Request|
 |HTTP_201_CREATED|Successful POST request when Quote is not in the database|
 |HTTP_400_BAD_REQUEST|Errors when Quote and Story with id doesn't exist in the database|
-|HTTP_404_NOT_FOUND|Errors when no Quote with that id is in FavQs|
+|HTTP_404_NOT_FOUND|Errors when no Quote with that id is in [FavQs](https://favqs.com/)|
 
 
 ## 7. Code Documenation
