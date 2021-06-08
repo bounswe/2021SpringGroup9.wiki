@@ -176,7 +176,7 @@ quote_id = The id of the quote same as in FavQs API
 
 ## 5. Authentication
 
-The Quotes API doesn't require any keys for authentication. It uses [https://favqs.com/](https://favqs.com/) as the third party API which contains several quotes about different topics.
+The Quotes API doesn't require any keys for authentication. It uses [FavQs API](https://favqs.com/api/) as the third party API which contains several quotes about different topics.
 
 ## 6. Errors and Successes
 
