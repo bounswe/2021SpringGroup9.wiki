@@ -150,7 +150,7 @@ quote_id = The id of the quote same as in FavQs API
 
 ## 4. Example Successful Response Data
 
-### GET /api/quote/\<valid story id in database\>
+* `GET /api/quote/\<valid story id in database\>`
 
 ```bash
 {
@@ -162,7 +162,7 @@ quote_id = The id of the quote same as in FavQs API
 
 ```
 
-### POST /api/postquote/\<valid quote id as in FavQs\>
+* ```POST /api/postquote/\<valid quote id as in FavQs\>```
 
 ```bash
 {
