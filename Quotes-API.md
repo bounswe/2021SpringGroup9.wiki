@@ -97,7 +97,7 @@ story_id = The id of the Story
 
 {
 
-quote_id = Id of the quote same as in FavQs API
+quote_id = The id of the quote same as in FavQs API
 
 }
 
