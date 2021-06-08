@@ -36,7 +36,8 @@ After running the dockerized practice-app, the API's base url is: [http://localh
 
 ## 3. Features
 
-### a. Get Quote of the Story with id that is tagged with the story's tag
+<details>
+  <summary> a. Get Quote that is tagged with the story's tag</summary>
 
 **Request:**
 
@@ -67,8 +68,9 @@ story_id = The id of the Story
 }
 
 ```
-
-### b. Get Quote that contains the Location name of the story
+</details>
+<details>
+  <summary> b. Get Quote that contains the Location name of the story </summary>
 
 **Request:**
 
@@ -97,8 +99,10 @@ story_id = The id of the Story
 }
 
 ```
+</details>
 
-### c. Like a quote and add to Database
+<details>
+  <summary>c. Like a quote and add to Database</summary>
 
 **Request:**
 
@@ -126,6 +130,7 @@ quote_id = The id of the quote same as in FavQs API
 }
 
 ```
+</details>
 
 ## 4. Example Successful Response Data
 
