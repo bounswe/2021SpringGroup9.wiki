@@ -318,5 +318,7 @@ These are not entirely free so we decided on draw.io.
 </details>
 
 <details> <summary> <b> Week 8 (11.05.2021 - 18.05.2021) </b></summary>
+
 * SPRING BREAK
+
 </details>
