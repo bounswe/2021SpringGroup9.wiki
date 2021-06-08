@@ -323,7 +323,7 @@ These are not entirely free so we decided on draw.io.
 
 </details>
 
-<details> <summary> <b> Week 9 (18.05.2021 - 25.05.2021) </b> </summary>
+<details> <summary> <b> Milestone 2 (18.05.2021 - 10.06.2021) </b> </summary>
 
 
 </details>
