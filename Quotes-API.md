@@ -146,7 +146,12 @@ The Quotes API doesn't require any keys for authentication. It uses [https://fav
 ## 6. Errors and Successes
 
 More information about the status codes can be found in: [https://httpstatuses.com/](https://httpstatuses.com/)
+|Name	   |Meaning  |
+|----------|---------|
+|HTTP_200_OK|Successful Request|
+|HTTP_201_CREATED|Successful POST request when Quote is not in the database|
+|HTTP_400_BAD_REQUEST|Errors when Quote and Story with id doesn't exist in the database|
+|HTTP_404_NOT_FOUND|Errors when no Quote with that id is in FavQs|
 
-[HTTP Status Codes](https://www.notion.so/a84e828f6836410b9b80f692165f05e4)
 
 ## 7. Code Documenation
