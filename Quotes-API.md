@@ -262,6 +262,10 @@ class GetQuoteTag(APIView):
         except:
             return Response(response.status)
 ```
+GetQuoteTag view is used to get the quotes that are tagged with the story's tag. It uses FavQs API to retrieve the quotes and uses filters to filter according to the given tag. 
+It starts with finding the story with the given id and takes its tag. If such story is not found `HTTP_400_BAD_REQUEST` is returned as response. The request takes the url and authentication key of FavQs API as well as `param = {'filter': tag, 'type': "tag"}` as parameters. Here, the filter and the tag keys are given as asked by the FavQs API. The response from the FavQs is a list of quotes and the code returns the one with the most likes by using the for loop. 
+FavQs returns `No quotes found` string as response when no quotes with the given parameters exist. I used the same string to return the same reponse. 
+If the quote is found, `HTTP_200_OK` and the quote's id, body, author and likes are returned. 
 
 ```python
 
@@ -297,7 +301,7 @@ lass GetQuoteLoc(APIView):
             return Response(response.status)
 
 ```
-
+GetQuoteLoc is similar to GetQuoteTag except that GetQuoteLoc gets the quotes that contains the location name of the story. The code is the same except `param = {'filter': location}` is different and is adjusted to get the location as filter. 
 ```python
 
 class FavQuote(APIView):
@@ -329,6 +333,7 @@ class FavQuote(APIView):
             return Response(serializer.errors, status=status.HTTP_400_BAD_REQUEST)
 
 ```
+FavQuote has the `POST` functionality. It takes a quote and saves it to the database with like number increased. This way, if a quote is liked by the user, that quote is added to the database for later use. If the liked quote is already in the database, then the code only increases its number of likes by 1 and saves it. If the quote doesn't exist in the database, then the code sends request to FavQs API to get the quote with the given id as parameter. If no quote with that id is found in FavQs, then the status returns `HTTP_404_NOT_FOUND`. Else, the quote is saved to the database with an increased number of likes. 
 </details>
 
 <details> <summary> Tests </summary> 
