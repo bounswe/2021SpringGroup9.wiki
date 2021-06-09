@@ -175,3 +175,29 @@
 
 
 </details>
+<details> 
+<summary> <b> Week 11 (01.06.2021 - 08.06.2021) <\b></summary>
+
+- Task: Again attended our group meetings 16, 17 and 18. Here we discussed about how to divide the work and then how to merge the work that was done. Done code reviews. Also, some steps of the dockerization process was done in the meetings.
+    - Duration: (Total) ~5.5 hours.
+    - Type of Work: Weekly/Daily Meetings
+    - Relevant links: (Respective meeting report links are on the sidebar.)
+
+- Task: Created a frontend for post creation for our app on /api/create.
+    - Duration: 30 mins
+    - Type of Work: Implementation
+    - Relevant issues: https://github.com/bounswe/2021SpringGroup9/issues/145
+
+- Task: Done some improvements on /api/storypost.
+    - Duration: 30 mins.
+    - Type of Work: Implementation
+    - Relevant issues: https://github.com/bounswe/2021SpringGroup9/issues/114
+
+- Task: Added endopint /api/flagged_stories.
+    - Duration: 15 mins.
+    - Type of Work: Implementation
+    - Relevant issues: 
+
+
+
+</details>
