@@ -325,5 +325,8 @@ These are not entirely free so we decided on draw.io.
 
 <details> <summary> <b> Milestone 2 (18.05.2021 - 10.06.2021) </b> </summary>
 
+* **Meeting #1**: We had a meeting with the TA at the offical PS hours. We discussed how our diagrams look and mistakes that we made. We decided that our sequence diagrams look different from each other and that there is no standard in our group. We designed the use cases wrongly and learned that we should add systems to our diagram. 
+    - **Duration**: 30 minutes
+    - **Type of Work**: TA Meeting
 
 </details>
