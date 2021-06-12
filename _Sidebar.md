@@ -1,5 +1,5 @@
-### [Home](https://github.com/bounswe/2021SpringGroup9/wiki)
-### Us
+### [Home](https://github.com/bounswe/2021SpringGroup9/wiki) 🏠 
+### 👪 Us 
 * [Mert Alkan](https://github.com/bounswe/2021SpringGroup9/wiki/Mert-Alkan)
 * [Ahmet Melih Aydoğdu (Communicator)](https://github.com/bounswe/2021SpringGroup9/wiki/Ahmet-Melih-Aydo%C4%9Fdu)
 * [Zehranaz Canfes](https://github.com/bounswe/2021SpringGroup9/wiki/Zehranaz-Canfes)
@@ -9,7 +9,7 @@
 * [Melih Özcan](https://github.com/bounswe/2021SpringGroup9/wiki/Melih-Özcan)
 * [Ahmet İbrahim Şentürk](https://github.com/bounswe/2021SpringGroup9/wiki/Ahmet-İbrahim-Şentürk)
 * [Niyazi Ülke](https://github.com/bounswe/2021SpringGroup9/wiki/Niyazi-%C3%9Clke)
-### Project
+### 💻 Project 
 * [Project Selection](https://github.com/bounswe/2021SpringGroup9/wiki/CMPE352-&-CMPE451-Project-Selection)
 * [Requirements](https://github.com/bounswe/2021SpringGroup9/wiki/Requirements)
 * [Questions to Customer](https://github.com/bounswe/2021SpringGroup9/wiki/Questions-To-Customer)
@@ -24,9 +24,9 @@
 * [Project Plan](https://github.com/bounswe/2021SpringGroup9/wiki/Project-Plan)
 * [RAM](https://github.com/bounswe/2021SpringGroup9/wiki/Responsibility-Assignment-Matrix)
 * [Milestone Report 1](https://github.com/bounswe/2021SpringGroup9/blob/master/deliverables/M1-Group9.pdf)
-### Practice App
+###  🖥️ Practice App
 * [Documentation](https://github.com/bounswe/2021SpringGroup9/wiki/Practice-App---API-Documentation)
-### Regular Meeting Reports
+### 📝 Regular Meeting Reports 
 * [Meeting 1 (26.03.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-1-Report-26.03.2021)
 * [Meeting 2 (01.04.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-2-Report-01.04.2021)
 * [Meeting 3 (04.04.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-3-Report-04.04.2021)
@@ -47,15 +47,15 @@
 * [Meeting 18 (08.06.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-18-Report-08.06.2021)
 * [Meeting 19 (09.06.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-19-Report-09.06.2021)
 
-### Customer Meeting Reports
+### 📝 Customer Meeting Reports 
 * [Customer Meeting 1 (14.04.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Customer-Meeting-1-Report-14.04.2021)
-### Communication
+### 💬 Communication 
 * [Communication Plan](https://github.com/bounswe/2021SpringGroup9/wiki/Communication-Plan)
-### Research
+### 🔍 Research 
 * [About Git](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-Git)
 * [Useful GitHub Repositories](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-GitHub-Repositories)
 * [Related Software Systems](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-Related-Software-Systems)
-### Effort Tracking
+### 📈  Effort Tracking 
 * [Weekly Efforts](https://github.com/bounswe/2021SpringGroup9/wiki/Weekly-Efforts)
-### Templates
+### 📎 Templates
 * [Meeting Report Template](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-Report-Template)
