@@ -7,7 +7,7 @@ Here the general API documentation, how to run the app
 3. Joke API
 4. [Location API](https://github.com/bounswe/2021SpringGroup9/wiki/Location-API)
 5. [Nearby Places API](https://github.com/bounswe/2021SpringGroup9/wiki/Nearby-Places-API)
-6. Post Story API
+6. [Post Story API](https://github.com/bounswe/2021SpringGroup9/wiki/Post-Story-API)
 7. [Quotes API](https://github.com/bounswe/2021SpringGroup9/wiki/Quotes-API)
 8. [Translation API](https://github.com/bounswe/2021SpringGroup9/wiki/Translation-API)
 9. [Weather API](https://github.com/bounswe/2021SpringGroup9/wiki/Weather-API)
