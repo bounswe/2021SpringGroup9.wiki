@@ -11,3 +11,4 @@ Here the general API documentation, how to run the app
 7. [Quotes API](https://github.com/bounswe/2021SpringGroup9/wiki/Quotes-API)
 8. [Translation API](https://github.com/bounswe/2021SpringGroup9/wiki/Translation-API)
 9. [Weather API](https://github.com/bounswe/2021SpringGroup9/wiki/Weather-API)
+10. Story API (GET, PUT, DELETE)
