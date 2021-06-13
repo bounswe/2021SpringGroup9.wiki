@@ -16,9 +16,7 @@
     - **date**: Story's post date.
     - **notifyAdmin**: Thi shows if a story needs to notify the admin or not.
 
-- Google Maps API returns the geocode of a location. It is used for getting the exact coordinates of a story's location. The geocode of a location consists of a lot of data and it should be handled so that it can make sense easily. Location model is used for this. It only serializes formatted address, longitude, and latitude from geocode.
-
-## 3. How to Use Stroy API
+## 3. How to Use Story API
 
 <details> <summary> Get Location of All Stories </summary> 
 
