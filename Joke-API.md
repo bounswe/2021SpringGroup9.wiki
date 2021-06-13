@@ -1,7 +1,7 @@
 ### 1. Glossary
 
-**category**: The category of the joke that should be returned by the API. <br>
-**chucknorris.io API**: This API is used to get a random joke in a given category.
+* **category**: The category of the joke that should be returned by the API. <br>
+* **chucknorris.io API**: This API is used to get a random joke in a given category.
 
 ### 2. Description
 
