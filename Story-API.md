@@ -16,7 +16,7 @@
     - **date**: Story's post date.
     - **notifyAdmin**: Thi shows if a story needs to notify the admin or not.
 
-## 3. How to Use Story API
+## 2. How to Use Story API
 
 <details> <summary> Get All Stories </summary> 
 
@@ -290,7 +290,7 @@ This deletes a Story object that is stored in the database.
 |HTTP_200_OK|UPDATE operation is successful.|
 |HTTP_200_OK|DELETE operation is successful.|
 |HTTP_400_BAD_REQUEST|Unexpected type is entered as value. This can happen if a random string is entered as a location. In this case, coordinates cannot be found.|
-|HTTP_404_NOT_FOUND|No such story is found in the database|
+|HTTP_404_NOT_FOUND|No such story is found in the database.|
 
 
 ## 4. Code Documentation
