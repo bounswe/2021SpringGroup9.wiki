@@ -111,5 +111,8 @@ Status Code: 404 Not Found
 
 </details>
 
+5. Authentication
+
+Translation API does not require any authentication, but IBMTranslator has a key for authentication. The key is stored in an environment file and it can be managed from the corresponding IBM Cloud account.
 
 
