@@ -13,7 +13,7 @@
     - **tag**: Story's tag with maximum char length 200,
     - **date**: Story's post date.
     - **notifyAdmin**: Shows if a story needs to notify the admin or not.
-- **GeoDB Cities API**: This API is used to get nearby cities of a location at the time that request has been sent.
+- **GeoDB Cities API**: This API is used to get the nearby cities of a location.
    
 
 
