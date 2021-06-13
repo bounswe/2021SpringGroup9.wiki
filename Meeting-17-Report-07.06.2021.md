@@ -20,6 +20,7 @@
 4. Talked about a new pull request. It contains improvements for using django rest swagger, also DB is changned from SQLITE to MYSQL.
 5. There are the docker specific files in the pull request, the request will be merged after the deployment team finalizes the AWS JSON file next meeting.
 6. Everyone will review all the work (front end team reviews docker and vice versa).
+
 ## Common Tasks
 | Assignee(s)| Task |
 |------------------|----------------------------------|
