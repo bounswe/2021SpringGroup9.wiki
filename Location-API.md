@@ -399,21 +399,6 @@ def create_url(url, params):
     return new_url
 ```
 
-* This function is used for finding coordinates of a location. It used in Post Story API functionality. It takes `location` of a story as a parameter and returns latitude and longitude of the location.
-
-```python
-def find_coordinates(location):
-    location = location.split(' ')
-    location = "+".join(location)
-    url = "https://maps.googleapis.com/maps/api/geocode/json"
-    params = {"address":location, "key":env('GOOGLE_MAPS_API_KEY')}
-    new_url = create_url(url,params)
-    response = requests.get(new_url)
-    json_data = json.loads(response.content)
-    location = json_data['results'][0]['geometry']['location']
-    return location['lat'], location['lng']
-
-```
 </details>
 
 <details> <summary> Tests </summary> 
