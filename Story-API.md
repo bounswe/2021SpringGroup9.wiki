@@ -299,6 +299,12 @@ This deletes a Story object that is stored in the database.
 
 * Stories are stored in the database. Django creates a table for models automatically so this story model is created. Only name, location, tag, title, and story are wanted to post a story. However, more fields are stored in the database and they can be seen in the following class. 
 
+* `longitude` and `latitude` are gotten from Google Maps API after posting the story.
+
+* `date` is automatically entered by the database.
+
+* `notifyAdmin` is entered by using Tisane API after posting the story.
+
 ```python
 
 class Story(models.Model):
