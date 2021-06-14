@@ -199,3 +199,11 @@ job easier for the assignment of the week.
 <br /> I submitted the pdf version of the [milestone report](https://github.com/bounswe/2021SpringGroup9/blob/master/deliverables/M1-Group9.pdf) to Moodle and added it to **deliverables** folder in **Code** section of GitHub.
 
 </details>
+
+<details> 
+<summary> <b> Practice App Project (18.05.2021 - 10.06.2021) </b></summary>
+
+
+
+
+</details>
