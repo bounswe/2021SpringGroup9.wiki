@@ -220,7 +220,7 @@ Google Maps API requires a key. I acquired the key and shared it with team membe
 
 <details> <summary> Models Used in Location API </summary>
 
-Location Model is used for serializing the data Google Maps returns.
+Location Model is used for serializing the data Google Maps returns. Django creates tables in the database for models and the data is stored in the database. Location Model is only used for its serializer. Thus, it was not necessary for it to be stored in the database. `manage = False` in `class Meta` provides this functionality.
 
 ```python
 
@@ -252,7 +252,33 @@ class Location(models.Model):
 
 </details>
 
+<details> <summary> Serializers </summary> 
+
+Serializers make it easier to return a JSON object. Also, if there is a bad request, such as invalid input, then, it will give errors automatically. This was an important concept that Django REST Framework provides. 
+
+```python
+class StorySerializer(serializers.ModelSerializer):
+    class Meta:
+        model = Story
+        fields = ['id' ,'date', 'name', 'location', 'tag', 'title', 'story', 'notifyAdmin','latitude', 'longitude']
+        read_only_fields = ['notifyAdmin','latitude', 'longitude'] 
+
+class LocationSerializer(serializers.ModelSerializer):
+    class Meta:
+        model = Location
+        fields = ['story_id', 'location_name', 'location_latitude', 'location_longitude']
+```
+</details>
+
 <details> <summary> Views </summary> 
+
+* `api/location/` endpoint calls `get()` function of following class. It returns the Location objects of all the stories in the database. If there are not any stories in the database, it will return an empty array. This class inherits `GenericAPIView` from Django REST Framework. `GenericAPIView` and serializers work together. Serializers take specified fields in a dictionary as a parameter. These fields are shown in the previous section. Then, it converts them to JSON Objects. If there are many JSON Objects, it returns them as an array. Thanks to these functionalities, it is easy to serialize all of the locations in stories. 
+
+* There is another good advantage of using `GenericAPIView` and serializers. They make endpoints visible on Swagger UI. Also, it shows the example response data on Swagger UI. Without using these features, example response data is not shown on Swagger UI because the example response data gets the information from the serializer through `GenericAPIView`. You can check it from [here](http://3.129.194.233/api/swagger/). You should click on `/location/` endpoint to see example response data.
+
+* If there is invalid input, the serializer notices that by `is_valid()` function and the program can give 400 BAD REQUEST error.
+
+* `create_url(string, dict)` helper function is used for joining URL and parameters. After joining them, an API call is made to Google Maps API.
 
 ```python
 
@@ -284,6 +310,16 @@ class Locations(GenericAPIView):
         if serializer.is_valid():
             return Response(serializer.data)
         return Response(serializer.errors, status=status.HTTP_400_BAD_REQUEST)
+
+```
+
+* `api/location/<int:story_id>/` endpoint calls `get() function of following class. If there is no such story, it will give 404 NOT FOUND error. Otherwise, it will return a JSON Object that consists of corresponding story's id, formatted address, longitude, and latitude.
+
+* If there is invalid input, the serializer notices that by `is_valid()` function and the program can give 400 BAD REQUEST error.
+
+* `create_url(string, dict)` helper function is used for joining URL and parameters. After joining them, an API call is made to Google Maps API.
+
+```python
 
 class LocationDetail(GenericAPIView):
     """
@@ -317,6 +353,15 @@ class LocationDetail(GenericAPIView):
             return Response(serializer.data)
         return Response(serializer.errors, status=status.HTTP_400_BAD_REQUEST)
 
+```
+
+* `api/location/map/<int:story_id>/` endpoint calls following function. If there is no such story, it will give a 404 NOT FOUND error. Otherwise, it will return an image. This image is a map that has a marker on its center. The location of the map is the corresponding story's location.
+
+* `@api_view(['GET'])` is a decorater that Django REST Framework provides. It is used when working with function-based views in Django REST Framework. Also, it makes the endpoint visible on Swagger UI.
+
+* `create_url(string, dict)` helper function is used for joining URL and parameters. After joining them, an API call is made to Google Maps API.
+```python
+
 @api_view(['GET'])
 def locationMap(request, pk, format=None):
     """
@@ -334,7 +379,14 @@ def locationMap(request, pk, format=None):
     new_url = create_url(url,params)
     response = requests.get(new_url)
     return HttpResponse(response.content, content_type="image/png", status = 200)
+```
+</details>
 
+<details><summary> Helper Functions </summary>
+
+* `create_url(url,params)` function is used for joining URLs and parameters. `url` parameter is a string and `params` parameter is a dictionary. A base URL should be passed to `url` parameter and parameters for this base URL should be passed to `params` parameter of the function. After joining the base URL and parameters, it returns the new URL.
+
+```python
 
 def create_url(url, params):
     url_parse = urlparse.urlparse(url)
@@ -345,7 +397,11 @@ def create_url(url, params):
     url_parse = url_parse._replace(query=url_new_query)
     new_url = urlparse.urlunparse(url_parse)
     return new_url
+```
 
+* This function is used for finding coordinates of a location. It used in Post Story API functionality. It takes `location` of a story as a parameter and returns latitude and longitude of the location.
+
+```python
 def find_coordinates(location):
     location = location.split(' ')
     location = "+".join(location)
