@@ -382,7 +382,7 @@ def locationMap(request, pk, format=None):
 ```
 </details>
 
-<details><summary> Helper Functions </summary>
+<details><summary> Helper Function </summary>
 
 * `create_url(url,params)` function is used for joining URLs and parameters. `url` parameter is a string and `params` parameter is a dictionary. A base URL should be passed to `url` parameter and parameters for this base URL should be passed to `params` parameter of the function. After joining the base URL and parameters, it returns the new URL.
 
