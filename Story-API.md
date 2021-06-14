@@ -288,15 +288,16 @@ This deletes a Story object that is stored in the database.
 |----------|---------|
 |HTTP_200_OK|GET operation is successful.|
 |HTTP_200_OK|UPDATE operation is successful.|
-|HTTP_200_OK|DELETE operation is successful.|
+|HTTP_204_OK|DELETE operation is successful.|
 |HTTP_400_BAD_REQUEST|Unexpected type is entered as value. This can happen if a random string is entered as a location. In this case, coordinates cannot be found.|
 |HTTP_404_NOT_FOUND|No such story is found in the database.|
 
 
 ## 4. Code Documentation
 
-<details> <summary> Models Used in Location API </summary>
+<details> <summary> Model Used in Story API </summary>
 
+* Stories are stored in the database. Django creates a table for models automatically so this story model is created. Only name, location, tag, title, and story are wanted to post a story. However, more fields are stored in the database and they can be seen in the following class. 
 
 ```python
 
@@ -318,7 +319,35 @@ class Story(models.Model):
 
 </details>
 
+<details> <summary> Serializer </summary>
+
+* The following serializer is used for serializing a Story object. `notifyAdmin`, `latitute`, and `longitude` fields are not supposed to be filled by the user. Thus, these fields are read-only fields. When making a GET API call for a story, all of the fields will be returned. However, when making a POST API call, read-only fields cannot be filled by users. 
+
+* `id` field is not a part of the Story model because it is provided by the database. It is the primary key for the Story table and automatically increments.
+
+```python
+class StorySerializer(serializers.ModelSerializer):
+    class Meta:
+        model = Story
+        fields = ['id' ,'date', 'name', 'location', 'tag', 'title', 'story', 'notifyAdmin','latitude', 'longitude']
+        read_only_fields = ['notifyAdmin','latitude', 'longitude']
+```
+
+</details>
+
 <details> <summary> Views </summary> 
+
+* `api/story/` endpoint calls `get()` function of following class. It returns all of the stories in the database as an array. If there is no story in the database, it returns an empty array. 
+
+* This class inherits `GenericAPIView` from Django REST Framework. `GenericAPIView` and serializers work together. 
+
+* In this class, `Story.objects.all()` function makes a connection with the database and gets all the stories. Then, by using `StorySerializer` converts all the stories into an array of JSON Objects. 
+
+* If `name` query parameter is specified in the URL, it will return the stories that match with `name` field. Example usage:
+  
+  * [http://3.129.194.233/api/story/?name=melihaydogd](http://3.129.194.233/api/story/?name=melihaydogd)
+
+  * It will return the stories that are written by "melihaydogd".
 
 ```python
 class StoryList(GenericAPIView):
@@ -337,7 +366,15 @@ class StoryList(GenericAPIView):
             stories = Story.objects.filter(name=name).all()
         serializer = StorySerializer(stories, many=True)
         return Response(serializer.data)
+```
 
+* `api/story/<int:story_id>/` endpoint calls the `get()` function of the following class. If there is no such story, it will give 404 NOT FOUND error. Additionally, by using this endpoint, users can use PUT and DELETE API functionalities.
+
+* Users can update their stories by using `api/story/<int:story_id>/` endpoint and PUT functionality. If there is a change in the location, the coordinates of the location will be updated as well.
+
+* Users also can delete their stories by using `api/story/<int:story_id>/` endpoint and DELETE functionality. 
+
+```python
 
 class StoryListDetail(GenericAPIView):
     """
@@ -376,6 +413,25 @@ class StoryListDetail(GenericAPIView):
 ```
 </details>
 
+<details><summary> Helper Function </summary>
+
+* This function is used for finding coordinates of a location. It is also used in Post Story API functionality. It takes `location` of a story as a parameter and returns the latitude and longitude of the location.
+
+```python
+def find_coordinates(location):
+    location = location.split(' ')
+    location = "+".join(location)
+    url = "https://maps.googleapis.com/maps/api/geocode/json"
+    params = {"address":location, "key":env('GOOGLE_MAPS_API_KEY')}
+    new_url = create_url(url,params)
+    response = requests.get(new_url)
+    json_data = json.loads(response.content)
+    location = json_data['results'][0]['geometry']['location']
+    return location['lat'], location['lng']
+
+```
+</details>
+
 <details> <summary> Tests </summary> 
 
 * URLs of the Story API are tested to see whether the intended URLs are working correctly.
@@ -392,7 +448,7 @@ class TestUrls(TestCase):
         self.assertEqual(resolve(url).func.view_class, view_locationAPI.StoryListDetail)
 ```
 
-* Views of the Location API are tested to see whether they return the expected HTTP status code.
+* Views of the Location API are tested to see whether they return the expected values and HTTP status codes.
 
 ```python
 class TestViews(TestCase):
@@ -440,7 +496,7 @@ class TestViews(TestCase):
         self.assertEqual(response.status_code, 204)
 ```
 
-* Story model is tested to see whether it is created correctly.
+* Story model is tested to see whether models are created correctly.
 
 ```python
 class TestModels(TestCase):
