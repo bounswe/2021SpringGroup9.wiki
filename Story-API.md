@@ -347,7 +347,7 @@ class StorySerializer(serializers.ModelSerializer):
 
 * `api/story/` endpoint calls `get()` function of following class. It returns all of the stories in the database as an array. If there is no story in the database, it returns an empty array. 
 
-* This class inherits `GenericAPIView` from Django REST Framework. `GenericAPIView` and serializers work together. 
+* This class inherits `GenericAPIView` from Django REST Framework. `GenericAPIView` and serializers work together. By using the `StorySerializer` the Story objects can be easily converted to JSON Objects. Another advantage of them is that they make endpoints visible on Swagger UI. Also, it shows the example response data on Swagger UI. Without using these features, example response data is not shown on Swagger UI because the example response data gets the information from the serializer through GenericAPIView. You can check it from [here](http://3.129.194.233/api/swagger/). You should click on `/story/` endpoint to see example response data.
 
 * In this class, `Story.objects.all()` function makes a connection with the database and gets all the stories. Then, by using `StorySerializer` converts all the stories into an array of JSON Objects. 
 
