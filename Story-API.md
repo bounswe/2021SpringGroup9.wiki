@@ -16,6 +16,8 @@
     - **date**: Story's post date.
     - **notifyAdmin**: Thi shows if a story needs to notify the admin or not.
 
+* This is the API for using our own application. By using the GET, PUT and DELETE functionalities, users can get the stories from the database, update stories or delete them from the database.
+
 ## 2. How to Use Story API
 
 <details> <summary> Get All Stories </summary> 
