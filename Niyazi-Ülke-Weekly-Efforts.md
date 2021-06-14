@@ -1,4 +1,58 @@
 <details> 
+<summary> <b> Week 1 (23.03.2021 - 30.03.2021) </b></summary>
+
+* Attended a meeting (1 hour)
+   1. [Meeting on 26.03.2021](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-1-Report-26.03.2021)
+  
+
+* Arranged and posted the meeting notes at Wiki.  (1 hour 10 minutes)
+    1. [Meeting on 26.03.2021](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-1-Report-26.03.2021) 
+  
+   Related Issues: [Issue #4](https://github.com/bounswe/2021SpringGroup9/issues/4)
+
+* Assigned Zehranaz Canfes to make research on Slack. (2 minutes)
+   
+   Related Issues: [Issue #14](https://github.com/bounswe/2021SpringGroup9/issues/14)
+
+* Watched tech talk of Linus Torvalds on Git. (1 hour 10 minutes)
+  
+  [Video Link](https://www.youtube.com/watch?v=4XpnKHJAok8)
+
+
+* Posted a summary about the video at Wiki. (6 minutes)
+
+   [Summary Link](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-Git#tech-talk-linus-torvalds-on-git-1h-10m)
+
+
+* Watched a video to learn the use of Git. (1 hour 40 minutes)
+
+  [Video Link](https://www.youtube.com/watch?v=1ffBJ4sVUb4)
+
+  Related Issues: [Issue #15](https://github.com/bounswe/2021SpringGroup9/issues/15)
+
+
+
+* Examined and researched Z3Prover/z3 repository and wrote a summary about it. Posted at Wiki. (35 minutes)
+ 
+     [Repository Research](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-GitHub-Repositories#z3-theorem-prover)
+
+     Related Issues: [Issue #12](https://github.com/bounswe/2021SpringGroup9/issues/12)
+
+
+
+* Created personal page at Wiki. (10 minutes)
+
+  [Personal Page](https://github.com/bounswe/2021SpringGroup9/wiki/Niyazi-%C3%9Clke)
+
+  Related Issues: [Issue #11](https://github.com/bounswe/2021SpringGroup9/issues/11)
+
+
+
+### Total time : 5 hour 57 minutes
+
+</details> 
+
+<details> 
 <summary> <b> Week 2 (30.03.2021 - 08.04.2021) </b></summary>
 
 * **Meetings**
