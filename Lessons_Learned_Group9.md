@@ -21,3 +21,4 @@ Here we list the lessons we have learned as a group.
 2. [Zehranaz Canfes](https://github.com/bounswe/2021SpringGroup9/wiki/Lessons_learned_Zehranaz_Canfes)
 3. [Mustafa Emir Çolak](https://github.com/bounswe/2021SpringGroup9/wiki/Lessons_learned_Mustafa_Emir_%C3%87olak)
 4. [Ahmet Ibrahim Senturk](https://github.com/bounswe/2021SpringGroup9/wiki/Lessons_learned_AhmetIbrahimSenturk)
+5. [Ömer Barış Erkek](https://github.com/bounswe/2021SpringGroup9/wiki/Lessons_learned_%C3%96mer_Bar%C4%B1%C5%9F_Erkek)
