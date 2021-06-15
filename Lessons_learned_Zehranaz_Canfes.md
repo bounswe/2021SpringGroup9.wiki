@@ -24,7 +24,7 @@
 
 ## 1.4. What is Learned and Improved
 
-* I didn't know how to use Git command line. I used to only use GitHub and VSCode UI for that purpose
+* I didn't know how to use Git command line. I used to only use GitHub and VSCode UI for that purpose. Now I fell confident using Git command line
 * I learned AWS, Django, DjangoREST, MySQL, how to use Docker to set up a Django project
 * I learned the importance of planning a group work 
 * I learned Docker in more detail and had a chance to practice on it a lot
