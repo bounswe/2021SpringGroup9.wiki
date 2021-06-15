@@ -9,6 +9,13 @@
 * [Melih Özcan](https://github.com/bounswe/2021SpringGroup9/wiki/Melih-Özcan)
 * [Ahmet İbrahim Şentürk](https://github.com/bounswe/2021SpringGroup9/wiki/Ahmet-İbrahim-Şentürk)
 * [Niyazi Ülke](https://github.com/bounswe/2021SpringGroup9/wiki/Niyazi-%C3%9Clke)
+
+### 💬 Communication 
+* [Communication Plan](https://github.com/bounswe/2021SpringGroup9/wiki/Communication-Plan)
+
+### 📈  Effort Tracking 
+* [Weekly Efforts](https://github.com/bounswe/2021SpringGroup9/wiki/Weekly-Efforts)
+
 ### 💻 Project 
 * [Project Selection](https://github.com/bounswe/2021SpringGroup9/wiki/CMPE352-&-CMPE451-Project-Selection)
 * [Requirements](https://github.com/bounswe/2021SpringGroup9/wiki/Requirements)
@@ -31,6 +38,7 @@
 * [Meeting 2 (01.04.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-2-Report-01.04.2021)
 * [Meeting 3 (04.04.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-3-Report-04.04.2021)
 * [Meeting 4 (07.04.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-4-Report-07.04.2021)
+* [Customer Meeting 1 (14.04.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Customer-Meeting-1-Report-14.04.2021)
 * [Meeting 5 (15.04.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-5-Report-15.04.2021)
 * [Meeting 6 (17.04.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-6-Report-17.04.2021)
 * [Meeting 7 (21.04.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-7-Report-21.04.2021)
@@ -48,15 +56,10 @@
 * [Meeting 19 (09.06.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-19-Report-09.06.2021)
 * [Meeting 20 (12.06.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-20-Report-12.06.2021)
 
-### 📝 Customer Meeting Reports 
-* [Customer Meeting 1 (14.04.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Customer-Meeting-1-Report-14.04.2021)
-### 💬 Communication 
-* [Communication Plan](https://github.com/bounswe/2021SpringGroup9/wiki/Communication-Plan)
 ### 🔍 Research 
 * [About Git](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-Git)
 * [Useful GitHub Repositories](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-GitHub-Repositories)
 * [Related Software Systems](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-Related-Software-Systems)
-### 📈  Effort Tracking 
-* [Weekly Efforts](https://github.com/bounswe/2021SpringGroup9/wiki/Weekly-Efforts)
+
 ### 📎 Templates
 * [Meeting Report Template](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-Report-Template)
