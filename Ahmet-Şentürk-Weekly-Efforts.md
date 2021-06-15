@@ -141,3 +141,10 @@ The details of the meeting: [here](https://github.com/bounswe/2021SpringGroup9/w
 <br /> After meeting 11, we were not sure about the future of the project so that we decided to meet the other day after making some research. I researched some bonswe GitHub repositories to get an idea about how it is done.
 
 </details>
+<details> 
+<summary> <b> Practice App Project (18.05.2021 - 10.06.2021) </b></summary>
+
+
+
+
+</details>
