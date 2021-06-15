@@ -22,7 +22,7 @@
 * We could use GitHub Actions for better repository lay out and code control
 * We could use GitHub discussions more  
 
-## 1.4.
+## 1.4. What is Learned and Improved
 
 * I didn't know how to use Git command line. I used to only use GitHub and VSCode UI for that purpose
 * I learned AWS, Django, DjangoREST, MySQL, how to use Docker to set up a Django project
