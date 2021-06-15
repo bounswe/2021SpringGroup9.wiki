@@ -202,8 +202,73 @@ job easier for the assignment of the week.
 
 <details> 
 <summary> <b> Practice App Project (18.05.2021 - 10.06.2021) </b></summary>
+<br>
+In this project, I spent a lot of time to research and learn new concepts because I did not have any previous experience in technologies that we used.
+<br><br>
+
+<details> 
+<summary> <b> Week 1 (18.05.2021 - 24.05.2021) </b></summary>
+
+### Meeting
+* **Arranged Meeting 1 (Meeting 13) - 1 hour and 45 minutes - Meeting** 
+<br> In this meeting, we decided on what framework we will use and we talked about the technologies that we will need to complete this project.
+  * We decided to use Django and all the group members should learn how to use Django. 
+  * A Map API should be chosen for our project. Yandex and Google Maps API will be compared for this. 
+  * Every group member should think of functionality to add to the project.
+  * The knowledge on Git should be reviewed to work effectively on this practice app.
+  * Because we will use docker and AWS server, these concepts should be studied as well.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; In conclusion, this meeting is about what to work on and how to work on the practice app. Meeting note is [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-13-Report-22.05.2021).
+
+### Tasks
+* **Research Different Map APIs - 30 minutes - Research**
+
+* **Install Django and Learn - 30 minutes - Research and Learning**
+
+* **Functionalities for Project - 30 minutes - Practice App**
+
+* **Review Knowledge on Git - ?? - Learning**
+
+* **AWS and Dockerization - 1 hour - Research and Learning**
+
+* **Contact TA to Arrage a Meeting - 10 minutes - Communication**
 
 
+</details>
+
+<details> 
+<summary> <b> Week 2 (25.05.2021 - 31.05.2021) </b></summary>
+
+### Meeting
+* **Arranged Meeting 1 (Meeting 14) - 2 hour and 15 minutes - Meeting** 
+<br> A project plan is made in this meeting. 6 days for implementing functionalities and unittests for them. 2 days given for reviewing code. 3 days are given for implementing the front end of the project. 2 days are given for dockerizing and deploying the application. 1 day is given for preparing the milestone report. Also, Google Maps API is chosen for Map API. I will get the key for Google Maps API and share it with group members. Finally, all of the functionalities and the APIs that will be used in this project are decided. Group members are assigned to these functionalities. As a last note, the functionalities and project plan are different from the final functionalities and project plan. Everything did not go as planned and we had to make changes. Meeting note is [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-14-Report-26.05.2021).
+
+### Tasks
+* **Get Google API Key - 2 hours - Code - [Issue #]**
+
+* **Implement Location API Functionality and Unittest - 2 hours - Code - [Issue #]**
+
+</details>
+
+<details> 
+<summary> <b> Week 3 (01.06.2021 - 07.06.2021) </b></summary>
+
+### Meeting
+* **Arranged Meeting 1 (Meeting 10) - 1 hour and 45 minutes - Meeting** 
+
+### Tasks
+* **Project Status part of Executive Summary - 1 hour - Milestone Report - [Issue #95](https://github.com/bounswe/2021SpringGroup9/issues/95)**
+</details>
+
+<details> 
+<summary> <b> Week 4 (08.06.2021 - 10.06.2021) </b></summary>
+
+### Meeting
+* **Arranged Meeting 1 (Meeting 10) - 1 hour and 45 minutes - Meeting** 
+
+### Tasks
+* **Project Status part of Executive Summary - 1 hour - Milestone Report - [Issue #95](https://github.com/bounswe/2021SpringGroup9/issues/95)**
+</details>
 
 
 </details>
