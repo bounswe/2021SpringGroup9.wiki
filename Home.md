@@ -22,7 +22,7 @@ This is the wiki for group 9 of CmpE352 Spring 2021.
 [Niyazi Ülke](https://github.com/bounswe/2021SpringGroup9/wiki/Niyazi-%C3%9Clke)
 ## Meeting Reports
 
-### Regular Meetings 
+<details> <summary> <b> Regular Meetings </b> </summary>
 
 [Meeting 1 (26.03.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-1-Report-26.03.2021)
 
@@ -65,7 +65,9 @@ This is the wiki for group 9 of CmpE352 Spring 2021.
 [Meeting 20 (12.06.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-20-Report-12.06.2021)
 
 
+</details> 
 
-
-### Customer Meetings
+<details> <summary> <b> Customer Meetings </b> </summary> 
 [Customer Meeting 1 (14.04.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Customer-Meeting-1-Report-14.04.2021)
+
+</details
