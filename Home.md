@@ -68,6 +68,7 @@ This is the wiki for group 9 of CmpE352 Spring 2021.
 </details> 
 
 <details> <summary> <b> Customer Meetings </b> </summary> 
+
 [Customer Meeting 1 (14.04.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Customer-Meeting-1-Report-14.04.2021)
 
 </details
