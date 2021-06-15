@@ -21,6 +21,7 @@
 * We could learn more about different libraries, git and other software tools to speed up and improve our software design
 * We could use GitHub Actions for better repository lay out and code control
 * We could use GitHub discussions more  
+* We could plan the practice app in more detail to catch up with the deadlines
 
 ## 1.4. What is Learned and Improved
 
