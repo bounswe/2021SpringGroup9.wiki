@@ -323,7 +323,39 @@ These are not entirely free so we decided on draw.io.
 
 </details>
 
-<details> <summary> <b> Milestone 2 (18.05.2021 - 10.06.2021) </b> </summary>
+<details> <summary> <b> Milestone 2 (18.05.2021 - 13.06.2021) </b> </summary>
+
+These weeks were the weeks where I worked on the practice app and learned a lot of new tools. 
+
+* **Meeting #1**: We had a meeting with the group to discuss what to do in the next milestone with the practice app. We went over the important parts of this assignment and decided which tools to use based on our previous experiences. We chose VsCode to use in our project and we decided to choose which SQL to use later. We talked about the basics of the app. We thought about our previous mockups and decided to make this app similar to our main project. We designed the app to have a main page and a page from which people can view/search other posts. We talked about the importance of a map in our app. Our tasks for the next meeting were to learn/research git, Docker, Django and to find REST APIs to use in our app. We decided to have a meeting with the TA. The notes for this meeting can be found [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-13-Report-22.05.2021).
+
+    - **Duration**: 1 hour 45 minutes
+    - **Type of Work**: Regular Meeting
+
+* **Meeting #2**: We had a meeting with the TA about the general aspects of the project. We talked about the importance of Docker and planned what we could do next. We asked some of the questions we had during the last meeting and talked about how to use git. 
+
+    - **Duration**: 1 hour 
+    - **Type of Work**: TA Meeting
+
+* **Meeting #3**: Everyone made a research about Django and we decided to use it since we also used it in our other class. We decided to use 3 external APIs, namely, Instagram, Twitter, Google Maps. We planned our workflow during the practice app. We decided to follow the instructions for git explained [here](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow). Everyone will open branches for their APIs and we will merge it at the end. We planned an outline of the project. The details for this can be found in the [Meeting 14 Report](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-14-Report-26.05.2021). We decided on the functionalities and distributed among each other. 
+
+    - **Duration**: 1 hour 15 minutes
+    - **Type of Work**: Regular Meeting
+
+* **Meeting #4**: This meeting with the TA was about the first milestone and the mistakes we did back then. We have gone over the important parts for a report to have and listened the feedback for the first milestone report. We learned the mistakes we made and we will try to do better in the next milestone.
+
+    - **Duration**: 2 hours
+    - **Type of Work**: TA Meeting
+
+* **Meeting #5**: We talked about how to build the database. But since this doesn't effect our code too much and with Django we don't need to change files except settings.py, we decided to postpone this decision. We can use MySQL or PostgreSQL. Since everybody wrote their own model at first, we decided to create one that is in common in everyone's code. We made a model for Story and pushed it to the master branch in the meeting. We discovered that some API keys were public in our repository. So, we changed those keys and put the API keys in the .env file. We decided to be finished with the API implementation and testing by Thursday and open PRs by then. 
+
+    - **Duration**: 1 hour 30 minutes
+    - **Type of Work**: Regular Meeting
+
+* **Meeting #6**: 
+
+    - **Duration**: 1 hour 30 minutes
+    - **Type of Work**: Regular Meeting
 
 
 </details>
