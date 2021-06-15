@@ -24,51 +24,51 @@ This is the wiki for group 9 of CmpE352 Spring 2021.
 
 <details> <summary> <b> Regular Meetings </b> </summary>
 
-[Meeting 1 (26.03.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-1-Report-26.03.2021)
+* [Meeting 1 (26.03.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-1-Report-26.03.2021)
 
-[Meeting 2 (01.04.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-2-Report-01.04.2021)
+* [Meeting 2 (01.04.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-2-Report-01.04.2021)
 
-[Meeting 3 (04.04.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-3-Report-04.04.2021)
+* [Meeting 3 (04.04.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-3-Report-04.04.2021)
 
-[Meeting 4 (07.04.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-4-Report-07.04.2021)
+* [Meeting 4 (07.04.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-4-Report-07.04.2021)
 
-[Meeting 5 (15.04.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-5-Report-15.04.2021)
+* [Meeting 5 (15.04.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-5-Report-15.04.2021)
 
-[Meeting 6 (17.04.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-6-Report-17.04.2021)
+* [Meeting 6 (17.04.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-6-Report-17.04.2021)
 
-[Meeting 7 (21.04.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-7-Report-21.04.2021)
+* [Meeting 7 (21.04.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-7-Report-21.04.2021)
 
-[Meeting 8 (25.04.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-8-Report-25.04.2021)
+* [Meeting 8 (25.04.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-8-Report-25.04.2021)
 
-[Meeting 9 (28.04.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-9-Report-28.04.2021)
+* [Meeting 9 (28.04.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-9-Report-28.04.2021)
 
-[Meeting 10 (03.05.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-10-Report-03.05.2021)
+* [Meeting 10 (03.05.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-10-Report-03.05.2021)
 
-[Meeting 11 (06.05.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-11-Report-06.05.2021)
+* [Meeting 11 (06.05.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-11-Report-06.05.2021)
 
-[Meeting 12 (07.05.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-12-Report-07.05.2021)
+* [Meeting 12 (07.05.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-12-Report-07.05.2021)
 
-[Meeting 13 (22.05.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-13-Report-22.05.2021)
+* [Meeting 13 (22.05.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-13-Report-22.05.2021)
 
-[Meeting 14 (26.05.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-14-Report-26.05.2021)
+* [Meeting 14 (26.05.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-14-Report-26.05.2021)
 
-[Meeting 15 (01.06.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-15-Report-01.06.2021)
+* [Meeting 15 (01.06.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-15-Report-01.06.2021)
 
-[Meeting 16 (04.06.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-16-Report-04.06.2021)
+* [Meeting 16 (04.06.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-16-Report-04.06.2021)
 
-[Meeting 17 (07.06.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-17-Report-07.06.2021)
+* [Meeting 17 (07.06.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-17-Report-07.06.2021)
 
-[Meeting 18 (08.06.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-18-Report-08.06.2021)
+* [Meeting 18 (08.06.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-18-Report-08.06.2021)
 
-[Meeting 19 (09.06.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-19-Report-09.06.2021)
+* [Meeting 19 (09.06.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-19-Report-09.06.2021)
 
-[Meeting 20 (12.06.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-20-Report-12.06.2021)
+* [Meeting 20 (12.06.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-20-Report-12.06.2021)
 
 
 </details> 
 
 <details> <summary> <b> Customer Meetings </b> </summary> 
 
-[Customer Meeting 1 (14.04.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Customer-Meeting-1-Report-14.04.2021)
+* [Customer Meeting 1 (14.04.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Customer-Meeting-1-Report-14.04.2021)
 
 </details
