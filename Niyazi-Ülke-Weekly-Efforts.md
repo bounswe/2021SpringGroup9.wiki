@@ -73,8 +73,8 @@
     
 
 * **Project Selection**
-    1. Examined different project options and ranked them : _40 minutes_
-    2. Created a [wiki page](https://github.com/bounswe/2021SpringGroup9/wiki/CMPE352-&-CMPE451-Project-Selection) with a few instructions on how to write on the page and wrote my ranking along with an explanation about why I chose my favorite project :  _20 minutes_
+    1. Examined different project options and ranked them: _40 minutes_
+    2. Created a [wiki page](https://github.com/bounswe/2021SpringGroup9/wiki/CMPE352-&-CMPE451-Project-Selection) with a few instructions on how to write on the page and wrote my ranking along with an explanation about why I chose my favourite project:  _20 minutes_
     
     Related Issues: [Issue #25](https://github.com/bounswe/2021SpringGroup9/issues/25)
  
@@ -91,7 +91,7 @@
    Related Issues: [Issue #38](https://github.com/bounswe/2021SpringGroup9/issues/38), [Issue #41](https://github.com/bounswe/2021SpringGroup9/issues/41)
 
 * **Analyze Similar Software**
-    1. Analyzed [History of English Places](https://play.google.com/store/apps/details?id=com.victoriacountyhistory&hl=en_GB&gl=US) app. The app was discovered by [Zehranaz](https://github.com/bounswe/2021SpringGroup9/wiki/Zehranaz-Canfes). Compared the app with our app in page [Research on Similar Software Systems](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-Related-Software-Systems) : _35 minutes_
+    1. Analyzed [History of English Places](https://play.google.com/store/apps/details?id=com.victoriacountyhistory&hl=en_GB&gl=US) app. The app was discovered by [Zehranaz](https://github.com/bounswe/2021SpringGroup9/wiki/Zehranaz-Canfes). Compared the app with our app in page [Research on Similar Software Systems](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-Related-Software-Systems): _35 minutes_
     
    Related Issues: [Issue #28](https://github.com/bounswe/2021SpringGroup9/issues/28)
 
@@ -112,9 +112,9 @@
     Related Issues: [Issue #52](https://github.com/bounswe/2021SpringGroup9/issues/52), [Issue #59](https://github.com/bounswe/2021SpringGroup9/issues/59)
 
 * **Scenario and Mockups**
-    1. I worked with _Ahmet İbrahim Şentürk_ and _Melih Özcan_ to create a searching and filtering scenario for a guest persona. We brainstormed together and I focused on writing the persona and his background story. I also formatted what we wrote and uploaded to [our scenario page](https://github.com/bounswe/2021SpringGroup9/wiki/Searching-and-Filtering-Scenario-&-Mockup)  : _1 hour 20 minutes_
-    2. I worked with _Ahmet İbrahim Şentürk_ and _Melih Özcan_ to Android mockup. I was mostly assisting them and I added some features : _2 hours_
-    3. _Ahmet İbrahim Şentürk_ created the web mockup. We went over it together and I did some changes. Then we uploaded the mockups. I wrote explanatory sentences for the mockups : _1 hour 30 minutes_
+    1. I worked with _Ahmet İbrahim Şentürk_ and _Melih Özcan_ to create a searching and filtering scenario for a guest persona. We brainstormed together and I focused on writing the persona and his background story. I also formatted what we wrote and uploaded to [our scenario page](https://github.com/bounswe/2021SpringGroup9/wiki/Searching-and-Filtering-Scenario-&-Mockup): _1 hour 20 minutes_
+    2. I worked with _Ahmet İbrahim Şentürk_ and _Melih Özcan_ to Android mockup. I was mostly assisting them and I added some features: _2 hours_
+    3. _Ahmet İbrahim Şentürk_ created the web mockup. We went over it together and I did some changes. Then we uploaded the mockups. I wrote explanatory sentences for the mockups: _1 hour 30 minutes_
 
     Related Issues: [Issue #53](https://github.com/bounswe/2021SpringGroup9/issues/53)
 
@@ -123,7 +123,7 @@
 : _10 minutes_
 
 * **Examining mockup design platforms**
-    1. I examined Figma, moqups.com and draw.io . Asked my friends who are experienced in creating mockups about these platforms. Our team finally decided to use draw.io as it's totally free : _15 minutes_
+    1. I examined Figma, moqups.com and draw.io. Asked my friends who are experienced in creating mockups about these platforms. Our team finally decided to use draw.io as it's totally free: _15 minutes_
 
 ### Total Time: 8 hours 45 minutes
 
@@ -143,7 +143,7 @@
 
 * **Follow A User Sequence Diagram**
     
-     1. I created the sequence diagram for following users (diagram 7) . Later, I edited it to fit the diagram schema of the team : _1 hour 10 minutes_
+     1. I created the sequence diagram for following users (diagram 7) . Later, I edited it to fit the diagram schema of the team: _1 hour 10 minutes_
     
 
     
@@ -151,13 +151,13 @@
 
 * **Search and Filter Classes**
     
-    1. I designed Search and Filter classes in the class diagram : _1 hour_
+    1. I designed Search and Filter classes in the class diagram: _1 hour_
 
 
   Related Issues: [Issue #74](https://github.com/bounswe/2021SpringGroup9/issues/74)
     
 * **Research on Diagrams**
-    I did some research on class and use case diagrams : _1 hour 10 minutes_ 
+    I did some research on class and use case diagrams: _1 hour 10 minutes_ 
     
     Sources are:
      1. Lecture Slides
@@ -177,13 +177,13 @@
     Attended three meetings this week.
 
     1. [Meeting 10 on 03.05.2021](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-10-Report-03.05.2021) : _45 minutes_
-    2. [Meeting 11 on 06.05.2021](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-11-Report-06.05.2021) We added previously completed tasks to ProjectLibre  : _1 hour 35 minutes_
-    3. [Meeting 12 on 07.05.2021](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-12-Report-07.05.2021) We discussed future steps and completed project plan. Also, we created [RAM](https://github.com/bounswe/2021SpringGroup9/wiki/Responsibility-Assignment-Matrix) by checking the [Project Plan](https://github.com/bounswe/2021SpringGroup9/wiki/Project-Plan) : _1 hour 30 minutes_
+    2. [Meeting 11 on 06.05.2021](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-11-Report-06.05.2021) We added previously completed tasks to ProjectLibre: _1 hour 35 minutes_
+    3. [Meeting 12 on 07.05.2021](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-12-Report-07.05.2021) We discussed future steps and completed the project plan. Also, we created [RAM](https://github.com/bounswe/2021SpringGroup9/wiki/Responsibility-Assignment-Matrix) by checking the [Project Plan](https://github.com/bounswe/2021SpringGroup9/wiki/Project-Plan): _1 hour 30 minutes_
 
 
 * **Evaluation of Tools and Processes**
     
-     1. I wrote evaluation of tools and processes part(4.) in [Milestone Report 1](https://github.com/bounswe/2021SpringGroup9/blob/master/deliverables/M1-Group9.pdf) :  _3 hours 10 minutes_
+     1. I wrote an evaluation of tools and processes part(4.) in [Milestone Report 1](https://github.com/bounswe/2021SpringGroup9/blob/master/deliverables/M1-Group9.pdf):  _3 hours 10 minutes_
 
      Related Issues: [Issue #92](https://github.com/bounswe/2021SpringGroup9/issues/92)
 
@@ -199,10 +199,12 @@
 
 * **Editing Communication Plan**
     
-      1. I added routine TA meetings to our communication plan : _5 minutes_
+      1. I added routine TA meetings to our communication plan: _5 minutes_
 
 
 
 ### Total Time: 8 hours 20 minutes
 
 </details>
+
+
