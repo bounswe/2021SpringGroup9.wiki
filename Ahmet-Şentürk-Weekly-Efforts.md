@@ -117,3 +117,27 @@ The details of the meeting: [here](https://github.com/bounswe/2021SpringGroup9/w
 
 
 </details>
+<details> 
+<summary> <b> Week 6 (01.05.2021 - 09.05.2021) </b></summary>
+
+### Meeting
+* **Arranged Meeting 1 (Meeting 10) - 1 hour and 45 minutes** 
+<br /> We talked about the milestone report and determined the topics that must be done. The project plan and RAM are decided to be created later, all other deliverables had already been done.  Other parts of the milestone report (e.g., executive summary, evaluation of deliverables)  were distributed among group members and my tasks were writing "RAM and project plan" part of the evaluation of the status of deliverables and its impact on the project plan and completing my part of the individual work table. Meeting note is [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-10-Report-03.05.2021).
+
+* **Arranged Meeting 2 (Meeting 11) - 1 hour and 35 minutes**
+<br /> Via looking at the old meeting reports, we wrote down the task names and their corresponding assignees in ProjectLibre, collaboratively. After going through all the meeting notes, we prepared the project plan. Meeting note is [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-11-Report-06.05.2021).
+
+* **Arranged Meeting 3 (Meeting 12) - 30 minutes**
+<br /> In this meeting we have created the RAM and the future project plan collaboratively. Meeting note is [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-12-Report-07.05.2021).
+
+### Tasks
+* **Evaluation of RAM and Project Plan - 1 hour - [Issue #94](https://github.com/bounswe/2021SpringGroup9/issues/94)**
+<br /> I have evaluated the process that we have gone through preparing the RAM and the project plan in [milestone report](https://github.com/bounswe/2021SpringGroup9/blob/master/deliverables/M1-Group9.pdf). After briefly describing our work, I also assess their impact on our project in general.
+
+* **Summary of Work Done - 25 minutes**
+<br /> I wrote my individual work in the [milestone report](https://github.com/bounswe/2021SpringGroup9/blob/master/deliverables/M1-Group9.pdf). 
+
+* **Future Plan of the Project - 30 minutes**
+<br /> After meeting 11, we were not sure about the future of the project so that we decided to meet the other day after making some research. I researched some bonswe GitHub repositories to get an idea about how it is done.
+
+</details>
