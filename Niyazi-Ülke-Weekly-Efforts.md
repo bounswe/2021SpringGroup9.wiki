@@ -207,4 +207,58 @@
 
 </details>
 
+<details> 
+<summary> <b> Practice App Efforts </b></summary>
 
+<details> 
+<summary> <b> Practice App Week 1 (18.05.2021 - 24.05.2021) </b></summary>
+
+* **Meetings**
+    
+    Attended a meeting this week.
+    1. [Meeting 13 on 22.05.2021](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-13-Report-22.05.2021) We decided to use Django for "practice-app" : _1 hour 45 minutes_
+
+* **Meeting Reports**
+    1. Wrote meeting report for Meeting 13 and shared on Wiki: _30 minutes_
+   
+</details> 
+
+<details> 
+<summary> <b> Practice App Week 2 (25.05.2021 - 31.05.2021) </b></summary>
+
+* **Meetings**
+    
+    Attended a meeting this week.
+    1. [Meeting 14 on 26.05.2021](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-14-Report-26.05.2021) We determined deadlines for each task and made a project plan. We selected an API functionality for everyone, but later we did not implement most of them because we could not find third-party APIs providing what we needed:  _1 hour 15 minutes_
+
+
+   
+</details> 
+
+<details> 
+<summary> <b> Practice App Week 3 (01.06.2021 - 07.06.2021) </b></summary>
+
+* **Meetings**
+    
+    Attended three meetings this week.
+    1. [Meeting 15 on 01.06.2021](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-15-Report-01.06.2021): _1 hour 30 minutes_
+    2. [Meeting 16 on 04.06.2021](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-16-Report-04.06.2021) We merged many branches during this meeting. We also wrote "requirements.txt" file: _3 hours 20 minutes_
+    3. [Meeting 17 on 07.06.2021](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-17-Report-07.06.2021): _1 hour 40 minutes_
+   
+</details> 
+
+<details> 
+<summary> <b> Practice App Week 4 (08.06.2021 - 13.06.2021) </b></summary>
+
+* **Meetings**
+    
+    Attended three meetings this week.
+    1. [Meeting 18 on 08.06.2021](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-18-Report-08.06.2021): _1 hour 40 minutes_
+    2. [Meeting 19 on 09.06.2021](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-19-Report-09.06.2021) The front-end branch was merged and we discussed the Deliverables part for practice-app submission: _30 minutes_
+    3. [Meeting 20 on 12.06.2021](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-20-Report-12.06.2021): We distributed tasks for Milestone Report 2. Mustafa and I were responsible for evaluating tools and processes: _30 minutes_
+
+
+
+   
+</details> 
+</details>
