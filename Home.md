@@ -1,6 +1,6 @@
 # Welcome to the wiki of our team!
 ## Description
-This is the wiki for group 9 of CmpE352 Spring 2021.
+This is the wiki for **Group 9** of CmpE 352 Spring 2021.
 
 ## Us
 [Mert Alkan](https://github.com/bounswe/2021SpringGroup9/wiki/Mert-Alkan)
