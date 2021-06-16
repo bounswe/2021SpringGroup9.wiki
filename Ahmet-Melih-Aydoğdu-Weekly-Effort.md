@@ -269,7 +269,7 @@ In this project, I spent a lot of time to research and learn new concepts becaus
 
 ### Tasks
 * **Update Project Implementation in Accordance with the Story Model - 1 hour - Milestone Report - **
-<br> Get,put,delete
+<br /> Get,put,delete
 
 * **Open Pull Request after Implementation - 1 hour - Milestone Report - asdf**
 
