@@ -268,19 +268,19 @@ In this project, I spent a lot of time to research and learn new concepts becaus
 ### Tasks
 * **Update Project Implementation in Accordance with the Story Model - 1 hour - Milestone Report - **
 
-* **Open Pull Request after Implementation - 1 hour - Milestone Report - **
+* **Open Pull Request after Implementation - 1 hour - Milestone Report - asdf**
 
-* **Review Pull Requests - 1 hour - Milestone Report - **
+* **Review Pull Requests - 1 hour - Milestone Report - adsf**
 
-* **Research and Learn Docker and Deployment - 1 hour - Milestone Report - **
+* **Research and Learn Docker and Deployment - 1 hour - Milestone Report - asdf**
 
-* **Implement Swagger UI - 1 hour - Milestone Report - **
+* **Implement Swagger UI - 1 hour - Milestone Report - asdf**
 
-* **Fix Testing Bug - 1 hour - Milestone Report - **
+* **Fix Testing Bug - 1 hour - Milestone Report - asdf**
 
-* **Arrange .env File Location - 1 hour - Milestone Report - **
+* **Arrange .env File Location - 1 hour - Milestone Report - adsf**
 
-* **Update Setting for Deployment - 1 hour - Milestone Report - **
+* **Update Setting for Deployment - 1 hour - Milestone Report - asdf**
 
 </details>
 
@@ -299,21 +299,21 @@ In this project, I spent a lot of time to research and learn new concepts becaus
 
 
 ### Tasks
-* **Write API Documentation - 1 hour - Milestone Report - **
+* **Write API Documentation - 1 hour - Milestone Report - asd**
 
-* **Reivew Front-end Pull Request - 1 hour - Milestone Report - **
+* **Reivew Front-end Pull Request - 1 hour - Milestone Report - asdf**
 
-* **Deploy the Application - 1 hour - Milestone Report - **
+* **Deploy the Application - 1 hour - Milestone Report - sadf**
 
-* **Add Story to Application - 1 hour - Milestone Report - **
+* **Add Story to Application - 1 hour - Milestone Report - asdf**
 
-* **Write Simple Explanation of API for Practice-app Deliverables - 1 hour - Milestone Report - **
+* **Write Simple Explanation of API for Practice-app Deliverables - 1 hour - Milestone Report - sdaf**
 
-* **Prepare Project Plan for Milestone 2 Report - 1 hour - Milestone Report - **
+* **Prepare Project Plan for Milestone 2 Report - 1 hour - Milestone Report - sadf**
 
-* **Complete Work Done Part of Milestone 2 Report - 1 hour - Milestone Report - **
+* **Complete Work Done Part of Milestone 2 Report - 1 hour - Milestone Report - asdf**
 
-* **Write Individual Milestone 2 Report - 1 hour - Milestone Report - **
+* **Write Individual Milestone 2 Report - 1 hour - Milestone Report - adsf**
 
 </details>
 
