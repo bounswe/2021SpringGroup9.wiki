@@ -251,14 +251,24 @@ In this project, I spent a lot of time to research and learn new concepts becaus
 <br> A project plan is made in this meeting. 6 days for implementing functionalities and unittests for them. 2 days given for reviewing code. 3 days are given for implementing the front end of the project. 2 days are given for dockerizing and deploying the application. 1 day is given for preparing the milestone report. Also, Google Maps API is chosen for Map API. I will get the key for Google Maps API and share it with group members. Finally, all of the functionalities and the APIs that will be used in this project are decided. Group members are assigned to these functionalities. As a last note, the functionalities and project plan are different from the final functionalities and project plan. Everything did not go as planned and we had to make changes. Meeting note is [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-14-Report-26.05.2021).
 
 ### Tasks
-* **Get Google API Key - 15 minutes - Code - [Issue #115](https://github.com/bounswe/2021SpringGroup9/issues/115)**
+* **Get Google API Key - 15 minutes - API - [Issue #115](https://github.com/bounswe/2021SpringGroup9/issues/115)**
 <br> I used my credit card to get a Google Maps API key. I shared it with group members. 200 dollars worth of service is free for every month.
 
-* **Learn How to Use Google Maps API - 2 hours - Code - [Issue #]**
+* **Learn How to Use Google Maps API - 2-3 hours - Code**
+<br> My API was about getting the coordinates of the location of the story that is posted and getting the image of the map with a marker on the location. First, I had to learn what functionalities to use in Google Maps API to get the results I want. To get the coordinates, I used Geocoding API and to get the image of the map, I used Static Maps API. I learned how to use these APIs from the following links:
+  * [Geocoding API](https://developers.google.com/maps/documentation/geocoding/overview)
+  * [Static Maps API](https://developers.google.com/maps/documentation/maps-static/overview)
 
-* **Implement Location API Functionality - 2 hours - Code - [Issue #]**
+* **Implement Location API Functionality - 2 hours - Code**
+<br> After learning how to use Google Maps API, Django, and Django REST Framework, it was easy to implement the location API functionality. I created a model for Location so that I can use GenericAPIView and serializer libraries of Django REST Framework. The explanation of this can found in the documentation.
+  * [Location Model](https://github.com/bounswe/2021SpringGroup9/blob/locationAPI-amelih/practice-app/api/models.py), [Location Serializer](https://github.com/bounswe/2021SpringGroup9/blob/locationAPI-amelih/practice-app/api/serializers.py)
+  * Source code can be found [here](https://github.com/bounswe/2021SpringGroup9/blob/locationAPI-amelih/practice-app/api/views/view_locationAPI.py).
+  * Documentation can be found [here](https://github.com/bounswe/2021SpringGroup9/wiki/Location-API).
 
-* **Learn Unittest and Implement - 2 hours - Code - [Issue #]**
+* **Learn Unittest and Implement - 1 hour - Code**
+<br> I watched a YouTube playlist to learn how to implement unittest in Django Application. It was pretty easy so it did not take a lot of time.
+  * [Youtube Playlist](https://www.youtube.com/playlist?list=PLbpAWbHbi5rMF2j5n6imm0enrSD9eQUaM)
+  * Test can be found [here](https://github.com/bounswe/2021SpringGroup9/blob/locationAPI-amelih/practice-app/api/tests/test_locationAPI.py).
 
 </details>
 
@@ -276,22 +286,40 @@ In this project, I spent a lot of time to research and learn new concepts becaus
 <br> In this meeting, the front-end group showed their work. Group members shared their opinion about their work. The deployment group wrote Docker files for the project. To this point, the database of our application was SQLite. In this meeting, we changed it to MySQL because we used MySQL in the docker-compose file. We decided that the front-end group will finish their work and the deployment group will write Dockerrun.aws.json file for deployment. Meeting note is [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-17-Report-07.06.2021).
 
 ### Tasks
-* **Update Project Implementation in Accordance with the Story Model - 1 hour - Milestone Report - ads**
-<br> Get,put,delete
+* **Implement GET, PUT, DELETE for Story Model - 1 hour - Code - [Issue #117](https://github.com/bounswe/2021SpringGroup9/issues/117)**
+<br> After we created a story model for our practice-app. There should be API functionalities for the story model. In this way, we can use the data stored in our application, delete them or update them. Also, unittest for these functionalities should be written. Because I studied Django REST Framework well, this was easy to implement. GenericAPIView and Serializer made it easier. The explanation of these libraries can be found in the documentation.
+  * [Story Model](https://github.com/bounswe/2021SpringGroup9/blob/locationAPI-amelih/practice-app/api/models.py), [Story Serializer](https://github.com/bounswe/2021SpringGroup9/blob/locationAPI-amelih/practice-app/api/serializers.py)
+  * Source code can be found [here](https://github.com/bounswe/2021SpringGroup9/blob/locationAPI-amelih/practice-app/api/views/view_locationAPI.py).
+  * Documentation can be found [here](https://github.com/bounswe/2021SpringGroup9/wiki/Story-API).
+  * Tests can be found [here](https://github.com/bounswe/2021SpringGroup9/blob/locationAPI-amelih/practice-app/api/tests/test_locationAPI.py).
 
-* **Open Pull Request after Implementation - 1 hour - Milestone Report - asdf**
+* **Implement Swagger UI - 2 hour - Code**
+<br> After seeing the message from TA in Discord, I wanted to research and find a way to implement it. When using GenericAPIView and Serializer, Swagger UI can find the endpoints easily and also shows the example response data. However, it cannot find endpoints that connect to a function-based implementation. I researched to solve this issue and find a solution. Using the `api_view` decorator from Django REST Framework solved this issue.
+  * [Swagger UI for Django](https://drf-yasg.readthedocs.io/en/stable/readme.html#usage)
 
-* **Review Pull Requests - 1 hour - Milestone Report - adsf**
+* **Open Pull Request after Implementation - 15 minutes - Pull Request - [Pull Request #130](https://github.com/bounswe/2021SpringGroup9/pull/130)**
+<br> After implementing Location API, API functionalities for Story Model, and Swagger UI, I opened a pull request. Zehranaz Canfes reviewed and asked me to clean unused imports and delete the database file from the pull request. I updated my pull request according to this.
 
-* **Research and Learn Docker and Deployment - 1 hour - Milestone Report - asdf**
+* **Review Pull Requests - 1 hour - Pull Request**
+<br> I reviewed the pull requests of group members. I approved everyone's pull requests. I commented on Melih Özcan's [pull request](https://github.com/bounswe/2021SpringGroup9/pull/129). I think it would be better if it used the tag or title of the story. 
+  * Pull Requests that I reviewed: [#129](https://github.com/bounswe/2021SpringGroup9/pull/129), [#131](https://github.com/bounswe/2021SpringGroup9/pull/131), [#132](https://github.com/bounswe/2021SpringGroup9/pull/132), [#133](https://github.com/bounswe/2021SpringGroup9/pull/133), [#134](https://github.com/bounswe/2021SpringGroup9/pull/134), [#135](https://github.com/bounswe/2021SpringGroup9/pull/135), [#136](https://github.com/bounswe/2021SpringGroup9/pull/136), [#137](https://github.com/bounswe/2021SpringGroup9/pull/137).
 
-* **Implement Swagger UI - 1 hour - Milestone Report - asdf**
+* **Research and Learn Docker - 5 hours - Research and Learning - [Issue #153](https://github.com/bounswe/2021SpringGroup9/issues/153)**
+<br> I attended all the PS sessions about Docker and Deployment. I asked my question about Docker and Deployment. Before docker-compose PS, I studied docker from a tutorial. It was actually an image from Docker Hub and it was very helpful. After attending PS sessions and studying by myself, I was feeling confident about using Docker.
+  * [Docker Tutorial Image](https://hub.docker.com/r/docker/getting-started)
 
-* **Fix Testing Bug - 1 hour - Milestone Report - asdf**
+* **Fix Testing Bug - 1 hour - Bug Resolving - [Pull Request #153](https://github.com/bounswe/2021SpringGroup9/issues/153)**
+<br> When creating docker-compose file for our project, we used MySQL. After that, our tests are started to fail. The reason was MySQL assigning the IDs to stories differently than the previous database. I solved this issue in this pull request by giving expected IDs manually. 
 
-* **Arrange .env File Location - 1 hour - Milestone Report - adsf**
+* **Arrange .env File Location - 30 minutes - Code - [Pull Request #153](https://github.com/bounswe/2021SpringGroup9/issues/153)**
+<br> Before this pull request, ".env" file should be in every folder. I modified the code so that ".env" file should be in the same directory as "manage.py". 
 
-* **Update Setting for Deployment - 1 hour - Milestone Report - asdf**
+* **Update Group Members Code for Swagger UI - 30 minutes - Code - [Pull Request #153](https://github.com/bounswe/2021SpringGroup9/issues/153)**
+<br> If Django REST Framework is not used, endpoints do not appear in Swagger UI. I made a small addition to group members' codes so that their endpoints are visible in Swagger UI as well. The addition was adding `api_view` decorator to functions.
+
+* **Update Setting for Deployment - 30 minutes - Code - [Pull Request #153](https://github.com/bounswe/2021SpringGroup9/issues/153)**
+<br> Some settings should be added to a Django Application so that it is deployable. I watched the following YouTube video to make necessary changes:
+  * [Youtube Video](https://youtu.be/mAeK4Ia4fk8)
 
 </details>
 
@@ -310,6 +338,8 @@ In this project, I spent a lot of time to research and learn new concepts becaus
 
 
 ### Tasks
+* **Research and Learn Deployment - 3 hours - Research and Learning - [Issue #153](https://github.com/bounswe/2021SpringGroup9/issues/153)**
+
 * **Write API Documentation - 1 hour - Milestone Report - asd**
 
 * **Reivew Front-end Pull Request - 1 hour - Milestone Report - asdf**
