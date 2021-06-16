@@ -305,7 +305,7 @@ In this project, I spent a lot of time to research and learn new concepts becaus
   * Pull Requests that I reviewed: [#129](https://github.com/bounswe/2021SpringGroup9/pull/129), [#131](https://github.com/bounswe/2021SpringGroup9/pull/131), [#132](https://github.com/bounswe/2021SpringGroup9/pull/132), [#133](https://github.com/bounswe/2021SpringGroup9/pull/133), [#134](https://github.com/bounswe/2021SpringGroup9/pull/134), [#135](https://github.com/bounswe/2021SpringGroup9/pull/135), [#136](https://github.com/bounswe/2021SpringGroup9/pull/136), [#137](https://github.com/bounswe/2021SpringGroup9/pull/137).
 
 * **Research and Learn Docker - 5 hours - Research and Learning - [Issue #153](https://github.com/bounswe/2021SpringGroup9/issues/153)**
-<br> I attended all the PS sessions about Docker and Deployment. I asked my question about Docker and Deployment. Before docker-compose PS, I studied docker from a tutorial. It was actually an image from Docker Hub and it was very helpful. After attending PS sessions and studying by myself, I was feeling confident about using Docker.
+<br> I attended all the PS sessions about Docker. I asked my questions about Docker. Before docker-compose PS, I studied docker from a tutorial. It was actually an image from Docker Hub and it was very helpful. After attending PS sessions and studying by myself, I was feeling confident about using Docker.
   * [Docker Tutorial Image](https://hub.docker.com/r/docker/getting-started)
 
 * **Fix Testing Bug - 1 hour - Bug Resolving - [Pull Request #153](https://github.com/bounswe/2021SpringGroup9/issues/153)**
@@ -338,21 +338,30 @@ In this project, I spent a lot of time to research and learn new concepts becaus
 
 
 ### Tasks
-* **Research and Learn Deployment - 3 hours - Research and Learning - [Issue #153](https://github.com/bounswe/2021SpringGroup9/issues/153)**
+* **Review Front-end Pull Request - 15 minutes - Review**
+<br> I reviewed the pull request [#162](https://github.com/bounswe/2021SpringGroup9/pull/162) and approved it. It was presented by the front-end group in meeting 18 and it was meeting expectations.
 
-* **Write API Documentation - 1 hour - Milestone Report - asd**
+* **Research and Learn Deployment - 3-4 hours - Research and Learning - [Issue #153](https://github.com/bounswe/2021SpringGroup9/issues/153)**
+<br> I first pushed the image of our application to my Docker Hub. Then, I started to research how to write an AWS JSON file for deployment. However, I found out that if docker-compose file is used, AWS JSON file cannot be used for deployment. A docker-compose file should be used. By using a similar docker-compose file we wrote with the deployment group, I tried to deploy the application to Elastic Beanstalk. It was not successful. After multiple attempts, I still was not successful. I give up and tried to launch an AWS EC2 instance like it was shown in Docker PS and run the docker-compose file in that instance. This time it worked. 
+  * [Docker Image on my Docker Hub](https://hub.docker.com/repository/docker/melihaydogd/practice-app_web)
 
-* **Reivew Front-end Pull Request - 1 hour - Milestone Report - asdf**
+* **Deploy the Application - 30 minutes - Deployment**
+<br> After merging the front-end to master, our application was ready to be deployed. Because I was successful to deploy the application to AWS EC2 instance, I was responsible for deployment. I created the most recent image of our application and pushed it to Docker Hub. Then, I deployed our application to the AWS EC2 instance by using the most recent image.
 
-* **Deploy the Application - 1 hour - Milestone Report - sadf**
+* **Add Story to Application - 15 minutes - Practice-app**
+<br> Because our application and our API functionalities need stories to work, adding a story to the application was everybody's task.
 
-* **Add Story to Application - 1 hour - Milestone Report - asdf**
+* **Write Readme for Practice-app Deliverables - 30 minutes - Practice-app**
+<br> I wrote a readme.txt file for practice-app deliverables to make testing easier. 
 
-* **Write Simple Explanation of API for Practice-app Deliverables - 1 hour - Milestone Report - sdaf**
+* **Write Simple Explanation of API for Practice-app Deliverables - 30 minutes - Practice-app**
+<br> 
 
 * **Prepare Project Plan for Milestone 2 Report - 1 hour - Milestone Report - sadf**
 
 * **Complete Work Done Part of Milestone 2 Report - 1 hour - Milestone Report - asdf**
+
+* **Write API Documentation - 3 hour - Milestone Report - asd**
 
 * **Write Individual Milestone 2 Report - 1 hour - Milestone Report - adsf**
 
