@@ -268,8 +268,8 @@ In this project, I spent a lot of time to research and learn new concepts becaus
 <br> In this meeting, the front-end group showed their work. Group members shared their opinion about their work. The deployment group wrote Docker files for the project. To this point, the database of our application was SQLite. In this meeting, we changed it to MySQL because we used MySQL in the docker-compose file. We decided that the front-end group will finish their work and the deployment group will write Dockerrun.aws.json file for deployment. Meeting note is [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-17-Report-07.06.2021).
 
 ### Tasks
-* **Update Project Implementation in Accordance with the Story Model - 1 hour - Milestone Report - **
-<br /> Get,put,delete
+* **Update Project Implementation in Accordance with the Story Model - 1 hour - Milestone Report - ads**
+<br> Get,put,delete
 
 * **Open Pull Request after Implementation - 1 hour - Milestone Report - asdf**
 
