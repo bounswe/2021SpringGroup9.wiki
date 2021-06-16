@@ -201,3 +201,33 @@
 
 
 </details>
+<details> 
+<summary> <b> Week 12 (08.06.2021 - 15.06.2021) <\b></summary>
+
+- Task: Again attended our group meetings 19 and 20. We closed up the project and distributed the tasks form M2 report.
+    - Duration: (Total) 1 hour.
+    - Type of Work: Weekly Meetings
+    - Relevant links: (Respective meeting report links are on the sidebar.)
+
+- Task: Fixed a bug (Frontend does not give feedback on post creation) on frontend.
+    - Duration: 20 mins
+    - Type of Work: Implementation
+    - Relevant issues: https://github.com/bounswe/2021SpringGroup9/issues/168
+
+- Task: Evaluated some tools for the milestone 2 group report.
+    - Duration: 1 hour 30 mins.
+    - Type of Work: Documentation
+    - Relevant issues: https://github.com/bounswe/2021SpringGroup9/issues/189
+
+- Task: Documented post story API on repository wiki.
+    - Duration: 1 hour.
+    - Type of Work: Documentation
+    - Relevant issues: https://github.com/bounswe/2021SpringGroup9/issues/184
+    - Relevant links: https://github.com/bounswe/2021SpringGroup9/wiki/Post-Story-API
+
+- Task: Done my individual milestone 2 report.
+    - Duration: 3 hours.
+    - Type of Work: Documentation
+    - Relevant issues: 
+
+</details>
