@@ -246,7 +246,9 @@ In this project, I spent a lot of time to research and learn new concepts becaus
 ### Tasks
 * **Get Google API Key - 2 hours - Code - [Issue #]**
 
-* **Implement Location API Functionality and Unittest - 2 hours - Code - [Issue #]**
+* **Implement Location API Functionality - 2 hours - Code - [Issue #]**
+
+* **Learn Unittest and Implement - 2 hours - Code - [Issue #]**
 
 </details>
 
@@ -254,20 +256,65 @@ In this project, I spent a lot of time to research and learn new concepts becaus
 <summary> <b> Week 3 (01.06.2021 - 07.06.2021) </b></summary>
 
 ### Meeting
-* **Arranged Meeting 1 (Meeting 10) - 1 hour and 45 minutes - Meeting** 
+* **Arranged Meeting 1 (Meeting 15) - 1 hour and 30 minutes - Meeting**
+<br> We planned to finish the implementation of APIs at the beginning of this week. However, it did not go as planned. We ran into some problems. We should have created a model for our application to implement the functionalities we wanted. In this meeting, we decided on the model which is Story Model. It will be stored in the database when users post stories. Everybody should implement their functionalities by using this model. Also, we created an environment file to hide keys in the project. This file is shared with group members. We decided that everyone will finish implementing API functionalities and unittests and open pull requests until the next meeting. Lastly, I shared my screen and tried to explain how my implementation works so that group members that face difficulties can understand. I hope I was helpful. Meeting note is [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-15-Report-01.06.2021).
+
+* **Arranged Meeting 2 (Meeting 16) - 3 hour and 20 minutes - Meeting**
+<br> Everybody opened pull requests. In this meeting, all the pull requests are reviewed and merged to master. Group members made comments and ask questions about functionalities. In this way, everybody has an idea of what exactly everyone's functionalities do. When merging, we ran into a big problem. Because everybody implemented their functionalities and unittests to the same file, there were a lot of conflicts that are hard to solve. Everybody reorganized their files and updated their pull requests. View and test folders are created for this purpose. In the end, merging was a lot easier. After merging pull requests, we divided into two groups. One group was responsible for the front end and the other group was responsible for deployment. I was a part of the deployment group. Before finishing the meeting, we talked about how the front end should be. Meeting note is [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-16-Report-04.06.2021).
+
+* **Arranged Meeting 3 (Meeting 17) - 1 hour and 40 minutes - Meeting**
+<br> In this meeting, the front-end group showed their work. Group members shared their opinion about their work. The deployment group wrote Docker files for the project. To this point, the database of our application was SQLite. In this meeting, we changed it to MySQL because we used MySQL in the docker-compose file. We decided that the front-end group will finish their work and the deployment group will write Dockerrun.aws.json file for deployment. Meeting note is [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-17-Report-07.06.2021).
 
 ### Tasks
-* **Project Status part of Executive Summary - 1 hour - Milestone Report - [Issue #95](https://github.com/bounswe/2021SpringGroup9/issues/95)**
+* **Update Project Implementation in Accordance with the Story Model - 1 hour - Milestone Report - **
+
+* **Open Pull Request after Implementation - 1 hour - Milestone Report - **
+
+* **Review Pull Requests - 1 hour - Milestone Report - **
+
+* **Research and Learn Docker and Deployment - 1 hour - Milestone Report - **
+
+* **Implement Swagger UI - 1 hour - Milestone Report - **
+
+* **Fix Testing Bug - 1 hour - Milestone Report - **
+
+* **Arrange .env File Location - 1 hour - Milestone Report - **
+
+* **Update Setting for Deployment - 1 hour - Milestone Report - **
+
 </details>
 
 <details> 
-<summary> <b> Week 4 (08.06.2021 - 10.06.2021) </b></summary>
+<summary> <b> Week 4 (08.06.2021 - 14.06.2021) </b></summary>
 
 ### Meeting
-* **Arranged Meeting 1 (Meeting 10) - 1 hour and 45 minutes - Meeting** 
+* **Arranged Meeting 1 (Meeting 18) - 40 minutes - Meeting**
+<br> A pull request [#148](https://github.com/bounswe/2021SpringGroup9/pull/148) I opened is merged to master. In this branch, I made some addition to APIs so that they are visible on Swagger UI and fix a bug in testing. In this meeting, the front-end group merged all their work into one branch. Then a pull request is opened to merge the branch to master. Everybody should review the pull request before merging. Also, I shared my screen and we tried to deploy the application to an AWS EC2 instance. Everybody in the deployment group was working on deploying the application. Lastly, everybody will start to write their API documentation on Wiki. Meeting note is [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-18-Report-08.06.2021).
+
+* **Arranged Meeting 2 (Meeting 19) - 30 minutes - Meeting**
+<br> In this meeting, we distributed the tasks for practice-app deliverables and we merged the front-end branch. After merging the front-end branch, I was responsible for deploying the application. After the deployment, every group member should add a story. Meeting note is [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-19-Report-09.06.2021).
+
+* **Arranged Meeting 2 (Meeting 20) - 30 minutes - Meeting**
+<br> In this meeting, we distributed the tasks for the milestone 2 report. Also, everybody should complete the work done part in the milestone 2 report. Meeting note is [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-20-Report-12.06.2021).
+
 
 ### Tasks
-* **Project Status part of Executive Summary - 1 hour - Milestone Report - [Issue #95](https://github.com/bounswe/2021SpringGroup9/issues/95)**
+* **Write API Documentation - 1 hour - Milestone Report - **
+
+* **Reivew Front-end Pull Request - 1 hour - Milestone Report - **
+
+* **Deploy the Application - 1 hour - Milestone Report - **
+
+* **Add Story to Application - 1 hour - Milestone Report - **
+
+* **Write Simple Explanation of API for Practice-app Deliverables - 1 hour - Milestone Report - **
+
+* **Prepare Project Plan for Milestone 2 Report - 1 hour - Milestone Report - **
+
+* **Complete Work Done Part of Milestone 2 Report - 1 hour - Milestone Report - **
+
+* **Write Individual Milestone 2 Report - 1 hour - Milestone Report - **
+
 </details>
 
 
