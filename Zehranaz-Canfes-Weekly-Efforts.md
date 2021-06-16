@@ -359,7 +359,7 @@ These weeks were the weeks where I worked on the practice app and learned a lot 
     - **Duration**: 3 hours 20 minutes
     - **Type of Work**: Regular Meeting
 
-* **Meeting #7**: We informed each other about the progress in each team. We decided to open a new PR (improvement) for the changes in the code. Every team will continue to work on their tasks and we will deploy the app after everyone learns AWS. 
+* **Meeting #7**: We informed each other about the progress in each team. We decided to open a new PR ([improvement](https://github.com/bounswe/2021SpringGroup9/pull/148)) for the changes in the code. Every team will continue to work on their tasks and we will deploy the app after everyone learns AWS. 
 
     - **Notes**: [Meeting 17](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-17-Report-07.06.2021). 
     - **Duration**: 40 minutes
@@ -381,5 +381,156 @@ These weeks were the weeks where I worked on the practice app and learned a lot 
 
     - **Duration**: 1 hour 40 minutes
     - **Type of Work**: Regular Meeting
+
+
+1. **Task**: I have created Documentation for the Quotes API and add to [wiki](https://github.com/bounswe/2021SpringGroup9/wiki/Quotes-API). To do that I also made research for other API documentations. The links can be found in [Links for Research](#Links-for-Research).
+
+    - **Duration**: 3 hours
+    - **Type of Work**: Wiki & Research
+
+2. **Task**: I chose an API as an external API and thought about functionalities I can add. I decided to use [FavQs](https://favqs.com/api). 
+
+    - **Duration**: 2 hours
+    - **Type of Work**: Research
+
+3. **Task**: I made a research on APIs and RESTful APIS. I tried to understand how to use them, their definitions, what is expected from us. 
+
+    - **Duration**: 2 hours
+    - **Type of Work**: Research
+
+4. **Task**: I made a research on Researched Django and DjangoREST. I read the documentation and tutorial on them. This took a lot of my time since I didn't have any practice on them before. 
+
+    - **Duration**: 4 hours
+    - **Type of Work**: Research
+
+5. **Task**: I made a research on how to build a Django app and tried to build my app. I got a lot of errors and I had to make research on a lot of topics. I use debug, research methods to finish building the app. 
+
+    - **Duration**: 4 hours
+    - **Type of Work**: Code & Research
+
+6. **Task**: I completed the implementation of Quotes API. 
+
+    - **Duration**: 4 hours
+    - **Type of Work**: Code
+
+7. **Task**: I learned Docker and tried to dockerize the app. I was successful. I asked some of my questions in the meeting and we finished Dockerizing. I had to deal with a lot of problems with the SQL and learned a lot of new ways to fix some bugs. 
+
+    - **Duration**: 4 hours
+    - **Type of Work**: Code & Research
+
+8. **Task**: I researched AWS and tried to deploy the app. I didn't understand some parts of it so we did the deploying in the meeting and I asked some of my questions to Ahmet Melih Aydogdu. 
+
+    - **Duration**: 3 hours
+    - **Type of Work**: Code & Research
+
+9. **Task**: I wrote unit tests and researched how to write the unit tests before I started. 
+
+    - **Duration**: 2 hours
+    - **Type of Work**: Code & Research
+
+10. **Task**: I improved the code and tests of my API. I added more exceptions and messages for the exceptions. Related Pull Request: [Pull Request 164](https://github.com/bounswe/2021SpringGroup9/pull/164).
+
+    - **Duration**: 2 hours
+    - **Type of Work**: Code 
+
+11. **Task**: After deploying the app, some bug occur conserning the Quotes API to return an empty string as result when no quotes is found. But this didn't look good at the web. So, I have changed to code to return a random quote when no quote with the given filter is found. I opened the Pull Request [#182](https://github.com/bounswe/2021SpringGroup9/pull/182).  
+
+    - **Duration**: 2 hours
+    - **Type of Work**: Code & Research
+
+
+## Issues I opened
+
+[#119](https://github.com/bounswe/2021SpringGroup9/issues/119), 
+[#121](https://github.com/bounswe/2021SpringGroup9/issues/121), 
+[#140](https://github.com/bounswe/2021SpringGroup9/issues/140), 
+[#149](https://github.com/bounswe/2021SpringGroup9/issues/149), 
+[#152](https://github.com/bounswe/2021SpringGroup9/issues/152), 
+[#154](https://github.com/bounswe/2021SpringGroup9/issues/154), 
+[#166](https://github.com/bounswe/2021SpringGroup9/issues/166),
+[#178](https://github.com/bounswe/2021SpringGroup9/issues/178), 
+[#179](https://github.com/bounswe/2021SpringGroup9/issues/179),
+[#180](https://github.com/bounswe/2021SpringGroup9/issues/180),
+[#181](https://github.com/bounswe/2021SpringGroup9/issues/181),
+[#183](https://github.com/bounswe/2021SpringGroup9/issues/183),
+[#193](https://github.com/bounswe/2021SpringGroup9/issues/193),
+[#194](https://github.com/bounswe/2021SpringGroup9/issues/194),
+[#214](https://github.com/bounswe/2021SpringGroup9/issues/214)
+
+## The Reviews I have written: 
+
+[#130](https://github.com/bounswe/2021SpringGroup9/pull/130), 
+[#131](https://github.com/bounswe/2021SpringGroup9/pull/131),
+[#132](https://github.com/bounswe/2021SpringGroup9/pull/132),
+[#133](https://github.com/bounswe/2021SpringGroup9/pull/133),
+[#134](https://github.com/bounswe/2021SpringGroup9/pull/134),
+[#135](https://github.com/bounswe/2021SpringGroup9/pull/135),
+[#137](https://github.com/bounswe/2021SpringGroup9/pull/137),
+[#148](https://github.com/bounswe/2021SpringGroup9/pull/148),
+[#162](https://github.com/bounswe/2021SpringGroup9/pull/162),
+[#163](https://github.com/bounswe/2021SpringGroup9/pull/163),
+[#176](https://github.com/bounswe/2021SpringGroup9/pull/176). More details can be found in my Individual Milestone 2 Report. 
+
+## Pull Requests I opened: 
+
+[#136](https://github.com/bounswe/2021SpringGroup9/pull/136), [#164](https://github.com/bounswe/2021SpringGroup9/pull/164), [#182](https://github.com/bounswe/2021SpringGroup9/pull/182. 
+
+
+## Links for Research:
+
+### 1. Django
+
+* https://www.django-rest-framework.org/
+* https://docs.djangoproject.com/en/3.2/releases/3.1/
+* https://www.reddit.com/r/djangolearning/comments/bct4pg/how_to_use_the_arrayfield_in_django_to_store_a/
+* https://docs.djangoproject.com/en/3.2/topics/db/models/
+* https://docs.djangoproject.com/en/3.2/
+* https://docs.djangoproject.com/en/3.2/intro/reusable-apps/
+* https://docs.djangoproject.com/en/3.2/intro/tutorial01/
+* https://docs.djangoproject.com/en/3.2/topics/install/#installing-official-release
+* https://steelkiwi.medium.com/flask-vs-django-how-to-understand-whether-you-need-a-hammer-or-a-toolbox-39b8b3a2e4a5
+* https://www.guru99.com/flask-vs-django.html#:~:text=KEY%20DIFFERENCES%3A,for%20easy%20and%20simple%20projects.
+* https://www.djangoproject.com/
+
+### 2. Docker
+
+* https://hub.docker.com/
+* https://www.digitalocean.com/community/tutorials/how-to-remove-docker-images-containers-and-volumes#:~:text=Remove%20all%20images,docker%20images%20%2Da
+* https://docs.docker.com/
+* https://docs.docker.com/samples/django/
+* https://hub.docker.com/_/mysql
+* https://medium.com/@minghz42/docker-setup-for-django-on-mysql-1f063c9d16a0
+* https://github.com/docker/compose/issues/4126
+* https://medium.com/code-wave/error-starting-userland-proxy-bind-for-0-0-0-0-3306-failed-port-is-already-allocated-docker-f2e430f68346
+* https://realpython.com/django-development-with-docker-compose-and-machine/
+* https://blog.logrocket.com/containerizing-a-simple-django-application-with-docker-and-docker-compose/
+* https://stackoverflow.com/questions/30063907/using-docker-compose-how-to-execute-multiple-commands
+* https://stackoverflow.com/questions/58929215/docker-mysql-connectionerror-unknown-mysql-server-host-db
+* https://docs.docker.com/compose/startup-order/
+* https://www.alibabacloud.com/blog/practical-exercises-for-docker-compose-part-3_594415#:~:text=Demo%20for%20restart%3A%20always&text=container%20continually%20restarting.-,docker%20container%20stop%20your%2Dcontainer%2Did%20does%20not%20stop%20it,zero%20(%20success%20)%20exit%20code.
+* https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/single-container-docker-configuration.html
+* https://www.digitalocean.com/community/tutorials/how-to-configure-a-continuous-integration-testing-environment-with-docker-and-docker-compose-on-ubuntu-14-04
+* https://stackoverflow.com/questions/49597954/testing-django-app-with-docker-compose
+* https://levelup.gitconnected.com/build-and-deploy-a-django-application-using-docker-and-compose-9bf0d8dc5ebb
+* https://mmorejon.io/en/blog/start-django-project-with-docker/
+
+### 3. AWS 
+
+* https://aws.amazon.com/getting-started/hands-on/deploy-docker-containers/
+* https://aws.amazon.com/docker/#:~:text=Docker%20is%20an%20operating%20system%20for%20containers.&text=Docker%20is%20installed%20on%20each,manage%20Docker%20containers%20at%20scale.
+* https://medium.com/saarthi-ai/ec2apachedjango-838e3f6014ab
+* https://aws.amazon.com/getting-started/hands-on/launch-an-app/
+* https://docs.aws.amazon.com/codedeploy/latest/userguide/tutorials-github-deploy-application.html
+* https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/create-deploy-python-django.html
+* https://aws.amazon.com/getting-started/hands-on/deploy-python-application/
+
+### 4. Other
+
+* https://rubygarage.org/blog/most-basic-git-commands-with-examples
+* https://git-scm.com/docs/gittutorial/2.8.6
+* https://www.cs.iupui.edu/~ajharris/240/gitDemo.html#:~:text=git%20checkout%20%5BcommitID%5D%20%2D%20Allows,back%20to%20the%20previous%20state.
+* https://medium.com/@minghz42/docker-setup-for-django-on-mysql-1f063c9d16a0
+* https://www.shubhamdipt.com/blog/django-transfer-data-from-sqlite-to-another-database/
+* https://www.geeksforgeeks.org/difference-between-sqlite-and-postgresql/
 
 </details>
