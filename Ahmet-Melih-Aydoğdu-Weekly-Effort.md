@@ -223,7 +223,7 @@ In this project, I spent a lot of time to research and learn new concepts becaus
 ### Tasks
 * **Research Different Map APIs - 30 minutes - Research**
 
-* **Install Django and Learn - 30 minutes - Research and Learning**
+* **Learn Django and Django REST Framework - 30 minutes - Research and Learning**
 
 * **Functionalities for Project - 30 minutes - Practice App**
 
@@ -246,6 +246,8 @@ In this project, I spent a lot of time to research and learn new concepts becaus
 ### Tasks
 * **Get Google API Key - 2 hours - Code - [Issue #]**
 
+* **Learn How to Use Google Maps API - 2 hours - Code - [Issue #]**
+
 * **Implement Location API Functionality - 2 hours - Code - [Issue #]**
 
 * **Learn Unittest and Implement - 2 hours - Code - [Issue #]**
@@ -267,6 +269,7 @@ In this project, I spent a lot of time to research and learn new concepts becaus
 
 ### Tasks
 * **Update Project Implementation in Accordance with the Story Model - 1 hour - Milestone Report - **
+<br> Get,put,delete
 
 * **Open Pull Request after Implementation - 1 hour - Milestone Report - asdf**
 
