@@ -220,6 +220,22 @@
 
 * **Meeting Reports**
     1. Wrote meeting report for Meeting 13 and shared on Wiki: _30 minutes_
+
+* **Research & Learning**
+    1. Researched how REST APIs work: _1 hour_
+
+       Sources: 
+        * https://www.youtube.com/watch?v=lsMQRaeKNDk
+        * https://stackoverflow.blog/2020/03/02/best-practices-for-rest-api-design/
+
+    2. Learned basics of Django and Django REST Frameworks: _2 hours 30 minutes_
+        
+       Sources:
+        * https://www.django-rest-framework.org/
+        * https://docs.djangoproject.com/en/3.2/
+
+    3. I explored several third-party APIs: _2 hours_
+    
    
 </details> 
 
