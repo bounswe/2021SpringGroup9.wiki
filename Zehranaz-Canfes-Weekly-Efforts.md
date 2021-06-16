@@ -349,36 +349,31 @@ These weeks were the weeks where I worked on the practice app and learned a lot 
 
 * **Meeting #5**: We talked about how to build the database. But since this doesn't effect our code too much and with Django we don't need to change files except settings.py, we decided to postpone this decision. We can use MySQL or PostgreSQL. Since everybody wrote their own model at first, we decided to create one that is in common in everyone's code. We made a model for Story and pushed it to the master branch in the meeting. We discovered that some API keys were public in our repository. So, we changed those keys and put the API keys in the .env file. We decided to be finished with the API implementation and testing by Thursday and open PRs by then. 
 
-Notes: [Meeting 15](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-15-Report-01.06.2021). 
-
+    - **Notes**: [Meeting 15](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-15-Report-01.06.2021). 
     - **Duration**: 1 hour 30 minutes
     - **Type of Work**: Regular Meeting
 
 * **Meeting #6**: Everyone showed and explained their REST APIs and we discussed what is necessary for the practice app and what is not. We decided to organize the story posting feature and use Swagger more. Some of us, including me, implemented other models for the use of the API, we decided to include them also in the database. We have finished reviewing the PRs. The most of time, we struggled with merging the views. After 3-4 merges, we understood that our approach was wrong, so everyone created views and tests folder and put their Python code under them. This way, number of conflicts decreased. We decided to add requirements.txt, I took that responsibility and we decided to split into two groups: Frontend and Docker. 
 
-Notes: [Meeting 16](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-16-Report-04.06.2021). 
-
+    - **Notes**: [Meeting 16](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-16-Report-04.06.2021). 
     - **Duration**: 3 hours 20 minutes
     - **Type of Work**: Regular Meeting
 
 * **Meeting #7**: We informed each other about the progress in each team. We decided to open a new PR (improvement) for the changes in the code. Every team will continue to work on their tasks and we will deploy the app after everyone learns AWS. 
 
-Notes: [Meeting 17](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-17-Report-07.06.2021). 
-
+    - **Notes**: [Meeting 17](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-17-Report-07.06.2021). 
     - **Duration**: 40 minutes
     - **Type of Work**: Regular Meeting
 
 * **Meeting #8**: Some of us added new DocStrings to their codes so that it can be seen from Swagger. We opened PR for the Frontend and will review it and then merge it. We merged the improvement branch to master. We tried to deploy the app to AWS and were successful. We will wait for the frontend to finish and then deploy the whole app. I opened a wiki page for [documentation](https://github.com/bounswe/2021SpringGroup9/wiki/Practice-App---API-Documentation) and written my documentation there. 
 
-Notes: [Meeting 18](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-18-Report-08.06.2021). 
-
+    - **Notes**: [Meeting 18](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-18-Report-08.06.2021). 
     - **Duration**: 1 hour 40 minutes
     - **Type of Work**: Regular Meeting
 
 * **Meeting #9**: We talked about the practice app deliverables and planned what is needed. Everyone will write their own part to a Google Docs sheet. We merged front end branch to the master. 
 
-Notes: [Meeting 19](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-19-Report-09.06.2021).
-
+    - **Notes**: [Meeting 19](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-19-Report-09.06.2021).
     - **Duration**: 1 hour 30 minutes
     - **Type of Work**: Regular Meeting
 
