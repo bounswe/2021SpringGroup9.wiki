@@ -383,7 +383,7 @@ These weeks were the weeks where I worked on the practice app and learned a lot 
     - **Type of Work**: Regular Meeting
 
 
-1. **Task**: I have created Documentation for the Quotes API and add to [wiki](https://github.com/bounswe/2021SpringGroup9/wiki/Quotes-API). To do that I also made research for other API documentations. The links can be found in [Links for Research](#Links-for-Research).
+1. **Task**: I have created Documentation for the Quotes API and add to [wiki](https://github.com/bounswe/2021SpringGroup9/wiki/Quotes-API). To do that I also made research for other API documentations. The links can be found in [Links for Research](#Links-for-Research). [Issue 152](https://github.com/bounswe/2021SpringGroup9/issues/152).
 
     - **Duration**: 3 hours
     - **Type of Work**: Wiki & Research
@@ -398,7 +398,7 @@ These weeks were the weeks where I worked on the practice app and learned a lot 
     - **Duration**: 2 hours
     - **Type of Work**: Research
 
-4. **Task**: I made a research on Researched Django and DjangoREST. I read the documentation and tutorial on them. This took a lot of my time since I didn't have any practice on them before. 
+4. **Task**: I made a research on Researched Django and DjangoREST. I read the documentation and tutorial on them. This took a lot of my time since I didn't have any practice on them before. [Issue 121](https://github.com/bounswe/2021SpringGroup9/issues/121). 
 
     - **Duration**: 4 hours
     - **Type of Work**: Research
@@ -408,32 +408,32 @@ These weeks were the weeks where I worked on the practice app and learned a lot 
     - **Duration**: 4 hours
     - **Type of Work**: Code & Research
 
-6. **Task**: I completed the implementation of Quotes API. 
+6. **Task**: I completed the implementation of Quotes API. [Issue 119](https://github.com/bounswe/2021SpringGroup9/issues/119).
 
     - **Duration**: 4 hours
     - **Type of Work**: Code
 
-7. **Task**: I learned Docker and tried to dockerize the app. I was successful. I asked some of my questions in the meeting and we finished Dockerizing. I had to deal with a lot of problems with the SQL and learned a lot of new ways to fix some bugs. 
+7. **Task**: I learned Docker and tried to dockerize the app. I was successful. I asked some of my questions in the meeting and we finished Dockerizing. I had to deal with a lot of problems with the SQL and learned a lot of new ways to fix some bugs. [Issue 149](https://github.com/bounswe/2021SpringGroup9/issues/149).
 
     - **Duration**: 4 hours
     - **Type of Work**: Code & Research
 
-8. **Task**: I researched AWS and tried to deploy the app. I didn't understand some parts of it so we did the deploying in the meeting and I asked some of my questions to Ahmet Melih Aydogdu. 
+8. **Task**: I researched AWS and tried to deploy the app. I didn't understand some parts of it so we did the deploying in the meeting and I asked some of my questions to Ahmet Melih Aydogdu. [Issue 154](https://github.com/bounswe/2021SpringGroup9/issues/154).
 
     - **Duration**: 3 hours
     - **Type of Work**: Code & Research
 
-9. **Task**: I wrote unit tests and researched how to write the unit tests before I started. 
+9. **Task**: I wrote unit tests and researched how to write the unit tests before I started. [Issue 119](https://github.com/bounswe/2021SpringGroup9/issues/119).
 
     - **Duration**: 2 hours
     - **Type of Work**: Code & Research
 
-10. **Task**: I improved the code and tests of my API. I added more exceptions and messages for the exceptions. Related Pull Request: [Pull Request 164](https://github.com/bounswe/2021SpringGroup9/pull/164).
+10. **Task**: I improved the code and tests of my API. I added more exceptions and messages for the exceptions. Related Pull Request: [Pull Request 164](https://github.com/bounswe/2021SpringGroup9/pull/164). [Issue 166](https://github.com/bounswe/2021SpringGroup9/issues/166).
 
     - **Duration**: 2 hours
     - **Type of Work**: Code 
 
-11. **Task**: After deploying the app, some bug occur conserning the Quotes API to return an empty string as result when no quotes is found. But this didn't look good at the web. So, I have changed to code to return a random quote when no quote with the given filter is found. I opened the Pull Request [#182](https://github.com/bounswe/2021SpringGroup9/pull/182).  
+11. **Task**: After deploying the app, some bug occur conserning the Quotes API to return an empty string as result when no quotes is found. But this didn't look good at the web. So, I have changed to code to return a random quote when no quote with the given filter is found. I opened the Pull Request [#182](https://github.com/bounswe/2021SpringGroup9/pull/182).  [Issue 183](https://github.com/bounswe/2021SpringGroup9/issues/183).
 
     - **Duration**: 2 hours
     - **Type of Work**: Code & Research
@@ -442,6 +442,36 @@ These weeks were the weeks where I worked on the practice app and learned a lot 
 
     - **Duration**: 3o minutes
     - **Type of Work**: Wiki
+
+13. **Task**: I have converted the .md file of the milestone 2 report to pdf and sent it to the group for submission. 
+
+    - **Duration**: 3o minutes
+    - **Type of Work**: Milestone 2
+
+14. **Task**: I have written the individual Milestone 2 Report. [Issue 180](https://github.com/bounswe/2021SpringGroup9/issues/180).
+
+    - **Duration**: 5.5 hours
+    - **Type of Work**: Milestone 2
+
+15. **Task**: I have written the Executive Summary of Milestone 2 Report. [Issue 193](https://github.com/bounswe/2021SpringGroup9/issues/193).
+
+    - **Duration**: 5.5 hours
+    - **Type of Work**: Milestone 2
+
+16. **Task**: I have created a table for my main efforts in the first deliverable of Milestone 2 Report. [Issue 178](https://github.com/bounswe/2021SpringGroup9/issues/178). 
+
+    - **Duration**: 45 minutes
+    - **Type of Work**: Milestone 2
+
+17. **Task**: I added some stories to the practice app deployed version, and tested it. [Issue 181](https://github.com/bounswe/2021SpringGroup9/issues/181)
+
+    - **Duration**: 20 minutes
+    - **Type of Work**: Practice App
+
+18. **Task**: I have written the Conclusion of Milestone 2 Report. [Issue 194](https://github.com/bounswe/2021SpringGroup9/issues/194).
+
+    - **Duration**: 30 minutes
+    - **Type of Work**: Milestone 2
 
 
 ## Issues I opened
