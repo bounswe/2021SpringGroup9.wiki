@@ -278,7 +278,43 @@
     1. [Meeting 15 on 01.06.2021](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-15-Report-01.06.2021): _1 hour 30 minutes_
     2. [Meeting 16 on 04.06.2021](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-16-Report-04.06.2021) We merged many branches during this meeting. We also wrote "requirements.txt" file: _3 hours 20 minutes_
     3. [Meeting 17 on 07.06.2021](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-17-Report-07.06.2021): _1 hour 40 minutes_
-   
+
+* **Research & Learning**
+
+    1. I learned how unit tests should be written: _1 hour_
+
+       Sources:
+       * https://docs.djangoproject.com/en/dev/internals/contributing/writing-code/unit-tests/
+       * https://www.guru99.com/unit-testing-guide.html
+       * https://stackoverflow.com/questions/1257560/when-is-a-test-not-a-unit-test
+
+* **Coding**
+    1. I developed Translation API for practice-app: _4 hours_
+
+        Related Issues: [Issue #110](https://github.com/bounswe/2021SpringGroup9/issues/110)
+
+    2. I wrote tests for my API functionality: _1 hour_
+
+       Related Issues: [Issue #128](https://github.com/bounswe/2021SpringGroup9/issues/128)
+
+* **Code Review**
+
+    I reviewed 7 pull requests: _1 hour 30 minutes_
+
+     1. [#129](https://github.com/bounswe/2021SpringGroup9/pull/129)
+
+     2. [#130](https://github.com/bounswe/2021SpringGroup9/pull/130)
+
+     3. [#132](https://github.com/bounswe/2021SpringGroup9/pull/132) There was a mistake about HTTP Status codes and I warned my friend.
+
+     4. [#133](https://github.com/bounswe/2021SpringGroup9/pull/133)
+
+     5. [#134](https://github.com/bounswe/2021SpringGroup9/pull/134) Binary files were pushed. I wrote a comment on this.
+
+     6. [#136](https://github.com/bounswe/2021SpringGroup9/pull/136)
+
+     7. [#137](https://github.com/bounswe/2021SpringGroup9/pull/137)
+
 </details> 
 
 <details> 
