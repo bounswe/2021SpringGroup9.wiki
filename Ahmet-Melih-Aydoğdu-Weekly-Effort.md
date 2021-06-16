@@ -222,17 +222,24 @@ In this project, I spent a lot of time to research and learn new concepts becaus
 
 ### Tasks
 * **Research Different Map APIs - 30 minutes - Research**
+<br> I looked at the services both Yandex Maps API and Google Maps API offers. Google Maps API offers more than Yandex and Yandex expects users to meet a couple of conditions. I think Google Maps API is superior.
+  * [Google Maps API](https://developers.google.com/maps)
+  * [Yandex Maps API](https://yandex.com.tr/dev/maps/commercial/)
 
-* **Learn Django and Django REST Framework - 30 minutes - Research and Learning**
+* **Learn Django and Django REST Framework - 6-8 hours - Research and Learning - [Issue #116](https://github.com/bounswe/2021SpringGroup9/issues/116)**
+<br> I followed the videos and tutorials in the issue. Especially, the tutorials on Django's websites are very useful. They helped me a lot when implementing my API functionality.
 
 * **Functionalities for Project - 30 minutes - Practice App**
+<br> In meeting 13, we decided that everybody should think about functionalities for the project. I researched some external APIs. I thought Twitter API and Instagram API can work well with our practice-app.
 
-* **Review Knowledge on Git - ?? - Learning**
+* **Review Knowledge on Git - 3 hours - Learning**
+<br> I attended all the PS sessions. Also, I worked on a dummy GitHub repo to understand better. I wanted to figure out how reset and revert commands work. After studying Git, I was confident about using Git.
 
-* **AWS and Dockerization - 1 hour - Research and Learning**
+* **AWS and Dockerization - 30 minutes - Research and Learning**
+<br> I installed docker. Also, I sign up Docker Hub and AWS Console.
 
-* **Contact TA to Arrage a Meeting - 10 minutes - Communication**
-
+* **Contact TA to Arrage a Meeting - 5 minutes - Communication**
+<br> I send an email to TA to talk about the project. 
 
 </details>
 
@@ -244,7 +251,8 @@ In this project, I spent a lot of time to research and learn new concepts becaus
 <br> A project plan is made in this meeting. 6 days for implementing functionalities and unittests for them. 2 days given for reviewing code. 3 days are given for implementing the front end of the project. 2 days are given for dockerizing and deploying the application. 1 day is given for preparing the milestone report. Also, Google Maps API is chosen for Map API. I will get the key for Google Maps API and share it with group members. Finally, all of the functionalities and the APIs that will be used in this project are decided. Group members are assigned to these functionalities. As a last note, the functionalities and project plan are different from the final functionalities and project plan. Everything did not go as planned and we had to make changes. Meeting note is [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-14-Report-26.05.2021).
 
 ### Tasks
-* **Get Google API Key - 2 hours - Code - [Issue #]**
+* **Get Google API Key - 15 minutes - Code - [Issue #115](https://github.com/bounswe/2021SpringGroup9/issues/115)**
+<br> I used my credit card to get a Google Maps API key. I shared it with group members. 200 dollars worth of service is free for every month.
 
 * **Learn How to Use Google Maps API - 2 hours - Code - [Issue #]**
 
