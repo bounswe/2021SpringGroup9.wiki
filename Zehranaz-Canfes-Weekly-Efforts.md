@@ -438,6 +438,11 @@ These weeks were the weeks where I worked on the practice app and learned a lot 
     - **Duration**: 2 hours
     - **Type of Work**: Code & Research
 
+12. **Task**: I have organized the wiki page and sidebar. I have added emojis and changed the order of the pages in the sidebar. 
+
+    - **Duration**: 3o minutes
+    - **Type of Work**: Wiki
+
 
 ## Issues I opened
 
@@ -473,12 +478,18 @@ These weeks were the weeks where I worked on the practice app and learned a lot 
 
 ## Pull Requests I opened: 
 
-[#136](https://github.com/bounswe/2021SpringGroup9/pull/136), [#164](https://github.com/bounswe/2021SpringGroup9/pull/164), [#182](https://github.com/bounswe/2021SpringGroup9/pull/182. 
+[#136](https://github.com/bounswe/2021SpringGroup9/pull/136), [#164](https://github.com/bounswe/2021SpringGroup9/pull/164), [#182](https://github.com/bounswe/2021SpringGroup9/pull/182). 
 
+## Pages that I edited
+
+* [Milestone 2 Report](https://github.com/bounswe/2021SpringGroup9/blob/master/deliverables/M2_Group9.pdf)
+* [Documentation](https://github.com/bounswe/2021SpringGroup9/wiki/Practice-App---API-Documentation)
+* [Quotes API Documentation](https://github.com/bounswe/2021SpringGroup9/wiki/Quotes-API)
+* [Meeting 16](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-16-Report-04.06.2021)
 
 ## Links for Research:
 
-### 1. Django
+### Django
 
 * https://www.django-rest-framework.org/
 * https://docs.djangoproject.com/en/3.2/releases/3.1/
@@ -492,7 +503,7 @@ These weeks were the weeks where I worked on the practice app and learned a lot 
 * https://www.guru99.com/flask-vs-django.html#:~:text=KEY%20DIFFERENCES%3A,for%20easy%20and%20simple%20projects.
 * https://www.djangoproject.com/
 
-### 2. Docker
+### Docker
 
 * https://hub.docker.com/
 * https://www.digitalocean.com/community/tutorials/how-to-remove-docker-images-containers-and-volumes#:~:text=Remove%20all%20images,docker%20images%20%2Da
