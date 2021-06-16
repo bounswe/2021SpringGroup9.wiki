@@ -183,13 +183,13 @@
 
 * **Evaluation of Tools and Processes**
     
-     1. I wrote an evaluation of tools and processes part(4.) in [Milestone Report 1](https://github.com/bounswe/2021SpringGroup9/blob/master/deliverables/M1-Group9.pdf):  _3 hours 10 minutes_
+    1. I wrote an evaluation of tools and processes part(4.) in [Milestone Report 1](https://github.com/bounswe/2021SpringGroup9/blob/master/deliverables/M1-Group9.pdf):  _3 hours 10 minutes_
 
      Related Issues: [Issue #92](https://github.com/bounswe/2021SpringGroup9/issues/92)
 
 * **Thinking on Next Steps**
      
-      1. I thought what our next steps can be and did some research : _35 minutes_ 
+    1. I thought what our next steps can be and did some research : _35 minutes_ 
  
 * **Documenting Individual Work**
     
@@ -199,7 +199,7 @@
 
 * **Editing Communication Plan**
     
-      1. I added routine TA meetings to our communication plan: _5 minutes_
+    1. I added routine TA meetings to our communication plan: _5 minutes_
 
 
 
@@ -234,7 +234,7 @@
         * https://www.django-rest-framework.org/
         * https://docs.djangoproject.com/en/3.2/
 
-    3. I explored several third-party APIs: _2 hours_
+    
     
    
 </details> 
@@ -247,6 +247,24 @@
     Attended a meeting this week.
     1. [Meeting 14 on 26.05.2021](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-14-Report-26.05.2021) We determined deadlines for each task and made a project plan. We selected an API functionality for everyone, but later we did not implement most of them because we could not find third-party APIs providing what we needed:  _1 hour 15 minutes_
 
+* **Research & Learning**
+    1. I researched the functionalities of Instagram API, later learned that it does not support the operations we discussed at Meeting 14: _1 hour_
+
+       Sources:
+          * https://css-tricks.com/everything-need-know-instagram-api-integration/
+          * https://developers.facebook.com/docs/instagram-api/
+          * https://developers.facebook.com/docs/instagram-api/guides/hashtag-search/
+
+
+    2. I explored several third-party APIs: _2 hours_
+
+    3. I decided to use [IBM Watson Language Translator API](https://cloud.ibm.com/apidocs/language-translator) and learned its usage: _1 hour_ 
+
+* **Coding**
+    1. I started writing code to send a request for translation to IBM Watson Language Translator API: _30 minutes_
+
+       Related Issues: [Issue #110](https://github.com/bounswe/2021SpringGroup9/issues/110)
+ 
 
    
 </details> 
