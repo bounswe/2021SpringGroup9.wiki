@@ -323,7 +323,7 @@ These are not entirely free so we decided on draw.io.
 
 </details>
 
-<details> <summary> <b> Milestone 2 (18.05.2021 - 13.06.2021) </b> </summary>
+<details> <summary> <b>  Practice App (18.05.2021 - 13.06.2021) </b> </summary>
 
 These weeks were the weeks where I worked on the practice app and learned a lot of new tools. 
 
