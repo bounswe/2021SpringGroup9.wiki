@@ -382,17 +382,20 @@ These weeks were the weeks where I worked on the practice app and learned a lot 
     - **Duration**: 1 hour 40 minutes
     - **Type of Work**: Regular Meeting
 
-1. **Task**: I have created Documentation for the Quotes API and add to [wiki](https://github.com/bounswe/2021SpringGroup9/wiki/Quotes-API). To do that I also made research for other API documentations. The links can be found in [Links for Research](#Links-for-Research). [Issue 152](https://github.com/bounswe/2021SpringGroup9/issues/152).
-
-2. **Task**: I have created Documentation for the Quotes API and add to [wiki](https://github.com/bounswe/2021SpringGroup9/wiki/Quotes-API). To do that I also made research for other API documentations. The links can be found in [Links for Research](#Links-for-Research). [Issue 152](https://github.com/bounswe/2021SpringGroup9/issues/152).
-
-    - **Duration**: 3 hours
-    - **Type of Work**: Wiki & Research
-
-3. **Task**: I chose an API as an external API and thought about functionalities I can add. I decided to use [FavQs](https://favqs.com/api). 
+1. **Task**: I have made a research on Twitter API and how to use as we decided in Meeting 3. However, I had seen that Twitter wants an application in order to be used. I have researched and understood that this application can take a few weeks to result. Then, I started to search for alternatives. Similarly, Instagram, Pinterest, Facebook, SnapChat and many more known social media apps require an application for the process. And since we have a limited time, we decided to use different external APIs and everybody found one for their own. I used the GitHub link shared in the general CmpE 352 Channel: [Public APIs](https://github.com/public-apis/public-apis). 
 
     - **Duration**: 2 hours
     - **Type of Work**: Research
+
+2. **Task**: I chose an API as an external API from  [Public APIs](https://github.com/public-apis/public-apis) and thought about functionalities I can add. I decided to use [FavQs](https://favqs.com/api). 
+
+    - **Duration**: 2 hours
+    - **Type of Work**: Research
+
+3. **Task**: I have created Documentation for the Quotes API and add to [wiki](https://github.com/bounswe/2021SpringGroup9/wiki/Quotes-API). To do that I also made research for other API documentations. The links can be found in [Links for Research](#Links-for-Research). [Issue 152](https://github.com/bounswe/2021SpringGroup9/issues/152).
+
+    - **Duration**: 3 hours
+    - **Type of Work**: Wiki & Research
 
 4. **Task**: I made a research on APIs and RESTful APIS. I tried to understand how to use them, their definitions, what is expected from us. 
 
