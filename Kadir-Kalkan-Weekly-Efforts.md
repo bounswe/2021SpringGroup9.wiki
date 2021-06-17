@@ -106,6 +106,84 @@
    * Type of Work: Report and organizing wiki  
 
 </details>
+<details> 
+<summary> <b> Week 3 (13.04.2021 - 20.04.2021) </b></summary>
+
+
+* i.
+
+   * Task: Team meeting
+
+   * Explanation: I attended 2 meetings this week. The first meeting was customer meeting and the second meeting was group meeting. I couldn'tattend the third meeting beacuse I was sick.
+
+   * Links: [Meeting 1](https://github.com/bounswe/2021SpringGroup9/wiki/Customer-Meeting-1-Report-14.04.2021), [Meeting 2](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-5-Report-15.04.2021)
+
+   * Duration: 120 mins
+
+   * Type of Work: Group work
+
+* ii.
+
+   * Task: Creating Mockups [Issue #68](https://github.com/bounswe/2021SpringGroup9/issues/68)
+
+   * Explanation: We created mockups for viewing posts scenario with myfriends. Then I wrote the texts in these mockups
+
+   * Link: [Viewing-Posts-Scenario-&-Mockup](https://github.com/bounswe/2021SpringGroup9/wiki/Viewing-Posts-Scenario-&-Mockup)
+
+   * Duration: 180 mins
+
+   * Type of Work: Organizing wiki
+
+* iii.
+
+   * Task: Reporting personal effort
+
+   * Explanation: I created this page thanks to the Dillinger.
+
+   * Duration: 10 mins
+
+   * Type of Work: Report and organizing wiki
+
+</details> 
+
+<details> 
+<summary> <b> Week 4 (20.04.2021 - 30.04.2021) </b></summary>
+
+* i.
+  * Task: Team meeting
+  * Explanation: I attended 4 meetings for this task. One of the meetings was with assistant and the other three meetings were group meeting.
+  * Group meeting reports links: [Meeting 7](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-7-Report-21.04.2021),[Meeting 8](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-8-Report-25.04.2021)
+  * Duration: Meeting 7: 70 mins Meeting 8: 90 mins Meeting 9: 145 mins Total: 305 mins
+  * Type of Work: Group work
+* ii.
+  * Task: Creating class diagram Issue #76
+  * Explanation: I created classes for report and follow. Then we combined all classes in meeting 9 and created class diagram.
+  * Link: [Class Diagram](https://github.com/bounswe/2021SpringGroup9/wiki/Class-Diagram)
+  * Duration: 40 mins
+  * Type of Work: Organizing wiki
+* iii.
+  * Task: Creating sequence diagramIssue#76
+  * Explanation: I created sequence diagram for create post.
+  * Link: [Sequence Diagrams](https://github.com/bounswe/2021SpringGroup9/wiki/Sequence-Diagrams)
+  * Duration: 50 mins
+  * Type of Work: Organizing wiki
+* iv.
+  * Task: Researching about UML Issue#88
+  * Explanation: After the feedback of our assistant in the meeting we decided that we need to learn more about UML use case, class diagram, sequence diagrams. Therefore I watched some videos and looked documentations in order to learn more about this topic. Then, in the group meeting we created use case diagram and class diagram. Also we updated the sequence diagrams.
+  * Duration: 90 mins
+  * Type of Work: Research
+* v.
+  * Task: Updating sequence diagram Issue #76
+  * Explanation: In the meeting with assistant we learned that we need to fix some problems in our sequence diagrams and make them more similar with each other. Therefore in the group meeting we maked some changes in sequence diagrams. Then, I update my sequence diagram bit more to make similar it with other sequence diagrams.
+  * Link: [Sequence Diagrams](https://github.com/bounswe/2021SpringGroup9/wiki/Sequence-Diagrams)
+  * Duration: 15 mins
+  * Type of Work: Organizing wiki
+* vi.
+  * Task: Reporting personal effort
+  * Explanation: I created this page thanks to the Dillinger.
+  * Duration: 20 mins
+  * Type of Work: Report and organizing wiki
+</details>
 <details>
 <summary> <b> Week 7 (03.05.2021- 09.05.2021) </b></summary> 
 
