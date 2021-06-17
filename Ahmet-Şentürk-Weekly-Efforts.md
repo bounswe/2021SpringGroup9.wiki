@@ -153,6 +153,26 @@ The details of the meeting: [here](https://github.com/bounswe/2021SpringGroup9/w
 
 
 <details> 
+<summary> <b> Week 2 (25.05.2021 - 31.05.2021) </b></summary>
+
+### Meeting
+* **Arranged Meeting 1 (Meeting 14) - 2 hour and 15 minutes - Meeting** 
+<br> We have made the draft of our project plan for Milestone 2. The details of the plan and the meeting can be found [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-14-Report-26.05.2021).
+
+### Tasks
+
+* **Implement COVID-19 API Functionality - 5 hours - [Issue #115](https://github.com/bounswe/2021SpringGroup9/issues/115)**
+<br> I have first got familiar with the Rapid API and sent some requests to the [COVID-19 API](https://rapidapi.com/api-sports/api/covid-193) that I have selected as the functionality that I was going to implement. Later, I have searched for the HTTP Response error types. After figuring out all the details, I have implemented the functionality successfully.
+  * Source code of the views that I have implemented can be found [here](https://github.com/bounswe/2021SpringGroup9/blob/master/practice-app/api/views/views_covidAPI.py).
+
+* **Learn Unittest and Implement - 2 hours**
+<br> Firstly my teammate Ömer Barış Erkek showed me the basics of unittesting. Then my other teammate Ahmet Melih Aydoğdu advised me to watch a YouTube playlist that teaches the basic implementation of the unittest in Django Application.
+  * [Youtube Playlist](https://www.youtube.com/playlist?list=PLbpAWbHbi5rMF2j5n6imm0enrSD9eQUaM)
+  * Source code of the unittest that I have implemented can be found [here](https://github.com/bounswe/2021SpringGroup9/blob/master/practice-app/api/tests/test_covidAPI.py)
+
+</details>
+
+<details> 
 <summary> <b> Week 3 (01.06.2021 - 07.06.2021) </b></summary>
 
 ### Meeting
