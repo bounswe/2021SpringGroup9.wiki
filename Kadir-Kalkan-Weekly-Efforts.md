@@ -156,24 +156,24 @@
   * Duration: Meeting 7: 70 mins Meeting 8: 90 mins Meeting 9: 145 mins Total: 305 mins
   * Type of Work: Group work
 * ii.
-  * Task: Creating class diagram Issue #76
+  * Task: Creating class diagram [Issue #76](https://github.com/bounswe/2021SpringGroup9/issues/76)
   * Explanation: I created classes for report and follow. Then we combined all classes in meeting 9 and created class diagram.
   * Link: [Class Diagram](https://github.com/bounswe/2021SpringGroup9/wiki/Class-Diagram)
   * Duration: 40 mins
   * Type of Work: Organizing wiki
 * iii.
-  * Task: Creating sequence diagramIssue#76
+  * Task: Creating sequence diagram [Issue #76](https://github.com/bounswe/2021SpringGroup9/issues/76)
   * Explanation: I created sequence diagram for create post.
   * Link: [Sequence Diagrams](https://github.com/bounswe/2021SpringGroup9/wiki/Sequence-Diagrams)
   * Duration: 50 mins
   * Type of Work: Organizing wiki
 * iv.
-  * Task: Researching about UML Issue#88
+  * Task: Researching about UML [Issue#88](https://github.com/bounswe/2021SpringGroup9/issues/88)
   * Explanation: After the feedback of our assistant in the meeting we decided that we need to learn more about UML use case, class diagram, sequence diagrams. Therefore I watched some videos and looked documentations in order to learn more about this topic. Then, in the group meeting we created use case diagram and class diagram. Also we updated the sequence diagrams.
   * Duration: 90 mins
   * Type of Work: Research
 * v.
-  * Task: Updating sequence diagram Issue #76
+  * Task: Updating sequence diagram [Issue #76](https://github.com/bounswe/2021SpringGroup9/issues/76)
   * Explanation: In the meeting with assistant we learned that we need to fix some problems in our sequence diagrams and make them more similar with each other. Therefore in the group meeting we maked some changes in sequence diagrams. Then, I update my sequence diagram bit more to make similar it with other sequence diagrams.
   * Link: [Sequence Diagrams](https://github.com/bounswe/2021SpringGroup9/wiki/Sequence-Diagrams)
   * Duration: 15 mins
@@ -212,7 +212,133 @@ was with assistant and the other three meetings were group meeting.
    * Task: Reporting personal effort
    * Explanation: I created this page and report my personal efforts.
    * Duration: 25 mins 
-   * Type of Work: Report and organizing wiki     
+   * Type of Work: Report and organizing wiki  
+</details>  
+<details> 
+<summary> <b> Practice App Efforts </b></summary>
+
+<details> 
+<summary> <b> Practice App Week 1 (18.05.2021 - 24.05.2021) </b></summary>
+
+* i.
+   * Task: Team meeting
+   * Explanation: I attended 1 group meeting in this week.
+   * Group meeting reports links: [Meeting 13](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-13-Report-22.05.2021)
+   * Duration: 105 mins
+   * Type of Work: Group work 
+
+
+* **Research & Learning**
+    1. Researched how REST APIs work: _1 hour_
+
+       Sources: 
+        * https://www.youtube.com/watch?v=lsMQRaeKNDk
+        * https://stackoverflow.blog/2020/03/02/best-practices-for-rest-api-design/
+
+    2. Learned basics of Django and Django REST Frameworks: _2 hours 30 minutes_
+        
+       Sources:
+        * https://www.django-rest-framework.org/
+        * https://docs.djangoproject.com/en/3.2/
+
+    
+    
+   
+</details> 
+
+<details> 
+<summary> <b> Practice App Week 2 (25.05.2021 - 31.05.2021) </b></summary>
+
+* **Meetings**
+    
+    Attended a meeting this week.
+    1. [Meeting 14 on 26.05.2021](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-14-Report-26.05.2021) We determined deadlines for each task and made a project plan. We selected an API functionality for everyone, but later we did not implement most of them because we could not find third-party APIs providing what we needed:  _1 hour 15 minutes_
+
+* **Research & Learning**
+    1. I researched the functionalities of Instagram API, later learned that it does not support the operations we discussed at Meeting 14: _1 hour_
+
+       Sources:
+          * https://css-tricks.com/everything-need-know-instagram-api-integration/
+          * https://developers.facebook.com/docs/instagram-api/
+          * https://developers.facebook.com/docs/instagram-api/guides/hashtag-search/
+
+
+    2. I explored several third-party APIs: _2 hours_
+
+    3. I decided to use [IBM Watson Language Translator API](https://cloud.ibm.com/apidocs/language-translator) and learned its usage: _1 hour_ 
+
+* **Coding**
+    1. I started writing code to send a request for translation to IBM Watson Language Translator API: _30 minutes_
+
+       Related Issues: [Issue #110](https://github.com/bounswe/2021SpringGroup9/issues/110)
+ 
+
+   
+</details> 
+
+<details> 
+<summary> <b> Practice App Week 3 (01.06.2021 - 07.06.2021) </b></summary>
+
+* **Meetings**
+    
+    Attended three meetings this week.
+    1. [Meeting 15 on 01.06.2021](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-15-Report-01.06.2021): _1 hour 30 minutes_
+    2. [Meeting 16 on 04.06.2021](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-16-Report-04.06.2021) We merged many branches during this meeting. We also wrote "requirements.txt" file: _3 hours 20 minutes_
+    3. [Meeting 17 on 07.06.2021](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-17-Report-07.06.2021): _1 hour 40 minutes_
+
+* **Research & Learning**
+
+    1. I learned how unit tests should be written: _1 hour_
+
+       Sources:
+       * https://docs.djangoproject.com/en/dev/internals/contributing/writing-code/unit-tests/
+       * https://www.guru99.com/unit-testing-guide.html
+       * https://stackoverflow.com/questions/1257560/when-is-a-test-not-a-unit-test
+
+* **Coding**
+    1. I developed Translation API for practice-app: _4 hours_
+
+        Related Issues: [Issue #110](https://github.com/bounswe/2021SpringGroup9/issues/110)
+
+    2. I wrote tests for my API functionality: _1 hour_
+
+       Related Issues: [Issue #128](https://github.com/bounswe/2021SpringGroup9/issues/128)
+
+* **Code Review**
+
+    I reviewed 7 pull requests: _1 hour 30 minutes_
+
+     1. [#129](https://github.com/bounswe/2021SpringGroup9/pull/129)
+
+     2. [#130](https://github.com/bounswe/2021SpringGroup9/pull/130)
+
+     3. [#132](https://github.com/bounswe/2021SpringGroup9/pull/132) There was a mistake about HTTP Status codes and I warned my friend.
+
+     4. [#133](https://github.com/bounswe/2021SpringGroup9/pull/133)
+
+     5. [#134](https://github.com/bounswe/2021SpringGroup9/pull/134) Binary files were pushed. I wrote a comment on this.
+
+     6. [#136](https://github.com/bounswe/2021SpringGroup9/pull/136)
+
+     7. [#137](https://github.com/bounswe/2021SpringGroup9/pull/137)
+
+</details> 
+
+<details> 
+<summary> <b> Practice App Week 4 (08.06.2021 - 13.06.2021) </b></summary>
+
+* **Meetings**
+    
+    Attended three meetings this week.
+    1. [Meeting 18 on 08.06.2021](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-18-Report-08.06.2021): _1 hour 40 minutes_
+    2. [Meeting 19 on 09.06.2021](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-19-Report-09.06.2021) The front-end branch was merged and we discussed the Deliverables part for practice-app submission: _30 minutes_
+    3. [Meeting 20 on 12.06.2021](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-20-Report-12.06.2021): We distributed tasks for Milestone Report 2. Mustafa and I were responsible for evaluating tools and processes: _30 minutes_
+
+
+
+   
+</details> 
+ 
   
        
 
