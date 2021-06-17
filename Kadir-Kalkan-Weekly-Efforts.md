@@ -214,131 +214,38 @@ was with assistant and the other three meetings were group meeting.
    * Duration: 25 mins 
    * Type of Work: Report and organizing wiki  
 </details>  
+</details>
 <details> 
-<summary> <b> Practice App Efforts </b></summary>
-
-<details> 
-<summary> <b> Practice App Week 1 (18.05.2021 - 24.05.2021) </b></summary>
-
-* i.
-   * Task: Team meeting
-   * Explanation: I attended 1 group meeting in this week.
-   * Group meeting reports links: [Meeting 13](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-13-Report-22.05.2021)
-   * Duration: 105 mins
-   * Type of Work: Group work 
+<summary> <b> Practice App Project (18.05.2021 - 10.06.2021) </b></summary>
 
 
-* **Research & Learning**
-    1. Researched how REST APIs work: _1 hour_
+<br>
 
-       Sources: 
-        * https://www.youtube.com/watch?v=lsMQRaeKNDk
-        * https://stackoverflow.blog/2020/03/02/best-practices-for-rest-api-design/
 
-    2. Learned basics of Django and Django REST Frameworks: _2 hours 30 minutes_
-        
-       Sources:
-        * https://www.django-rest-framework.org/
-        * https://docs.djangoproject.com/en/3.2/
-
-    
-    
-   
-</details> 
 
 <details> 
-<summary> <b> Practice App Week 2 (25.05.2021 - 31.05.2021) </b></summary>
+<summary> <b> Week 1 (18.05.2021 - 24.05.2021) </b></summary>
 
-* **Meetings**
-    
-    Attended a meeting this week.
-    1. [Meeting 14 on 26.05.2021](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-14-Report-26.05.2021) We determined deadlines for each task and made a project plan. We selected an API functionality for everyone, but later we did not implement most of them because we could not find third-party APIs providing what we needed:  _1 hour 15 minutes_
+### Meeting
+* **Arranged Meeting 1 (Meeting 13) - 1 hour and 45 minutes - Meeting** 
+<br> we decided on framework we will use in practice app. [Meeting 13](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-13-Report-22.05.2021).
 
-* **Research & Learning**
-    1. I researched the functionalities of Instagram API, later learned that it does not support the operations we discussed at Meeting 14: _1 hour_
+### Tasks
+* **Research Different APIs - 45 minutes [Issue #120](https://github.com/bounswe/2021SpringGroup9/issues/120)**
+<br> In the meeting we decided that I will implement a functionality that gets nearby places' photos by Google Maps API. I have found this [website](https://developers.google.com/maps/documentation/places/web-service/photos) and learned how it works
 
-       Sources:
-          * https://css-tricks.com/everything-need-know-instagram-api-integration/
-          * https://developers.facebook.com/docs/instagram-api/
-          * https://developers.facebook.com/docs/instagram-api/guides/hashtag-search/
+* **Learn Django and Django REST Framework - 7 hours [Issue #144](https://github.com/bounswe/2021SpringGroup9/issues/144)**
+<br> I learned Django and REST Framework from Django website. [Link 1](https://www.django-rest-framework.org/tutorial/1-serialization/) [Link 2](https://docs.djangoproject.com/en/3.2/intro/tutorial01/).
 
 
-    2. I explored several third-party APIs: _2 hours_
-
-    3. I decided to use [IBM Watson Language Translator API](https://cloud.ibm.com/apidocs/language-translator) and learned its usage: _1 hour_ 
-
-* **Coding**
-    1. I started writing code to send a request for translation to IBM Watson Language Translator API: _30 minutes_
-
-       Related Issues: [Issue #110](https://github.com/bounswe/2021SpringGroup9/issues/110)
- 
-
-   
-</details> 
-
-<details> 
-<summary> <b> Practice App Week 3 (01.06.2021 - 07.06.2021) </b></summary>
-
-* **Meetings**
-    
-    Attended three meetings this week.
-    1. [Meeting 15 on 01.06.2021](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-15-Report-01.06.2021): _1 hour 30 minutes_
-    2. [Meeting 16 on 04.06.2021](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-16-Report-04.06.2021) We merged many branches during this meeting. We also wrote "requirements.txt" file: _3 hours 20 minutes_
-    3. [Meeting 17 on 07.06.2021](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-17-Report-07.06.2021): _1 hour 40 minutes_
-
-* **Research & Learning**
-
-    1. I learned how unit tests should be written: _1 hour_
-
-       Sources:
-       * https://docs.djangoproject.com/en/dev/internals/contributing/writing-code/unit-tests/
-       * https://www.guru99.com/unit-testing-guide.html
-       * https://stackoverflow.com/questions/1257560/when-is-a-test-not-a-unit-test
-
-* **Coding**
-    1. I developed Translation API for practice-app: _4 hours_
-
-        Related Issues: [Issue #110](https://github.com/bounswe/2021SpringGroup9/issues/110)
-
-    2. I wrote tests for my API functionality: _1 hour_
-
-       Related Issues: [Issue #128](https://github.com/bounswe/2021SpringGroup9/issues/128)
-
-* **Code Review**
-
-    I reviewed 7 pull requests: _1 hour 30 minutes_
-
-     1. [#129](https://github.com/bounswe/2021SpringGroup9/pull/129)
-
-     2. [#130](https://github.com/bounswe/2021SpringGroup9/pull/130)
-
-     3. [#132](https://github.com/bounswe/2021SpringGroup9/pull/132) There was a mistake about HTTP Status codes and I warned my friend.
-
-     4. [#133](https://github.com/bounswe/2021SpringGroup9/pull/133)
-
-     5. [#134](https://github.com/bounswe/2021SpringGroup9/pull/134) Binary files were pushed. I wrote a comment on this.
-
-     6. [#136](https://github.com/bounswe/2021SpringGroup9/pull/136)
-
-     7. [#137](https://github.com/bounswe/2021SpringGroup9/pull/137)
-
-</details> 
-
-<details> 
-<summary> <b> Practice App Week 4 (08.06.2021 - 13.06.2021) </b></summary>
-
-* **Meetings**
-    
-    Attended three meetings this week.
-    1. [Meeting 18 on 08.06.2021](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-18-Report-08.06.2021): _1 hour 40 minutes_
-    2. [Meeting 19 on 09.06.2021](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-19-Report-09.06.2021) The front-end branch was merged and we discussed the Deliverables part for practice-app submission: _30 minutes_
-    3. [Meeting 20 on 12.06.2021](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-20-Report-12.06.2021): We distributed tasks for Milestone Report 2. Mustafa and I were responsible for evaluating tools and processes: _30 minutes_
+</details>
 
 
 
-   
-</details> 
- 
+
+
+
+</details>
   
        
 
