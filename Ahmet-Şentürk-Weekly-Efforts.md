@@ -145,7 +145,26 @@ The details of the meeting: [here](https://github.com/bounswe/2021SpringGroup9/w
 <summary> <b> Practice App Project (18.05.2021 - 10.06.2021) </b></summary>
 
 
+<br>
+I have gathered all the things I have done for Milestone 2 under this section. You can see all the information week by week below.
+<br><br>
 
+<details> 
+<summary> <b> Week 1 (18.05.2021 - 24.05.2021) </b></summary>
+
+### Meeting
+* **Arranged Meeting 1 (Meeting 13) - 1 hour and 45 minutes - Meeting** 
+<br> We have decided on the framework and the technologies that we will use/need to complete the practice-app project. Meeting note is [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-13-Report-22.05.2021).
+
+### Tasks
+* **Research Different APIs - 1 hour**
+<br> I have scanned some free APIs that I can implement into our practice-app project. I have found this [website](https://rapidapi.com/marketplace), offering heaps of different APIs. I have registered to this website to get a free API key and tried out a couple of different APIs
+
+* **Learn Django and Django REST Framework - 6-8 hours**
+<br> I have created a dummy Django project and followed the videos and tutorials from the [official Django website](https://docs.djangoproject.com/en/3.2/intro/tutorial01/).
+
+
+</details>
 
 
 
