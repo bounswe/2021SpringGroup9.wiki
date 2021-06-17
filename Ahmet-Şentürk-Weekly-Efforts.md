@@ -147,4 +147,39 @@ The details of the meeting: [here](https://github.com/bounswe/2021SpringGroup9/w
 
 
 
+
+
+<details> 
+<summary> <b> Week 4 (08.06.2021 - 14.06.2021) </b></summary>
+
+### Meeting
+* **Arranged Meeting 1 (Meeting 18) - 40 minutes**
+<br> We have merged all sub fronend branches into one branch and opened a pull request to merge the branch to master. Meeting note is [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-18-Report-08.06.2021).
+
+* **Arranged Meeting 2 (Meeting 19) - 30 minutes**
+<br> We have distributed the requirements for practice-app deliverables among the group members and we have merged the front-end branch into the master. Meeting note is [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-19-Report-09.06.2021).
+
+* **Arranged Meeting 2 (Meeting 20) - 30 minutes**
+<br> We have distributed the tasks for the milestone 2 report Meeting note is [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-20-Report-12.06.2021).
+
+
+### Tasks
+* **Create a Frontend Page - 2 hours - [Issue #155](https://github.com/bounswe/2021SpringGroup9/issues/155)**
+<br> We have distributed the work (frontend and deployment of the application) among the group members, my task was to help developing the frontend. I have developed a frontend that displays the information extracted from COVID-19 API and Location API. Before writing the code I first needed to learn the fundamentals of HTML and javascript. My teammate Mert Alkan helped me to go thorough the basics of HTML, he also created the baseline of our frontend code. I implemented my code on top of that.
+A [decent tutorial](https://www.youtube.com/watch?v=Iy4niMCsbEE&ab_channel=TheNetNinja) about how HTML templates can be implemented using Django framework 
+
+
+* **Add Story to Application - 15 minutes - [Issue #197](https://github.com/bounswe/2021SpringGroup9/issues/197)**
+<br> To able to test our application and our API functionalities, each group member added a story to our application.
+
+* **Write Individual Efforts to Milestone 2 Report - 30 minutes - [Issue #172](https://github.com/bounswe/2021SpringGroup9/issues/172)**
+<br> I wrote down my individual efforts into our group Milestone 2 report. The report can be seen [here](https://github.com/bounswe/2021SpringGroup9/blob/master/deliverables/M2_Group9.pdf)
+
+* **Write API Documentation - 3 hours - [Issue #207](https://github.com/bounswe/2021SpringGroup9/issues/207)**
+<br> I documented the COVID-19 API that I have implemented for the practice-app. I created a documentation wiki page for the COVID-19 API, see [here](https://github.com/bounswe/2021SpringGroup9/wiki/COVID-19-API).
+
+* **Write Individual Milestone 2 Report - 4 hours - [Issue #204](https://github.com/bounswe/2021SpringGroup9/issues/204)**
+<br> I wrote down all my efforts during Milestone 2 process in a given format.
+
+</details>
 </details>
