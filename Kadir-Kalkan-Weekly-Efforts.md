@@ -240,6 +240,50 @@ was with assistant and the other three meetings were group meeting.
 
 </details>
 
+<details> 
+<summary> <b> Week 2 (25.05.2021 - 31.05.2021) </b></summary>
+
+### Meeting
+* **Arranged Meeting 1 (Meeting 14) - 2 hour and 15 minutes - Meeting** 
+<br> We have made the draft of our project plan for Milestone 2. [Meeting 14 Report](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-14-Report-26.05.2021).
+
+### Tasks
+
+* **Implement City API Functionality - 6 hours - [Issue #142](https://github.com/bounswe/2021SpringGroup9/issues/142)**
+<br> I changed my functionality get nearby places photos to get nearby cities. I find this API from RapidAPI. I have first got familiar with it. Then, I have searched for the HTTP Response error types. Fİnally, I have implemented the functionality.
+  * Source code can be found [here](https://github.com/bounswe/2021SpringGroup9/blob/master/practice-app/api/views/view_cityAPI.py).
+
+* **Learn Unittest and Implement - 1.5 hours**
+<br> I made some research about UNittest and implemented it.
+  * Source code of the unittest that I have implemented can be found [here](https://github.com/bounswe/2021SpringGroup9/blob/master/practice-app/api/tests/test_cityAPI.py)
+
+</details>
+
+<details> 
+<summary> <b> Week 3 (01.06.2021 - 07.06.2021) </b></summary>
+
+### Meeting
+* **Arranged Meeting 1 (Meeting 15) - 1 hour and 30 minutes - Meeting**
+<br> We have created an environment file to hide the API keys in the project. Also talked about database. [Meeting 15 Notes](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-15-Report-01.06.2021).
+
+* **Arranged Meeting 2 (Meeting 16) - 3 hour and 20 minutes - Meeting**
+<br> We have reviewed all of the pull requests and merged the requests into the master branch. We had a problem when merging but sloved it. You can see the solution with [Issue #140](https://github.com/bounswe/2021SpringGroup9/issues/140). We have divided it into two groups: frontend and deployment. I was assigned to the frontend group. [Meeting 16 Notes](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-16-Report-04.06.2021).
+
+* **Arranged Meeting 3 (Meeting 17) - 1 hour and 40 minutes**
+<br> We moved from SQLite to MySql because of the Docker and deployment. [Meeting 17 Notes](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-17-Report-07.06.2021).
+
+### Tasks
+
+* **Open Pull Request after Implementation - 20 minutes - [Pull Request #137](https://github.com/bounswe/2021SpringGroup9/pull/137)**
+<br> After implementing the City API, I have opened a pull request to merge the functionality into master branch.
+
+* **Reorganize File Organization for Easier Merge - 30 minutes - [Issue #140](https://github.com/bounswe/2021SpringGroup9/issues/140)**
+<br> When merging pull request we had a problem.Therefore, to prevent this problem, we have reorganized the file names and folders before merging the pull requests.
+
+* **Review Pull Requests - 1 hour**
+<br> I reviewed the pull requests of group members. Almost all of the codes implemented by our team were working therefore I've approved everyone's pull requests.
+
+</details>
 
 
 
