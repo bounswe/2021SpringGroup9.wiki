@@ -211,6 +211,10 @@ A [decent tutorial](https://www.youtube.com/watch?v=Iy4niMCsbEE&ab_channel=TheNe
 * **Write API Documentation - 3 hours - [Issue #207](https://github.com/bounswe/2021SpringGroup9/issues/207)**
 <br> I documented the COVID-19 API that I have implemented for the practice-app. I created a documentation wiki page for the COVID-19 API, see [here](https://github.com/bounswe/2021SpringGroup9/wiki/COVID-19-API).
 
+* **Modifications on COVID-19 Functionality - 1 hour**
+<br> I have used GeoDB Cities API to extract the country of the story’s location. But to send requests to GeoDB Cities API I have used the same API key with my teammate Kadir. Later, we have noticed that the API allows only 1 request per second for a key.
+To handle the problem, I have subscribed to GeoDB Cities API, and we have modified the code according to it. We then deployed our practice-app with the newest version of our repository.
+
 * **Write Individual Milestone 2 Report - 4 hours - [Issue #204](https://github.com/bounswe/2021SpringGroup9/issues/204)**
 <br> I wrote down all my efforts during Milestone 2 process in a given format.
 
