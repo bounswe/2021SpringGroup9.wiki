@@ -149,12 +149,45 @@ The details of the meeting: [here](https://github.com/bounswe/2021SpringGroup9/w
 
 
 
+
+
+
+<details> 
+<summary> <b> Week 3 (01.06.2021 - 07.06.2021) </b></summary>
+
+### Meeting
+* **Arranged Meeting 1 (Meeting 15) - 1 hour and 30 minutes - Meeting**
+<br> We have talked out our database and models. We also have created an environment file to hide the API keys in the project. This file is shared with group members. Meeting note is [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-15-Report-01.06.2021).
+
+* **Arranged Meeting 2 (Meeting 16) - 3 hour and 20 minutes - Meeting**
+<br> We have reviewed all of the pull requests and merged the requests into the master branch. We have encountered a problem but solved it quickly, see [Issue #140](https://github.com/bounswe/2021SpringGroup9/issues/140). We have divided it into two groups: frontend and deployment. I was assigned to the frontend group. Meeting note is [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-16-Report-04.06.2021).
+
+* **Arranged Meeting 3 (Meeting 17) - 1 hour and 40 minutes**
+<br> We have decided on how the frontend of the application should look. We have also moved from SQLite to MySql because of the Docker and deployment. Meeting note is [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-17-Report-07.06.2021).
+
+### Tasks
+
+* **Open Pull Request after Implementation - 15 minutes - [Pull Request #134](https://github.com/bounswe/2021SpringGroup9/pull/134)**
+<br> After implementing the COVID-19 API, I have opened a pull request to merge the functionality into master branch.
+
+* **Reorganize File Organization for Easier Merge - 30 minutes - [Issue #140](https://github.com/bounswe/2021SpringGroup9/issues/140)**
+<br> While merging the functionalities implemented by each group member into the master branch we have encountered conflicts since every one of us has written the functionalities in python files with the same name. So in order to prevent this from happening, we have reorganized the file names and folders before merging the pull requests.
+
+* **Review Pull Requests - 1 hour**
+<br> I reviewed the pull requests of group members. I've left comments if there was anything that I could not figure out by myself, but almost all of the codes implemented by our team were self-explanatory so I've approved everyone's pull requests.
+  * Pull Requests that I reviewed: [#129](https://github.com/bounswe/2021SpringGroup9/pull/129),[#130](https://github.com/bounswe/2021SpringGroup9/pull/130), [#131](https://github.com/bounswe/2021SpringGroup9/pull/131), [#132](https://github.com/bounswe/2021SpringGroup9/pull/132),  [#134](https://github.com/bounswe/2021SpringGroup9/pull/134), [#135](https://github.com/bounswe/2021SpringGroup9/pull/135), [#136](https://github.com/bounswe/2021SpringGroup9/pull/136), [#137](https://github.com/bounswe/2021SpringGroup9/pull/137).
+
+</details>
+
+
+
+
 <details> 
 <summary> <b> Week 4 (08.06.2021 - 14.06.2021) </b></summary>
 
 ### Meeting
 * **Arranged Meeting 1 (Meeting 18) - 40 minutes**
-<br> We have merged all sub fronend branches into one branch and opened a pull request to merge the branch to master. Meeting note is [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-18-Report-08.06.2021).
+<br> We have merged all sub frontend branches into one branch and opened a pull request to merge the branch to master. Meeting note is [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-18-Report-08.06.2021).
 
 * **Arranged Meeting 2 (Meeting 19) - 30 minutes**
 <br> We have distributed the requirements for practice-app deliverables among the group members and we have merged the front-end branch into the master. Meeting note is [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-19-Report-09.06.2021).
@@ -165,8 +198,8 @@ The details of the meeting: [here](https://github.com/bounswe/2021SpringGroup9/w
 
 ### Tasks
 * **Create a Frontend Page - 2 hours - [Issue #155](https://github.com/bounswe/2021SpringGroup9/issues/155)**
-<br> We have distributed the work (frontend and deployment of the application) among the group members, my task was to help developing the frontend. I have developed a frontend that displays the information extracted from COVID-19 API and Location API. Before writing the code I first needed to learn the fundamentals of HTML and javascript. My teammate Mert Alkan helped me to go thorough the basics of HTML, he also created the baseline of our frontend code. I implemented my code on top of that.
-A [decent tutorial](https://www.youtube.com/watch?v=Iy4niMCsbEE&ab_channel=TheNetNinja) about how HTML templates can be implemented using Django framework 
+<br> We have distributed the work (frontend and deployment of the application) among the group members, my task was to help to develop the frontend. I have developed a frontend that displays the information extracted from COVID-19 API and Location API. Before writing the code I first needed to learn the fundamentals of HTML and javascript. My teammate Mert Alkan helped me to go through the basics of HTML, he also created the baseline of our frontend code. I implemented my code on top of that.
+A [decent tutorial](https://www.youtube.com/watch?v=Iy4niMCsbEE&ab_channel=TheNetNinja) about how HTML templates can be implemented using the Django framework 
 
 
 * **Add Story to Application - 15 minutes - [Issue #197](https://github.com/bounswe/2021SpringGroup9/issues/197)**
