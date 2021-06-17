@@ -244,6 +244,46 @@ was with assistant and the other three meetings were group meeting.
 
 
 
+<details> 
+<summary> <b> Week 4 (08.06.2021 - 14.06.2021) </b></summary>
+
+### Meeting
+* **Arranged Meeting 1 (Meeting 18) - 40 minutes**
+<br> We have merged all sub frontend branches into one branch and opened a pull request to merge the branch to master. [Meeting 18](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-18-Report-08.06.2021).
+
+* **Arranged Meeting 2 (Meeting 19) - 30 minutes**
+<br> We have distributed the requirements for practice-app deliverables among the group members and we have merged the front-end branch into the master. [Meeting 19](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-19-Report-09.06.2021).
+
+* **Arranged Meeting 3 (Meeting 20) - 30 minutes**
+<br> We have distributed the tasks for the milestone 2 report [Meeting 12](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-20-Report-12.06.2021).
+
+
+### Tasks
+* **Create a Frontend Page - 2.5 hours - [Issue #156](https://github.com/bounswe/2021SpringGroup9/issues/156)**
+<br> We have distributed the work (frontend and deployment of the application) among the group members, I was in frontend team. I first learned HTLM. Then I have developed a frontend that displays the information extracted from City API, Nearby Places API and Joke API. 
+
+* **Create API Documentation - 3.5 hours - [Issue #175](https://github.com/bounswe/2021SpringGroup9/issues/175)**
+<br> I created a documentation wiki page for the City API. [Documentation](https://github.com/bounswe/2021SpringGroup9/wiki/City-API).
+
+* **Add Story to the Deoplyed Application - 15 minutes - [Issue #174](https://github.com/bounswe/2021SpringGroup9/issues/174)**
+<br> I added a story named "Awesome London" to the deployed app.
+
+* **Write Individual Efforts to Milestone 2 Report - 45 minutes - [Issue #213](https://github.com/bounswe/2021SpringGroup9/issues/213)**
+<br> I wrote my individual efforts to the Milestone 2 report. The report can be seen [here](https://github.com/bounswe/2021SpringGroup9/blob/master/deliverables/M2_Group9.pdf)
+
+* **Write 'URI of your deployed project' section of Milestone 2 Report - 1.5 hours - [Issue #192](https://github.com/bounswe/2021SpringGroup9/issues/192)**
+<br> I wrote this part to the Milestone 2. The report can be seen [here](https://github.com/bounswe/2021SpringGroup9/blob/master/deliverables/M2_Group9.pdf)
+
+* **Create Pull Request for the bug fix in the deployed app - 45 hour [Issue #177](https://github.com/bounswe/2021SpringGroup9/issues/177)**
+<br> There was a bug in deployed app because of the City API and Covid API. They try to get response at the same time but GeoBD cities API allows one request per second. We fixes it with Ahmet.
+
+* **Write Individual Milestone 2 Report - 5 hours - [Issue #191](https://github.com/bounswe/2021SpringGroup9/issues/191)**
+<br> I wrote all my efforts for practice app.
+
+</details>
+
+
+
 
 </details>
   
