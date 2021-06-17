@@ -304,7 +304,7 @@ In this project, I spent a lot of time to research and learn new concepts becaus
 <br> I reviewed the pull requests of group members. I approved everyone's pull requests. I commented on Melih Özcan's [pull request](https://github.com/bounswe/2021SpringGroup9/pull/129). I think it would be better if it used the tag or title of the story. 
   * Pull Requests that I reviewed: [#129](https://github.com/bounswe/2021SpringGroup9/pull/129), [#131](https://github.com/bounswe/2021SpringGroup9/pull/131), [#132](https://github.com/bounswe/2021SpringGroup9/pull/132), [#133](https://github.com/bounswe/2021SpringGroup9/pull/133), [#134](https://github.com/bounswe/2021SpringGroup9/pull/134), [#135](https://github.com/bounswe/2021SpringGroup9/pull/135), [#136](https://github.com/bounswe/2021SpringGroup9/pull/136), [#137](https://github.com/bounswe/2021SpringGroup9/pull/137).
 
-* **Research and Learn Docker - 5 hours - Research and Learning - [Issue #153](https://github.com/bounswe/2021SpringGroup9/issues/153)**
+* **Research and Learn Docker - 6 hours - Research and Learning - [Issue #153](https://github.com/bounswe/2021SpringGroup9/issues/153)**
 <br> I attended all the PS sessions about Docker. I asked my questions about Docker. Before docker-compose PS, I studied docker from a tutorial. It was actually an image from Docker Hub and it was very helpful. After attending PS sessions and studying by myself, I was feeling confident about using Docker.
   * [Docker Tutorial Image](https://hub.docker.com/r/docker/getting-started)
 
@@ -341,7 +341,7 @@ In this project, I spent a lot of time to research and learn new concepts becaus
 * **Review Front-end Pull Request - 15 minutes - Review**
 <br> I reviewed the pull request [#162](https://github.com/bounswe/2021SpringGroup9/pull/162) and approved it. It was presented by the front-end group in meeting 18 and it was meeting expectations.
 
-* **Research and Learn Deployment - 3-4 hours - Research and Learning - [Issue #153](https://github.com/bounswe/2021SpringGroup9/issues/153)**
+* **Research and Learn Deployment - 4 hours - Research and Learning - [Issue #153](https://github.com/bounswe/2021SpringGroup9/issues/153)**
 <br> I first pushed the image of our application to my Docker Hub. Then, I started to research how to write an AWS JSON file for deployment. However, I found out that if docker-compose file is used, AWS JSON file cannot be used for deployment. A docker-compose file should be used. By using a similar docker-compose file we wrote with the deployment group, I tried to deploy the application to Elastic Beanstalk. It was not successful. After multiple attempts, I still was not successful. I give up and tried to launch an AWS EC2 instance like it was shown in Docker PS and run the docker-compose file in that instance. This time it worked. 
   * [Docker Image on my Docker Hub](https://hub.docker.com/repository/docker/melihaydogd/practice-app_web)
 
