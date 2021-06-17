@@ -185,7 +185,7 @@
   * Type of Work: Report and organizing wiki
 </details>
 <details>
-<summary> <b> Week 7 (03.05.2021- 09.05.2021) </b></summary> 
+<summary> <b> Week 5 (03.05.2021- 09.05.2021) </b></summary> 
 
 * i.
    * Task: Team meeting
