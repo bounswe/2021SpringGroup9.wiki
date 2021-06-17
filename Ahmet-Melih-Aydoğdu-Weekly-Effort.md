@@ -355,15 +355,23 @@ In this project, I spent a lot of time to research and learn new concepts becaus
 <br> I wrote a readme.txt file for practice-app deliverables to make testing easier. 
 
 * **Write Simple Explanation of API for Practice-app Deliverables - 30 minutes - Practice-app**
-<br> 
+<br> I explained my API and its functionality in Practice-app deliverables report.
 
-* **Prepare Project Plan for Milestone 2 Report - 1 hour - Milestone Report - sadf**
+* **Prepare Project Plan for Milestone 2 Report - 1 hour - Milestone Report - [Issue #197](https://github.com/bounswe/2021SpringGroup9/issues/197)**
+<br> I prepared a project plan for Milestone 2 report according to what we have done for Practice-app.
+  * [Milestone 2 Report](https://github.com/bounswe/2021SpringGroup9/blob/master/deliverables/M2_Group9.pdf)
 
-* **Complete Work Done Part of Milestone 2 Report - 1 hour - Milestone Report - asdf**
+* **Complete Work Done Part of Milestone 2 Report - 30 minutes - Milestone Report - [Issue #197](https://github.com/bounswe/2021SpringGroup9/issues/197)**
+<br> I wrote my work done part of Milestone 2 report.
+  * [Milestone 2 Report](https://github.com/bounswe/2021SpringGroup9/blob/master/deliverables/M2_Group9.pdf)
 
-* **Write API Documentation - 3 hour - Milestone Report - asd**
+* **Write API Documentation - 4 hour - Wiki and Documentation**
+<br> I documented the APIs that I implemented. I created a documentation page for Location API and Story API(GET, PUT, DELETE).
+  * [Location API](https://github.com/bounswe/2021SpringGroup9/wiki/Location-API)
+  * [Story API(GET, PUT, DELETE)](https://github.com/bounswe/2021SpringGroup9/wiki/Story-API)
 
-* **Write Individual Milestone 2 Report - 1 hour - Milestone Report - adsf**
+* **Write Individual Milestone 2 Report - 3-4 hour - Milestone Report - [Issue #198](https://github.com/bounswe/2021SpringGroup9/issues/198)**
+<br> I wrote the individual report as best as I can. It was difficult for me to stay in front of the computer due to a health problem.
 
 </details>
 
