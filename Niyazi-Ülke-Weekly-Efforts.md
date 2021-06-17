@@ -275,18 +275,21 @@
 * **Meetings**
     
     Attended three meetings this week.
-    1. [Meeting 15 on 01.06.2021](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-15-Report-01.06.2021): _1 hour 30 minutes_
-    2. [Meeting 16 on 04.06.2021](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-16-Report-04.06.2021) We merged many branches during this meeting. We also wrote "requirements.txt" file: _3 hours 20 minutes_
-    3. [Meeting 17 on 07.06.2021](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-17-Report-07.06.2021): _1 hour 40 minutes_
+     1. [Meeting 15 on 01.06.2021](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-15-Report-01.06.2021): _1 hour 30 minutes_
+     2. [Meeting 16 on 04.06.2021](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-16-Report-04.06.2021) We merged many branches during this meeting. We also wrote "requirements.txt" file: _3 hours 20 minutes_
+     3. [Meeting 17 on 07.06.2021](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-17-Report-07.06.2021): _1 hour 40 minutes_
 
 * **Research & Learning**
 
-    1. I learned how unit tests should be written: _1 hour_
+     1. I learned how unit tests should be written: _1 hour_
+      Sources:
+         * https://docs.djangoproject.com/en/dev/internals/contributing/writing-code/unit-tests/
+         * https://www.guru99.com/unit-testing-guide.html
+         * https://stackoverflow.com/questions/1257560/when-is-a-test-not-a-unit-test
 
-       Sources:
-       * https://docs.djangoproject.com/en/dev/internals/contributing/writing-code/unit-tests/
-       * https://www.guru99.com/unit-testing-guide.html
-       * https://stackoverflow.com/questions/1257560/when-is-a-test-not-a-unit-test
+    2. I learned Docker mostly by following PS videos and tried to create some containers: _3 hours_
+      
+        Related Issues: [Issue #146](https://github.com/bounswe/2021SpringGroup9/issues/146)
 
 * **Coding**
     1. I developed Translation API for practice-app: _4 hours_
@@ -296,10 +299,19 @@
     2. I wrote tests for my API functionality: _1 hour_
 
        Related Issues: [Issue #128](https://github.com/bounswe/2021SpringGroup9/issues/128)
+    
+    3. We could not accomplish the merge of branches at [Meeting 16 on 04.06.2021](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-16-Report-04.06.2021) because everybody had written to the same file. We created new files for easier merge: _30 minutes_
+         
+       Related Issues: [Issue #140](https://github.com/bounswe/2021SpringGroup9/issues/140)
+    
+    4. I created a pull request for the translation functionality: _10 minutes_
+          
+       Related pull request: [Pull #135](https://github.com/bounswe/2021SpringGroup9/pull/135) 
+     
 
 * **Code Review**
 
-    I reviewed 7 pull requests: _1 hour 30 minutes_
+    I reviewed 8 pull requests: _1 hour 30 minutes_
 
      1. [#129](https://github.com/bounswe/2021SpringGroup9/pull/129)
 
@@ -315,6 +327,8 @@
 
      7. [#137](https://github.com/bounswe/2021SpringGroup9/pull/137)
 
+     8. [#148](https://github.com/bounswe/2021SpringGroup9/pull/148)
+
 </details> 
 
 <details> 
@@ -323,12 +337,56 @@
 * **Meetings**
     
     Attended three meetings this week.
-    1. [Meeting 18 on 08.06.2021](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-18-Report-08.06.2021): _1 hour 40 minutes_
-    2. [Meeting 19 on 09.06.2021](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-19-Report-09.06.2021) The front-end branch was merged and we discussed the Deliverables part for practice-app submission: _30 minutes_
-    3. [Meeting 20 on 12.06.2021](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-20-Report-12.06.2021): We distributed tasks for Milestone Report 2. Mustafa and I were responsible for evaluating tools and processes: _30 minutes_
+     1. [Meeting 18 on 08.06.2021](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-18-Report-08.06.2021): _1 hour 40 minutes_
+     2. [Meeting 19 on 09.06.2021](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-19-Report-09.06.2021) The front-end branch was merged and we discussed the Deliverables part for practice-app submission: _30 minutes_
+     3. [Meeting 20 on 12.06.2021](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-20-Report-12.06.2021): We distributed tasks for Milestone Report 2. Mustafa and I were responsible for evaluating tools and processes: _30 minutes_
 
 
+* **API Documentation**
 
-   
+    1. I wrote documentation for my API endpoint on the Wiki: _3 hours_
+
+        [Documentation Link](https://github.com/bounswe/2021SpringGroup9/wiki/Translation-API)
+       
+        Related Issues: [Issue #185](https://github.com/bounswe/2021SpringGroup9/issues/185)
+
+* **Code Review**
+
+    I reviewed 2 pull requests: _30 minutes_
+
+     1. [#162](https://github.com/bounswe/2021SpringGroup9/pull/162) The frontend of the application was added.
+
+     2. [#164](https://github.com/bounswe/2021SpringGroup9/pull/164)
+
+* **Story**
+     1. I wrote a story for the deployed application: _20 minutes_
+
+         Related Issues: [Issue #170](https://github.com/bounswe/2021SpringGroup9/issues/170)
+
+* **Coding**
+
+     I detected that swagger did not show proper documentation for my code. I did some improvements to my code. I also wrote more realistic test data: _30 minutes_
+     
+     Related pull request: [Pull #163](https://github.com/bounswe/2021SpringGroup9/pull/163)
+
+* **Evaluations of Tools and Processes**
+
+    I and Mustafa wrote evaluations of tools and processes. I wrote 9 evaluations in total: _4 hours_
+
+    Related Issues: [Issue #195](https://github.com/bounswe/2021SpringGroup9/issues/195) 
+
+* **Efforts In Group Milestone Report**
+ 
+     I wrote my efforts to the group report in tabular format: _30 minutes_
+     
+     Related Issues: [#Issue 199](https://github.com/bounswe/2021SpringGroup9/issues/199)
+
+* **Personal Report**
+    
+     I wrote my personal report about practice-app: _5 hours_
+
+     Related Issues: [#Issue 200](https://github.com/bounswe/2021SpringGroup9/issues/200)
+
+
 </details> 
 </details>
