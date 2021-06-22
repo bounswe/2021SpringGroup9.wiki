@@ -217,6 +217,41 @@ Details can be found here: [Meeting 4](https://github.com/bounswe/2021SpringGrou
 - Reviewed group members' pull requests. (1 hour)
 
 - Created initial template for front end (1 hour)
+> [Issue#147](https://github.com/bounswe/2021SpringGroup9/issues/147)
 
 
+</details>
+
+
+<details>
+<summary><b>10th week personal efforts</b></summary>
+
+- Meetings(3 hour 10 minutes)
+
+> Information and tasks for meeting 17 can be found here: [Meeting 17](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-17-Report-07.06.2021) (1 hour 30 minutes)
+
+> Information and tasks for meeting 18 can be found here: [Meeting 18](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-18-Report-08.06.2021) (40 minutes)
+
+> Information and tasks for meeting 19 can be found here: [Meeting 19](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-19-Report-09.06.2021) (30 minutes)
+
+> Information and tasks for meeting 20 can be found here: [Meeting 20](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-20-Report-12.06.2021) (30 minutes)
+
+- Review of pull requests (20 minutes)
+
+- Learned about Docker. (1 hour)
+> Links for the Youtube videos I watched are [here](https://www.youtube.com/watch?v=pTFZFxd4hOI) and [here](https://www.youtube.com/watch?v=gAkwW2tuIqE)
+
+- Created my assigned functionalities (Weather API, Quotes API, Translation API) of frontend. (3 hours)
+> [Issue#157](https://github.com/bounswe/2021SpringGroup9/issues/157)
+
+- Add story to our deployed app (10 minutes)
+
+- Write individual milestone 2 report. (3 hours)
+> [Issue#202](https://github.com/bounswe/2021SpringGroup9/issues/202)
+
+- Write API documentation. (1.5 hour)
+> [Issue#186](https://github.com/bounswe/2021SpringGroup9/issues/186)
+
+- Write efforts to Milestone 2 Group Report. (1 hour)
+> [Issue#201](https://github.com/bounswe/2021SpringGroup9/issues/201)
 </details>
