@@ -35,6 +35,7 @@
   * [Documentation](https://github.com/bounswe/2021SpringGroup9/wiki/Practice-App---API-Documentation)
 
 ### 📝 Regular Meeting Reports 
+#### CMPE 352 Meetings
 * [Meeting 1 (26.03.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-1-Report-26.03.2021)
 * [Meeting 2 (01.04.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-2-Report-01.04.2021)
 * [Meeting 3 (04.04.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-3-Report-04.04.2021)
@@ -56,6 +57,8 @@
 * [Meeting 18 (08.06.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-18-Report-08.06.2021)
 * [Meeting 19 (09.06.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-19-Report-09.06.2021)
 * [Meeting 20 (12.06.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-20-Report-12.06.2021)
+#### CMPE 451 Meetings
+* [Lab 1 (12.10.2021)]()
 
 ### 🔍 Research 
 * [About Git](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-Git)
