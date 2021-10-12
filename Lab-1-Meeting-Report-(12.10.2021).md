@@ -49,7 +49,7 @@
 |_Ahmet Melih Aydoğdu_  | Enhancing the glossary to make it more clear (i.e., adding the terms 'post', 'tag', 'main page' etc.)|
 |_Zehranaz Canfes_      | Changing all occurrences of the 'user' to 'registered user' in the repository to avoid any confusion|
 |_Ömer Barış Erkek_     | Updating the class diagram (i.e., Sign In and Sign Up classes)|
-|_Ahmet İbrahim Şentürk_| Updating the wiki home page with the name and the description of the project and the wiki communication page with our new communication plan|
+|_Ahmet İbrahim Şentürk_| Updating the wiki home page with the name and the description of the project and the wiki communication page with our new communication plan. Write the meeting report|
 |_Niyazi Ülke_          | Adding a requirement that shows registered users can attach more than one location to a post and get rid of the UI elements in the requirements (i.e., 'post button', 'slider')|
 
 
