@@ -58,7 +58,7 @@
 * [Meeting 19 (09.06.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-19-Report-09.06.2021)
 * [Meeting 20 (12.06.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-20-Report-12.06.2021)
 #### CMPE 451 Meetings
-* [Lab 1 (12.10.2021)]()
+* [Lab 1 (12.10.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Lab-1-Meeting-Report-(12.10.2021))
 
 ### 🔍 Research 
 * [About Git](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-Git)
