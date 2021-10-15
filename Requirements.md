@@ -40,7 +40,7 @@
     * **1.1.2.1.3** Terms of use must be accepted to sign up.  
   * **1.1.2.2 Sign In**
     * **1.1.2.2.1** Users shall be able to sign in with their username or e-mail address and password.
-    * **1.1.2.2.2** There shall be a "Forgotten Password" button in case user forgets her password.
+    * **1.1.2.2.2** There shall be a "Forgotten Password" option in case user forgets her password.
     * **1.1.2.2.3** There shall be a "Remember Me" option to save login information in local.
   * **1.1.2.3 Guest Entry**
     * **1.1.2.3.1** Guests shall be able to enter the application without signing up. 
@@ -56,20 +56,19 @@
     * **1.1.2.4.5** Users should add date and time to their posts as they remember their memories. This date and time can be in the form as the user remembers it. They can be entered at the desired specific level.
     * **1.1.2.4.6** Users shall be able to tag other people to their posts.
     * **1.1.2.4.7** Users shall be able to tag their posts with specific topics.
-    * **1.1.2.4.8** There shall be a create post button in both android and web at the end of the main page.
   * **1.1.2.5 Viewing Posts**
     * **1.1.2.5.1** Users shall be able to view public posts on a location selected by them.
     * **1.1.2.5.2** Users shall be able to view the posts of the users, places and tags that they follow.
     * **1.1.2.5.3** For all posts there will be a counter that counts the views it receives.
   * **1.1.2.6 Searching and Filtering**
-    * **1.1.2.6.1** Users shall be able to search for other users and locations using search bar.
-    * **1.1.2.6.2** Users shall be able to search for posts posted at a spesific time and date using search bar.
+    * **1.1.2.6.1** Users shall be able to search for other users and locations.
+    * **1.1.2.6.2** Users shall be able to search for posts posted at a spesific time and date.
     * **1.1.2.6.3** Users shall be able to filter posts based on location, date and specific labels.  
-    * **1.1.2.6.4** A time slider shall be available in order to see posts in different dates and times.
+    * **1.1.2.6.4** Users shall be able to to see posts in different dates and times.
   * **1.1.2.7 Commenting and Liking Posts**
     * **1.1.2.7.1** Users shall be able to leave comments on the posts.
     * **1.1.2.7.2** Users should be able to reference other comments, posts, or users in their comments.
-    * **1.1.2.7.3** Users shall be able to like posts by clicking a button.
+    * **1.1.2.7.3** Users shall be able to like posts of other people.
     * **1.1.2.7.4** Users shall be able to like comments under a post.
  * **1.1.2.8 Saving Posts**
     * **1.1.2.8.1** Users shall be able to save the posts that they like to easily access them later.
@@ -134,7 +133,7 @@
   * **2.2.1.2** User passwords should not contain the user's username.  
 * **2.2.2** A verify email should be sent to the user if password change is requested. Until the user verifies the change, the password should not be changed.
 * **2.2.3** Admins should change their passwords every 180 days. This should be reminded to the admin via email. 
-* **2.2.4** After 4 unsucessful password entries, the users should verify that it was them by clicking the verification link sent to them via email. 
+* **2.2.4** After 4 unsuccessful password entries, the users should verify that it was them by clicking the verification link sent to them via email. 
    * **2.2.4.1** Until the verification is done, the user can't enter the app. 
    * **2.2.4.2** After the verification, the users should reset their passwords. 
   
