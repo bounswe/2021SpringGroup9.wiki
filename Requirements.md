@@ -49,7 +49,7 @@
     * **1.1.2.3.4** Guests should sign up to be able to comment and like the posts. 
     * **1.1.2.3.5** Guests should sign up to be able to report a post.
   * **1.1.2.4 Creating Posts**
-    * **1.1.2.4.1** Users shall be able to create posts by selecting a location. 
+    * **1.1.2.4.1** Users shall be able to create posts by selecting a location or multiple locations. A location might consist of a point or a region on the map. 
     * **1.1.2.4.2** Users shall allow location services to find their current location and add a story to it.
     * **1.1.2.4.3** Users shall be able to add pictures to their posts.
     * **1.1.2.4.4** Users shall be able to choose to share their posts via other social platforms after they create them. 
