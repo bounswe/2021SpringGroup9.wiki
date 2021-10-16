@@ -1,3 +1,4 @@
+## CmpE 352 Weekly Efforts
 <details>
 <summary>Week 1</summary>
 
@@ -244,4 +245,11 @@
     - [Pull request for my branch](https://github.com/bounswe/2021SpringGroup9/pull/131)
 
 - Total time spent: 7 hours and 35 minutes
+</details>
+
+## Cmpe 451 Weekly Efforts
+<details>
+<summary> Week 1 </summary>
+
+TODO
 </details>
