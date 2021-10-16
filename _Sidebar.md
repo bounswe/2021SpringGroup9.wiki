@@ -29,7 +29,7 @@
   * [Class Diagram](https://github.com/bounswe/2021SpringGroup9/wiki/Class-Diagram)
   * [Sequence Diagrams](https://github.com/bounswe/2021SpringGroup9/wiki/Sequence-Diagrams)
 * [Project Plan](https://github.com/bounswe/2021SpringGroup9/wiki/Project-Plan)
-  * [Tentative Project Plan for CMPE 451]()
+  * [Tentative Project Plan for CMPE 451](https://github.com/bounswe/2021SpringGroup9/wiki/Tentative-Project-Plan-CMPE-451)
 * [RAM](https://github.com/bounswe/2021SpringGroup9/wiki/Responsibility-Assignment-Matrix)
 * [Milestone Report 1](https://github.com/bounswe/2021SpringGroup9/blob/master/deliverables/M1-Group9.pdf)
 * Practice App
