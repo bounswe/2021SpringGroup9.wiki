@@ -247,7 +247,7 @@
 - Total time spent: 7 hours and 35 minutes
 </details>
 
-## Cmpe 451 Weekly Efforts
+## CmpE 451 Weekly Efforts
 <details>
 <summary> Week 1 </summary>
 
