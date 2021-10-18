@@ -1,11 +1,25 @@
 ## Glossary
 * **Admin:** The administrator of the project who evaluates the reported posts and who is responsible of management. 
+* **Bio:** About section of a user.
+* **Ban:** Prohibiting a user from using the app.
+* **Follow:** A way for users to see other users' posts or posts that have related tags in their main page.
 * **Guest:** The people visiting the app but not yet signed up.
+* **Inappropriate Content:** Information or images that disturb users.
+* **Notification:** Giving information about the actions that is happening on the app.
+* **Main Page:** The page that welcomes users when they first opened the app. Users can navigate to other pages from main page.
+* **Memory:** The reason a user posts. Users share their experiences and feelings by using posts.
+* **Post:** A content which a user shared by using the app. This content can consists of place, time, pictures and tags.
+* **Private Profile:** A user's page that can be viewed by other users if only the user give permission.
 * **Profile Page:** A specific page for a registered user that includes her personal knowledge that she wants to share.
+* **Public Profile:** A user's page that can be viewed by everyone.
 * **Registered User:** The people who have signed up and verified their email addresses.
 * **Report:** Informing against a content that may be inappropriate to the admins to be evaluated and deleted if necessary. 
 * **Sign in:** Entering the application by providing the correct password and email. 
 * **Sign up:** Creating an account via providing email, username, password to use the application not as a guest.
+* **Tag:** Identifying another user or a topic about the post.
+* **Terms of Use:** An agreement that user accept while signing up.
+* **View:** How many times a post is seen by other users.
+
 
 
 ## 1. Functional Requirements
