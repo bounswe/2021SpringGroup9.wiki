@@ -4,7 +4,7 @@
 * **Report:** Informing against a content that may be inappropriate to the admins to be evaluated and deleted if necessary. 
 * **Sign in:** Entering the application by providing the correct password and email. 
 * **Sign up:** Creating an account via providing email, username, password to use the application not as a guest.
-* **Registered User:** The people who have signed up.
+* **Registered User:** The people who have signed up and verified their email addresses.
 
 ## 1. Functional Requirements
 
