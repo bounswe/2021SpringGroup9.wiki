@@ -14,13 +14,13 @@ As he is interested in sports, he needs to answer some questions like:
 * Not signed up
 
 ### Acceptance Criteria
-* 1.1.1.3.1 Guests should review the main page and shall be asked to sign up for posting, commenting (things that users can do) etc.
-* 1.1.2.4.5 Users shall be able to add date and time to their posts as they remember their memories. This date and time may be in the form as the user remembers it.
+* 1.1.1.3.* Guest Requirements
+* 1.1.2.4.5 Registered users shall be able to add date and time to their posts as they remember their memories. This date and time may be in the form as the registered user remembers it.
 * 1.1.2.5.1 Users shall be able to view public posts on a location selected by them
 * 1.1.2.6.2 Users shall be able to search for posts posted at a spesific time and date using search bar.
 * 1.1.2.6.3 Users shall be able to filter posts based on location, date and specific labels.
 * 1.2.1.2 System shall request name, surname, e-mail address, username and password from guests who sign up.
-* 1.2.1.3 Users shall verify their email addresses after signing up.
+* 1.2.1.3 Registered users shall verify their email addresses after signing up.
 * 1.2.6.4 A time slider shall be available in order to see posts in different dates and times.
 ### Goals
 * Wants to learn about past sports events at Boğaziçi University by reading posts.
