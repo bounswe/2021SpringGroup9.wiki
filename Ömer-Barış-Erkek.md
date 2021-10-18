@@ -1,5 +1,5 @@
 ## About Me
-Hi, I'm Ömer. I am a third-year student in Computer Engineering at Bogazici University.
+Hi, I'm Ömer. I am a senior Computer Engineering student at Bogazici University.
 
 
 ## Contact me
