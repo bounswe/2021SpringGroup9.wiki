@@ -49,7 +49,7 @@
 ![Untitled Diagram-Mert Alkan](https://user-images.githubusercontent.com/56360407/116704081-acf71680-a9d3-11eb-864e-27bdf2703fdb.jpg)
 
 # 5. Sign in
-**Actor:** Registered User/Admin
+**Actor:** Registered User or Admin
 
 **Preconditions:**
 - Registered User/Admin is not logged in.
