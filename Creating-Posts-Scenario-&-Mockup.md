@@ -9,20 +9,20 @@ He wants to inspire future generations by sharing his memories and experiences.
 
 ## Preconditions
 * User is signed up and logged in.
-* User is on the main page.
+* Registered user is on the main page.
 
 ## Goals
 * Nuri Bilge Ceylan wants to post a story.
 * He wants to create a post and add multimedia to it.
 
 ## Acceptance Criteria
-* **1.1.2.4.1**: Users shall be able to create posts by selecting a location.
-* **1.1.2.4.2**: Users shall allow location services to find their current location and add a story to it.
-* **1.1.2.4.3**: Users shall be able to add pictures to their stories.
-* **1.1.2.4.4**: Users shall be able to choose to share their posts via other social platforms after they create them.
-* **1.1.2.4.5**: Users should add date and time to their posts as they remember their memories. This date and time can be in the form as the user remembers it. They can be entered at the desired specific level.
-* **1.1.2.4.6**: Users shall be able to tag other people to their stories.
-* **1.1.2.4.7**: Users shall be able to tag their stories with specific topics.
+* **1.1.2.4.1**: Registered users shall be able to create posts by selecting a location.
+* **1.1.2.4.2**: Registered users shall allow location services to find their current location and add a story to it.
+* **1.1.2.4.3**: Registered users shall be able to add pictures to their stories.
+* **1.1.2.4.4**: Registered users shall be able to choose to share their posts via other social platforms after they create them.
+* **1.1.2.4.5**: Registered users should add date and time to their posts as they remember their memories. This date and time can be in the form as the registered user remembers it. They can be entered at the desired specific level.
+* **1.1.2.4.6**: Registered users shall be able to tag other people to their stories.
+* **1.1.2.4.7**: Registered users shall be able to tag their stories with specific topics.
 * **1.1.2.4.8**: There shall be a create post button in both android and web at the end of the main page.
 
 ## Scenario and Mockups
