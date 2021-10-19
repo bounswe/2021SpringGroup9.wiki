@@ -6,7 +6,7 @@
 * **Guest:** The people visiting the app but not yet signed up.
 * **Inappropriate Content:** Information or images that disturb users.
 * **Notification:** Giving information about the actions that is happening on the app.
-* **Main Page:** The page that welcomes users when they first opened the app. Users can navigate to other pages from main page.
+* **Main Page:** The page that welcomes users when they first open the app. Users can navigate to other pages from main page.
 * **Memory:** The reason a user posts. Users share their experiences and feelings by using posts.
 * **Post:** A content which a user shared by using the app. This content can consists of place, time, pictures and tags.
 * **Private Profile:** A user's page that can be viewed by other users if only the user give permission.
