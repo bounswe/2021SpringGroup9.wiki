@@ -42,7 +42,7 @@
     * **1.1.1.2.3** Admins shall be able to ban registered users.
     * **1.1.1.2.4** Admins shall be able to remove a post.
     * **1.1.1.2.5** Admins shall be able to remove a comment in a post.
-    * **1.1.1.2.6** Admins shall be able to message registered users.
+    * **1.1.1.2.6** Admins shall be able to mail to registered users.
   * **1.1.1.3 Guest**
     * **1.1.1.3.1** Guests shall be able to review the main page.
     * **1.1.1.3.2** Guests shall be able to view posts.
@@ -52,8 +52,7 @@
 * **1.1.2 User Interactions**
   * **1.1.2.1 Sign Up** 
     * **1.1.2.1.1** Guests shall be able to sign up as a registered user via providing their name, surname and e-mail address, and choosing a username and password. 
-    * **1.1.2.1.2** Guests shall be able to sign up via their Google or Facebook accounts.
-    * **1.1.2.1.3** Terms of use must be accepted to sign up.  
+    * **1.1.2.1.2** Terms of use must be accepted to sign up.  
   * **1.1.2.2 Sign In**
     * **1.1.2.2.1** Registered users shall be able to sign in with their username or e-mail address and password.
     * **1.1.2.2.2** There shall be a "Forgotten Password" option in case registered users forget their password.
@@ -68,22 +67,21 @@
     * **1.1.2.4.1** Registered users shall be able to create posts by selecting a location or multiple locations. A location might consist of a point or a region on the map. 
     * **1.1.2.4.2** Registered users shall be able to allow location services to find their current location and add a story to it.
     * **1.1.2.4.3** Registered users shall be able to add pictures to their posts.
-    * **1.1.2.4.4** Registered users shall be able to choose to share their posts via other social platforms after they create them. 
-    * **1.1.2.4.5** Registered users should add date and time to their posts as they remember their memories. This date and time can be in the form as the registered user remembers it. They can be entered at the desired specific level.
-    * **1.1.2.4.6** Registered users shall be able to tag other people to their posts.
-    * **1.1.2.4.7** Registered users shall be able to tag their posts with specific topics.
+    * **1.1.2.4.4** Registered users should add date and time to their posts as they remember their memories. This date and time can be in the form as the registered user remembers it. They can be entered at the desired specific level.
+    * **1.1.2.4.5** Registered users shall be able to tag other people to their posts.
+    * **1.1.2.4.6** Registered users shall be able to tag their posts with specific topics.
   * **1.1.2.5 Viewing Posts**
     * **1.1.2.5.1** Users shall be able to view public posts on a location selected by them.
     * **1.1.2.5.2** Registered users shall be able to view the posts of the registered users, places and tags that they follow.
-    * **1.1.2.5.3** For all posts there will be a counter that counts the views it receives.
+    * **1.1.2.5.3** For all posts, number of view will be displayed on the post.
   * **1.1.2.6 Searching and Filtering**
     * **1.1.2.6.1** Users shall be able to search for other registered users and locations.
-    * **1.1.2.6.2** Registered users shall be able to search for posts posted at a spesific time and date.
+    * **1.1.2.6.2** Registered users shall be able to search for posts posted at a specific time and date.
     * **1.1.2.6.3** Users shall be able to filter posts based on location, date and specific labels.  
     * **1.1.2.6.4** Users shall be able to to see posts in different dates and times.
   * **1.1.2.7 Commenting and Liking Posts**
     * **1.1.2.7.1** Registered users shall be able to leave comments on the posts.
-    * **1.1.2.7.2** Registered users should be able to reference other comments, posts, or registered users in their comments.
+    * **1.1.2.7.2** Registered users should be able to mention posts, or registered users in their comments.
     * **1.1.2.7.3** Registered users shall be able to like posts of other people.
     * **1.1.2.7.4** Registered users shall be able to like comments under a post.
  * **1.1.2.8 Saving Posts**
@@ -93,21 +91,18 @@
     * **1.1.2.9.2** Registered users shall be able to send follow requests to private profiles.
     * **1.1.2.9.3** Registered users shall be able to follow specific places.
     * **1.1.2.9.4** Posts from followed users or posts that contain the followed places or tags will show up on the registered user's main page.
-    * **1.1.2.9.5** Registered users should send request to a private account to follow them.
-    * **1.1.2.9.6** Registered users will be able to follow a private account only if the owner of the private account approves the follow request.
+    * **1.1.2.9.5** Registered users will be able to follow a private profile only if the owner of the private profile approves the follow request.
   * **1.1.2.10 Registered User Profile Page**
     * **1.1.2.10.1** Registered users shall be able to edit their bios and other information that is displayed.
     * **1.1.2.10.2** Registered users shall have a feed to display their activities.
     * **1.1.2.10.3** Registered users shall be able to choose whether the profile page will be accessible to other people and to which extent.
   * **1.1.2.11 Notification**
-    * **1.1.2.11.1** Registered users shall be notified when they come across a place that is registered in the app's database. (You are passing by Mithat Alam Film Merkezi).
-    * **1.1.2.11.2** Registered users shall be notified when the anniversary of a certain event comes near. 
-    * **1.1.2.11.3** Registered users shall be notified for an upcoming or a past event nearby including a contact. 
-    * **1.1.2.11.4** Registered users shall be notified in the case that they are not too active on the app on a regular basis.
-    * **1.1.2.11.5** Registered users with private account will receive notification when they receive a follow request.
-    * **1.1.2.11.6** Registered users shall be notified when someone starts to follow them.
-    * **1.1.2.11.7** Registered users shall be notified when someone likes their posts.
-    * **1.1.2.11.8** Registered users shall be notified when someone comments on their posts.
+    * **1.1.2.11.1** Registered users shall be notified when the anniversary of a certain event comes near. 
+    * **1.1.2.11.2** Registered users shall be notified in the case that they are not too active on the app on a regular basis.
+    * **1.1.2.11.3** Registered users with private account will receive notification when they receive a follow request.
+    * **1.1.2.11.4** Registered users shall be notified when someone starts to follow them.
+    * **1.1.2.11.5** Registered users shall be notified when someone likes their posts.
+    * **1.1.2.11.6** Registered users shall be notified when someone comments on their posts.
   * **1.1.2.12 Reporting**
     * **1.1.2.12.1** Registered users shall be able to report Registered users, posts, or comments that they seem inappropriate.
     * **1.1.2.12.2** Report of an inappropriate content shall notify admins.
@@ -117,15 +112,13 @@
 <summary><b>1.2 System Requirements<\b></summary>
 
 * **1.2.1 Sign Up**
-  * **1.2.1.1** Guests should be able to sign up via Google or Facebook accounts.
-  * **1.2.1.2** System shall request name, surname, e-mail address, username and password from guests who sign up.
-  * **1.2.1.3** Users shall verify their email addresses after signing up.
+  * **1.2.1.1** System shall request name, surname, e-mail address, username and password from guests who sign up.
+  * **1.2.1.2** Users shall verify their email addresses after signing up.
 * **1.2.2 Sign In**
-  * **1.2.2.1** Registered users shall be able to sign in via Google or Facebook accounts.
-  * **1.2.2.2** System should request username or e-mail address and password from registered users who sign in.
-  * **1.2.2.3** There shall be a "Forgotten Password" option.
-    * **1.2.2.3.1** System should request registered user's username or e-mail address. Then, system should send an e-mail to reset the password.
-  * **1.2.2.4** There shall be a "Remember Me" option to save login information in local.
+  * **1.2.2.1** System should request username or e-mail address and password from registered users who sign in.
+  * **1.2.2.2** There shall be a "Forgotten Password" option.
+    * **1.2.2.2.1** System should request registered user's username or e-mail address. Then, system should send an e-mail to reset the password.
+  * **1.2.2.3** There shall be a "Remember Me" option to save login information in local.
 
 </details>
 
@@ -135,7 +128,7 @@
 <summary><b>2.1 Privacy<\b></summary> 
 
 * **2.1.1** Registered users shall be granted with many options to ensure privacy.
-  * **2.1.1.1** Registered users shall be able to choose for whom their activities will be visible to. 
+  * **2.1.1.1** Registered users shall be able to have private profile or public profile. They can choose either or them. 
   * **2.1.1.2** Registered users shall be able to choose the permissions granted to the app such as tracing one's location and so on.
 * **2.1.2** Users shall be informed about our privacy policy.
   * **2.1.2.1** There will be a users' agreement (privacy policy) page related to our privacy policy.
