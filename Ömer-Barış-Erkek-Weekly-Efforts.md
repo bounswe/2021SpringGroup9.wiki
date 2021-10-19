@@ -251,5 +251,18 @@
 <details>
 <summary> Week 1 </summary>
 
-TODO
+- I attended the weekly Lab meeting of our group. We reviewed the project material and discussed future of the project. We also assigned each other tasks to review and update project material
+	- Type of work: Meeting
+	- Time spent: 2 hours
+	- [Meeting report](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-1-Report-15.10.2021)
+- I attended a Discord meeting of our group. We created a tentative project plan and discussed about the future customer meeting.
+	- Type of work: Meeting
+	- Time spent: 40 minutes
+	- [Meeting report](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-1-Report-15.10.2021)
+- I updated the class diagram of our project by fixing the **Sign In** and **Sign Up** classes. I reorganized classes, their methods, and their connections between them.
+	- Type of work: Documentation
+	- Time spent: 45 minutes
+	- [Related issue](https://github.com/bounswe/2021SpringGroup9/issues/222)
+	- [Our class diagram](https://github.com/bounswe/2021SpringGroup9/wiki/Class-Diagram)
+- Total time spent: 3 hours and 25 minutes
 </details>
