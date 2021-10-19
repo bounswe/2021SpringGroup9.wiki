@@ -22,7 +22,7 @@ We are a group of 9 students gathered for the course CMPE 352 Fundamentals of So
 [Niyazi Ülke](https://github.com/bounswe/2021SpringGroup9/wiki/Niyazi-%C3%9Clke)
 
 ### 💬 Communication 
-* You can fidn our communication plan from [here](https://github.com/bounswe/2021SpringGroup9/wiki/Communication-Plan)
+* You can find our communication plan from [here](https://github.com/bounswe/2021SpringGroup9/wiki/Communication-Plan).
 
 ### 📆 Project Plans
 * You can find our project plans from below:
@@ -53,4 +53,4 @@ We are a group of 9 students gathered for the course CMPE 352 Fundamentals of So
 * [Related Software Systems](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-Related-Software-Systems)
 
 ### 📝 Meeting Reports 
-Please refer to the sidebar for the meeting notes
+Please refer to the sidebar for the meeting notes.
