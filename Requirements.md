@@ -85,7 +85,7 @@
     * **1.1.2.7.2** Registered users should be able to mention posts, or registered users in their comments.
     * **1.1.2.7.3** Registered users shall be able to like posts of other people.
     * **1.1.2.7.4** Registered users shall be able to like comments under a post.
- * **1.1.2.8 Saving Posts**
+  * **1.1.2.8 Saving Posts**
     * **1.1.2.8.1** Registered users shall be able to save the posts that they like to easily access them later.
   * **1.1.2.9 Following**
     * **1.1.2.9.1** Registered users shall be able to follow the registered users with public profiles without sending request.
@@ -107,6 +107,11 @@
   * **1.1.2.12 Reporting**
     * **1.1.2.12.1** Registered users shall be able to report Registered users, posts, or comments that they seem inappropriate.
     * **1.1.2.12.2** Report of an inappropriate content shall notify admins.
+  * **1.1.2.12 Editing Posts**
+    * **1.1.2.12.1** Registered users shall be able to edit their posts. 
+    * **1.1.2.12.2** Registered users shall be able to edit the content of their posts. 
+    * **1.1.2.12.2** Registered users shall be able to edit the tags of their posts. 
+    * **1.1.2.12.2** Registered users shall be able to edit the locations on their posts. 
   
 </details>
 
