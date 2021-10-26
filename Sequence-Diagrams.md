@@ -7,7 +7,7 @@
 * Clicks on a profile to see the see the user's profile page.
 
 <p>
-<img src = "https://user-images.githubusercontent.com/35606355/116699452-41f71100-a9ce-11eb-9daf-3bd0524e519a.png" width="80%" height="80%">
+<img src = "https://github.com/bounswe/2021SpringGroup9/blob/master/wiki-images/sequence-diagrams/sequencediagrams-1.drawio.png" width="80%" height="80%">
 </p> 
 
 
@@ -22,7 +22,7 @@
 **Actions:**
  - Opens app/website to see their homepage
 
-![Viewing Posts Sequence Diagram](https://raw.githubusercontent.com/omarr09/data/main/Diagrams/ViewingPostsSequenceDiagram_2.png)
+![Viewing Posts Sequence Diagram](https://github.com/bounswe/2021SpringGroup9/blob/master/wiki-images/sequence-diagrams/sequencediagrams-2.drawio.png)
 
 
 
@@ -35,7 +35,7 @@
 **Actions:**
  - Report a post that one thinks is inappropriate
 
-![ReportSequence](https://user-images.githubusercontent.com/59609421/116568116-e4e95580-a910-11eb-80da-6798774a333d.jpg)
+![ReportSequence](https://github.com/bounswe/2021SpringGroup9/blob/master/wiki-images/sequence-diagrams/sequencediagrams-3.drawio.png)
 
 # 4. Sign up
 **Actor:** Guest
@@ -46,7 +46,7 @@
 **Actions:**
 - Writes down an username, password, email and his/her name surname.
 
-![Untitled Diagram-Mert Alkan](https://user-images.githubusercontent.com/56360407/116704081-acf71680-a9d3-11eb-864e-27bdf2703fdb.jpg)
+![Untitled Diagram-Mert Alkan](https://github.com/bounswe/2021SpringGroup9/blob/master/wiki-images/sequence-diagrams/sequencediagrams-4.drawio.png)
 
 # 5. Sign in
 **Actor:** Registered User or Admin
@@ -57,7 +57,7 @@
 **Actions:**
 - Enter username or email, and password. Then, sign in.
 
-<img src="https://user-images.githubusercontent.com/48022538/116631238-4fc07e00-a95d-11eb-9888-e2da1395c164.jpg">
+<img src="https://github.com/bounswe/2021SpringGroup9/blob/master/wiki-images/sequence-diagrams/sequencediagrams-5.drawio.png">
 
 # 6. Comment
 **Actor:** Registered User or Admin
@@ -70,7 +70,7 @@
 **Actions:**
  - User comments on a post.
 
-![Comment sequence Diagram](https://user-images.githubusercontent.com/45361559/116728863-205a5180-a9ef-11eb-8908-7d8a3ee0b5b4.png)
+![Comment sequence Diagram](https://github.com/bounswe/2021SpringGroup9/blob/master/wiki-images/sequence-diagrams/sequencediagrams-6.drawio.png)
 
 # 7. Follow A User
 **Actor:** Registered User
@@ -81,7 +81,7 @@
 **Actions:**
 - Clicks the follow button.
 
-![Follow Diagram](https://user-images.githubusercontent.com/52619088/116671227-5ecd1d80-a9a9-11eb-917e-58e0851caf2a.png)
+![Follow Diagram](https://github.com/bounswe/2021SpringGroup9/blob/master/wiki-images/sequence-diagrams/sequencediagrams-7.drawio.png)
 
 # 8. Search a User
 **Actor:** Guest, Registered User or Admin
@@ -92,7 +92,7 @@
 **Actions:** 
 - Writes a user name and searchs for users with that name.
 
-![Search Diagram](https://user-images.githubusercontent.com/56366573/116542645-8e225280-a8f5-11eb-9e71-3da30294afa5.jpg)
+![Search Diagram](https://github.com/bounswe/2021SpringGroup9/blob/master/wiki-images/sequence-diagrams/sequencediagrams-8.drawio.png)
 
 # 9. Search Posts Containing a Location
 
@@ -104,7 +104,7 @@
 **Actions:** 
 - Writes a location name and searchs for posts with that location.
 
-![Search Diagram](https://user-images.githubusercontent.com/56366573/116617867-ffd6bc80-a946-11eb-8dea-abc2a491eb8e.jpg)
+![Search Diagram](https://github.com/bounswe/2021SpringGroup9/blob/master/wiki-images/sequence-diagrams/sequencediagrams-9.drawio.png)
 
 # 10. Create Post
 **Actor:** Registered User or Admin
@@ -115,7 +115,7 @@
 **Actions:** 
 - Clicks to create post button
 
-![Create Post](https://user-images.githubusercontent.com/56558169/116729161-83e47f00-a9ef-11eb-870c-02ba05e54109.png)
+![Create Post](https://github.com/bounswe/2021SpringGroup9/blob/master/wiki-images/sequence-diagrams/sequencediagrams-10.drawio.png)
 
 
 
