@@ -30,12 +30,13 @@
 * **1.1.1 User Types**
   * **1.1.1.1 Registered User**
     * **1.1.1.1.1** Registered Users shall be able to fill their profile page with their information.
-    * **1.1.1.1.2** Registered Users shall be able to create post, edit their own posts, comment on posts, like posts, save posts, report posts and registered users, and follow them and locations.
-    * **1.1.1.1.3** Registered Users shall be able to view posts.
-    * **1.1.1.1.4** Registered Users shall receive notifications about their interactions.
-    * **1.1.1.1.5** Registered Users shall be able to sign in by using their username or email, and password.
-    * **1.1.1.1.6** Registered Users shall be able to sign out.
-    * **1.1.1.1.7** Registered Users shall be able to search and filter the posts.
+    * **1.1.1.1.2** Registered Users shall be able to view posts.
+    * **1.1.1.1.3** Registered Users shall receive notifications about their interactions.
+    * **1.1.1.1.4** Registered Users shall be able to sign in by using their username or email, and password.
+    * **1.1.1.1.5** Registered Users shall be able to sign out.
+    * **1.1.1.1.6** Registered Users shall be able to search and filter the posts.
+    * **1.1.1.1.7** Registered Users shall be able to edit their own posts.
+    * **1.1.1.1.8** Registered Users shall be able to save posts.
   * **1.1.1.2 Admin**
     * **1.1.1.2.1** Admins shall be able to check on posts and registered users.
     * **1.1.1.2.2** Admins shall be able to revise reports of inappropriate content.
@@ -106,6 +107,7 @@
   * **1.1.2.12 Reporting**
     * **1.1.2.12.1** Registered users shall be able to report Registered users, posts, or comments that they seem inappropriate.
     * **1.1.2.12.2** Report of an inappropriate content shall notify admins.
+  
 </details>
 
 <details>
