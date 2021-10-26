@@ -266,3 +266,16 @@
 	- [Our class diagram](https://github.com/bounswe/2021SpringGroup9/wiki/Class-Diagram)
 - Total time spent: 3 hours and 25 minutes
 </details>
+<details>
+<summary> Week 2 </summary>
+
+- I attended the weekly Lab meeting of our group. We reviewed current requirements and project plan, and discussed about the technologies that we can use.
+	- Type of work: Meeting
+	- Time spent: 2 hours
+	- [Meeting Report](https://github.com/bounswe/2021SpringGroup9/wiki/Lab-2-Meeting-Report-(19.10.2021))
+- I attended the weekly Discord meeting of our group. We discussed about techologies that we can use and determined them.
+	- Type of work Meeting
+	- Time spent: 30 minutes
+	- [Meeting Report](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-2-Report-25.10.2021)
+- Total time spent: 2 hours and 30 minutes
+</details>
