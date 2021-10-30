@@ -1,6 +1,11 @@
 # Welcome to CMPE 352 / 451 - Group 9 Wiki!
-## About Us
-We are a group of 9 students gathered for the course CMPE 352 Fundamentals of Software Engineering, and CMPE 451 Project Development in Software Engineering. Our objective for this course is to learn and apply the fundamentals of software engineering using up-to-date technologies. The product we will be developing throughout the course is a social media platform, which allows users to post 'location-based stories'. 
+## About Us 
+We are a group of 8 Boğaziçi University students gathered for the course CMPE 352 Fundamentals of Software Engineering, and CMPE 451 Project Development in Software Engineering. Our objective for this course is to learn and apply the fundamentals of software engineering using up-to-date technologies. The product we will be developing throughout the course is a social media platform named **Postory**. 
+
+## About Postory Project
+Our project focuses on two main aspects of human memories: location and time. The users will be able to share 'location and time based stories' in Postory. One of our main aims is to provide our users a flexible way of defining location and time similar to the way they prefer. The other one is to build a system that contribute to creating crowdsourced memoirs about locations and time periods. 
+
+
 
 ## 👪 Team Members
 [Mert Alkan](https://github.com/bounswe/2021SpringGroup9/wiki/Mert-Alkan)
@@ -13,13 +18,13 @@ We are a group of 9 students gathered for the course CMPE 352 Fundamentals of So
 
 [Ömer Barış Erkek](https://github.com/bounswe/2021SpringGroup9/wiki/%C3%96mer-Bar%C4%B1%C5%9F-Erkek)
 
-[Kadir Kalkan](https://github.com/bounswe/2021SpringGroup9/wiki/Kadir-Kalkan)
-
 [Melih Özcan](https://github.com/bounswe/2021SpringGroup9/wiki/Melih-Özcan)
 
 [Ahmet İbrahim Şentürk](https://github.com/bounswe/2021SpringGroup9/wiki/Ahmet-İbrahim-Şentürk)
 
 [Niyazi Ülke](https://github.com/bounswe/2021SpringGroup9/wiki/Niyazi-%C3%9Clke)
+
+~[Kadir Kalkan](https://github.com/bounswe/2021SpringGroup9/wiki/Kadir-Kalkan)~
 
 ### 💬 Communication 
 * You can find our communication plan from [here](https://github.com/bounswe/2021SpringGroup9/wiki/Communication-Plan).
