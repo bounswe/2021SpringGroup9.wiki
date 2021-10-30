@@ -24,12 +24,26 @@ Our project focuses on two main aspects of human memories: location and time. Th
 
 ~[Kadir Kalkan](https://github.com/bounswe/2021SpringGroup9/wiki/Kadir-Kalkan)~
 
+## 💬 Communication 
+You can find our communication plan from [here](https://github.com/bounswe/2021SpringGroup9/wiki/Communication-Plan).
+
+
 ##  Milestone Reports
 You can find our milestone reports from below:
   * [CMPE352 - Milestone Report 1](https://github.com/bounswe/2021SpringGroup9/blob/master/deliverables/M1-Group9.pdf)
 
-## 💬 Communication 
-You can find our communication plan from [here](https://github.com/bounswe/2021SpringGroup9/wiki/Communication-Plan).
+## Practice App
+Practice App is a simple prototype for our project.
+   * [API Documentation](https://github.com/bounswe/2021SpringGroup9/wiki/Practice-App---API-Documentation)
+
+## 🔍 Research 
+* [About Git](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-Git)
+* [Useful GitHub Repositories](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-GitHub-Repositories)
+* [Related Software Systems](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-Related-Software-Systems)
+
+## 📝 Weekly Efforts & Meeting Notes
+Please refer to the sidebar for weekly efforts and meeting notes.
+
 
 ## 📆 Project Plans
 You can find our project plans from below:
@@ -37,7 +51,7 @@ You can find our project plans from below:
   * [451 - Tentative Project Plan](https://github.com/bounswe/2021SpringGroup9/wiki/Tentative-Project-Plan-CMPE-451)
   * [Responsibility Assignment Matrix (RAM)](https://github.com/bounswe/2021SpringGroup9/wiki/Responsibility-Assignment-Matrix)
 
-## 💻 Project 
+## 💻 Project Documentation
 
  ### Requirements Specification
 
@@ -56,14 +70,3 @@ You can find our project plans from below:
      * [Searching and Filtering Posts](https://github.com/bounswe/2021SpringGroup9/wiki/Searching-and-Filtering-Scenario-&-Mockup)
   
 
-## Practice App
-Practice App is a simple prototype for our project.
-   * [API Documentation](https://github.com/bounswe/2021SpringGroup9/wiki/Practice-App---API-Documentation)
-
-## 🔍 Research 
-* [About Git](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-Git)
-* [Useful GitHub Repositories](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-GitHub-Repositories)
-* [Related Software Systems](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-Related-Software-Systems)
-
-## 📝 Meeting Reports 
-Please refer to the sidebar for the meeting notes.
