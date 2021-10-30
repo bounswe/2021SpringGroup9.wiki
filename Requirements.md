@@ -1,5 +1,6 @@
 ## Glossary
 * **Admin:** The administrator of the project who evaluates the reported posts and who is responsible of management. 
+* **All Users:** Guests, admins and registered users. 
 * **Bio:** About section of a user.
 * **Ban:** Prohibiting a user from using the app.
 * **Follow:** A way for users to see other users' posts or posts that have related tags in their main page.
