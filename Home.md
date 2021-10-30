@@ -1,4 +1,4 @@
-# Welcome to CMPE 352 / 451 - Group 9 Wiki!
+# Welcome to POSTORY Wiki!
 ## About Us 
 We are a group of 8 Boğaziçi University students gathered for the course CMPE 352 Fundamentals of Software Engineering, and CMPE 451 Project Development in Software Engineering. Our objective for this course is to learn and apply the fundamentals of software engineering using up-to-date technologies. The product we will be developing throughout the course is a social media platform named **Postory**. 
 
