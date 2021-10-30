@@ -28,7 +28,7 @@
   * [Creating Posts](https://github.com/bounswe/2021SpringGroup9/wiki/Creating-Posts-Scenario-&-Mockup)
   * [Viewing Posts](https://github.com/bounswe/2021SpringGroup9/wiki/Viewing-Posts-Scenario-&-Mockup)
   * [Searching and Filtering Posts](https://github.com/bounswe/2021SpringGroup9/wiki/Searching-and-Filtering-Scenario-&-Mockup)
-* Diagrams
+* Design
   * [Use Case Diagram](https://github.com/bounswe/2021SpringGroup9/wiki/Use-Case-Diagram)
   * [Class Diagram](https://github.com/bounswe/2021SpringGroup9/wiki/Class-Diagram)
   * [Sequence Diagrams](https://github.com/bounswe/2021SpringGroup9/wiki/Sequence-Diagrams)
