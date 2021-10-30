@@ -5,8 +5,6 @@ We are a group of 8 Boğaziçi University students gathered for the course CMPE 
 ## About Postory Project
 Our project focuses on two main aspects of human memories: location and time. The users will be able to share 'location and time based stories' in Postory. One of our main aims is to provide our users a flexible way of defining location and time similar to the way they prefer. The other one is to build a system that contribute to creating crowdsourced memoirs about locations and time periods. If you're interested, there's a lot more to discover about our project! You can learn much more by checking our requirements, scenarios & mockups and design documents. 
 
-
-
 ## 👪 Team Members
 [Mert Alkan](https://github.com/bounswe/2021SpringGroup9/wiki/Mert-Alkan)
 
@@ -26,36 +24,46 @@ Our project focuses on two main aspects of human memories: location and time. Th
 
 ~[Kadir Kalkan](https://github.com/bounswe/2021SpringGroup9/wiki/Kadir-Kalkan)~
 
-### 💬 Communication 
-* You can find our communication plan from [here](https://github.com/bounswe/2021SpringGroup9/wiki/Communication-Plan).
+##  Milestone Reports
+You can find our milestone reports from below:
+  * [CMPE352 - Milestone Report 1](https://github.com/bounswe/2021SpringGroup9/blob/master/deliverables/M1-Group9.pdf)
 
-### 📆 Project Plans
-* You can find our project plans from below:
+## 💬 Communication 
+You can find our communication plan from [here](https://github.com/bounswe/2021SpringGroup9/wiki/Communication-Plan).
+
+## 📆 Project Plans
+You can find our project plans from below:
   * [352 - Project Plan](https://github.com/bounswe/2021SpringGroup9/wiki/Project-Plan)
   * [451 - Tentative Project Plan](https://github.com/bounswe/2021SpringGroup9/wiki/Tentative-Project-Plan-CMPE-451)
   * [Responsibility Assignment Matrix (RAM)](https://github.com/bounswe/2021SpringGroup9/wiki/Responsibility-Assignment-Matrix)
 
-### 💻 Project 
-* **Details of our project process:**
+## 💻 Project 
+
+ ### Requirements Specification
+
   * [Project Selection](https://github.com/bounswe/2021SpringGroup9/wiki/CMPE352-&-CMPE451-Project-Selection)
   * [Requirements](https://github.com/bounswe/2021SpringGroup9/wiki/Requirements)
   * [Questions to Customer](https://github.com/bounswe/2021SpringGroup9/wiki/Questions-To-Customer)
-  * Scenarios and Mockups
-    * [Creating Posts](https://github.com/bounswe/2021SpringGroup9/wiki/Creating-Posts-Scenario-&-Mockup)
-    * [Viewing Posts](https://github.com/bounswe/2021SpringGroup9/wiki/Viewing-Posts-Scenario-&-Mockup)
-    * [Searching and Filtering Posts](https://github.com/bounswe/2021SpringGroup9/wiki/Searching-and-Filtering-Scenario-&-Mockup)
-  * Diagrams
-    * [Use Case Diagram](https://github.com/bounswe/2021SpringGroup9/wiki/Use-Case-Diagram)
-    * [Class Diagram](https://github.com/bounswe/2021SpringGroup9/wiki/Class-Diagram)
-    * [Sequence Diagrams](https://github.com/bounswe/2021SpringGroup9/wiki/Sequence-Diagrams)
-  * [Milestone Report 1](https://github.com/bounswe/2021SpringGroup9/blob/master/deliverables/M1-Group9.pdf)
-  * Practice App
-    * [Documentation](https://github.com/bounswe/2021SpringGroup9/wiki/Practice-App---API-Documentation)
 
-### 🔍 Research 
+ ### Design
+ 
+  * [Use Case Diagram](https://github.com/bounswe/2021SpringGroup9/wiki/Use-Case-Diagram)
+  * [Class Diagram](https://github.com/bounswe/2021SpringGroup9/wiki/Class-Diagram)
+  * [Sequence Diagrams](https://github.com/bounswe/2021SpringGroup9/wiki/Sequence-Diagrams)
+  * Scenarios and Mockups
+     * [Creating Posts](https://github.com/bounswe/2021SpringGroup9/wiki/Creating-Posts-Scenario-&-Mockup)
+     * [Viewing Posts](https://github.com/bounswe/2021SpringGroup9/wiki/Viewing-Posts-Scenario-&-Mockup)
+     * [Searching and Filtering Posts](https://github.com/bounswe/2021SpringGroup9/wiki/Searching-and-Filtering-Scenario-&-Mockup)
+  
+
+## Practice App
+Practice App is a simple prototype for our project.
+   * [API Documentation](https://github.com/bounswe/2021SpringGroup9/wiki/Practice-App---API-Documentation)
+
+## 🔍 Research 
 * [About Git](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-Git)
 * [Useful GitHub Repositories](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-GitHub-Repositories)
 * [Related Software Systems](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-Related-Software-Systems)
 
-### 📝 Meeting Reports 
+## 📝 Meeting Reports 
 Please refer to the sidebar for the meeting notes.
