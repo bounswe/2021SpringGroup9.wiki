@@ -3,7 +3,7 @@
 We are a group of 8 Boğaziçi University students gathered for the course CMPE 352 Fundamentals of Software Engineering, and CMPE 451 Project Development in Software Engineering. Our objective for this course is to learn and apply the fundamentals of software engineering using up-to-date technologies. The product we will be developing throughout the course is a social media platform named **Postory**. 
 
 ## About Postory Project
-Our project focuses on two main aspects of human memories: location and time. The users will be able to share 'location and time based stories' in Postory. One of our main aims is to provide our users a flexible way of defining location and time similar to the way they prefer. The other one is to build a system that contribute to creating crowdsourced memoirs about locations and time periods. 
+Our project focuses on two main aspects of human memories: location and time. The users will be able to share 'location and time based stories' in Postory. One of our main aims is to provide our users a flexible way of defining location and time similar to the way they prefer. The other one is to build a system that contribute to creating crowdsourced memoirs about locations and time periods. If you're interested, there's a lot more to discover about our project! You can learn much more by checking our requirements, scenarios & mockups and design documents. 
 
 
 
