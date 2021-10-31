@@ -10,7 +10,7 @@
 
 - Task: Reviewed our requirements briefly.
     - Duration: ~ 30 minutes.
-    - Type of Work: Misc
+    - Type of Work: Documentation
     - Relevant links: -
 </details>
 
@@ -34,6 +34,11 @@
     - Duration: (Total) 3 hours.
     - Type of Work: Weekly Meetings
     - Relevant links: (Respective meeting report links are on the sidebar.)
+
+- Task: Took the meeting notes.
+    - Duration: 20 minutes.
+    - Type of Work:  Weekly Meetings
+    - Relevant links: https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-3-Report-31.10.2021
 
 - Task: Fixed the scoping on our sequence diagrams. Then made modifications to the diagrams to be more compatible with our class diagram, also tried to make the diagrams more comprehensible.
     - Duration: ~ 4-4.5 hours.
