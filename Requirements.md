@@ -20,6 +20,7 @@
 * **Tag:** Identifying another user or a topic about the post.
 * **Terms of Use:** An agreement that user accept while signing up.
 * **View:** How many times a post is seen by other users.
+* **View Post:** Display the post in a separate page.
 
 
 
