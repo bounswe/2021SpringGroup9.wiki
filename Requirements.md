@@ -36,9 +36,10 @@
     * **1.1.1.1.3** Registered Users shall receive notifications about their interactions.
     * **1.1.1.1.4** Registered Users shall be able to sign in by using their username or email, and password.
     * **1.1.1.1.5** Registered Users shall be able to sign out.
-    * **1.1.1.1.6** Registered Users shall be able to search and filter the posts.
-    * **1.1.1.1.7** Registered Users shall be able to edit their own posts.
-    * **1.1.1.1.8** Registered Users shall be able to save posts.
+    * **1.1.1.1.6** Registered Users shall be able to search the posts.
+    * **1.1.1.1.7** Registered Users shall be able to filter the posts.
+    * **1.1.1.1.8** Registered Users shall be able to edit their own posts.
+    * **1.1.1.1.9** Registered Users shall be able to save posts.
   * **1.1.1.2 Admin**
     * **1.1.1.2.1** Admins shall be able to check on posts and registered users.
     * **1.1.1.2.2** Admins shall be able to revise reports of inappropriate content.
