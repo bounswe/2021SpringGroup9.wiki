@@ -62,4 +62,7 @@
 * [Related Software Systems](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-Related-Software-Systems)
 
 ### 📎 Templates
+* [Bug Issue Template](https://github.com/bounswe/2021SpringGroup9/wiki/Bug-Issue-Template)
+* [Documentation Issue Template](https://github.com/bounswe/2021SpringGroup9/wiki/Documentation-Issue-Template)
 * [Meeting Report Template](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-Report-Template)
+* [Programming Issue Template](https://github.com/bounswe/2021SpringGroup9/wiki/Programming-Issue-Template)
