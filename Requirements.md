@@ -179,7 +179,6 @@
     * **2.5.1.1** Response time shall be short enough not to harm interactivity. Exact limits will be determined.
     * **2.5.1.2** Reducing the response time for users(1.1.1.1) should be prioritized over others. 
 * **2.5.2 Maintenance**
-    * **2.5.2.1** Registered users shall be informed about content and time of the maintenance as early as possible.
-    * **2.5.2.2** Measures shall be taken to shorten the downtime as much as possible.
+    * **2.5.2.1** Measures shall be taken to shorten the downtime as much as possible.
 
 </details>
