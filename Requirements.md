@@ -6,7 +6,7 @@
 * **Follow:** A way for users to see other users' posts or posts that have related tags in their main page.
 * **Guest:** The people visiting the app but not yet signed up.
 * **Inappropriate Content:** Text or images that disturb users.
-* **Location:**A location might be a point or a region on the map. 
+* **Location:** A location might be a point or a region on the map. 
 * **Notification:** Giving information about the actions that is happening on the app.
 * **Main Page:** The page that welcomes users when they first open the app. Users can navigate to other pages from main page.
 * **Memory:** The reason a user posts. Users share their experiences and feelings by using posts.
