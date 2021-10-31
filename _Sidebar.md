@@ -1,26 +1,21 @@
-### [Home](https://github.com/bounswe/2021SpringGroup9/wiki) 🏠 
-### 👪 Us 
-* [Mert Alkan](https://github.com/bounswe/2021SpringGroup9/wiki/Mert-Alkan)
-* [Ahmet Melih Aydoğdu (Communicator)](https://github.com/bounswe/2021SpringGroup9/wiki/Ahmet-Melih-Aydo%C4%9Fdu)
-* [Zehranaz Canfes](https://github.com/bounswe/2021SpringGroup9/wiki/Zehranaz-Canfes)
-* [Mustafa Emir Çolak](https://github.com/bounswe/2021SpringGroup9/wiki/Mustafa-Emir-Çolak)
-* [Ömer Barış Erkek](https://github.com/bounswe/2021SpringGroup9/wiki/%C3%96mer-Bar%C4%B1%C5%9F-Erkek)
-* [Melih Özcan](https://github.com/bounswe/2021SpringGroup9/wiki/Melih-Özcan)
-* [Ahmet İbrahim Şentürk](https://github.com/bounswe/2021SpringGroup9/wiki/Ahmet-İbrahim-Şentürk)
-* [Niyazi Ülke](https://github.com/bounswe/2021SpringGroup9/wiki/Niyazi-%C3%9Clke)
-* ~[Kadir Kalkan](https://github.com/bounswe/2021SpringGroup9/wiki/Kadir-Kalkan)~
+### 🏠 [Home](https://github.com/bounswe/2021SpringGroup9/wiki) 
+
 ### 💬 Communication 
 * [Communication Plan](https://github.com/bounswe/2021SpringGroup9/wiki/Communication-Plan)
 
 ### 📈  Effort Tracking 
 * [Weekly Efforts](https://github.com/bounswe/2021SpringGroup9/wiki/Weekly-Efforts)
+### Practice App
+   * [API Documentation](https://github.com/bounswe/2021SpringGroup9/wiki/Practice-App---API-Documentation)
+### 📆 Project Plans & Milestone Reports
+* Milestone Reports
+  * [CMPE352 - Milestone Report 1](https://github.com/bounswe/2021SpringGroup9/blob/master/deliverables/M1-Group9.pdf)
+* Project Plans
+  * [352 - Project Plan](https://github.com/bounswe/2021SpringGroup9/wiki/Project-Plan)
+  * [451 - Tentative Project Plan](https://github.com/bounswe/2021SpringGroup9/wiki/Tentative-Project-Plan-CMPE-451)
+  * [Responsibility Assignment Matrix (RAM)](https://github.com/bounswe/2021SpringGroup9/wiki/Responsibility-Assignment-Matrix)
 
-### 📆 Project Plans
-* [352 - Project Plan](https://github.com/bounswe/2021SpringGroup9/wiki/Project-Plan)
-* [451 - Tentative Project Plan](https://github.com/bounswe/2021SpringGroup9/wiki/Tentative-Project-Plan-CMPE-451)
-* [Responsibility Assignment Matrix (RAM)](https://github.com/bounswe/2021SpringGroup9/wiki/Responsibility-Assignment-Matrix)
-
-### 💻 Project 
+### 💻 Project Documentation 
 * [Project Selection](https://github.com/bounswe/2021SpringGroup9/wiki/CMPE352-&-CMPE451-Project-Selection)
 * [Requirements](https://github.com/bounswe/2021SpringGroup9/wiki/Requirements)
 * [Questions to Customer](https://github.com/bounswe/2021SpringGroup9/wiki/Questions-To-Customer)
@@ -32,9 +27,6 @@
   * [Use Case Diagram](https://github.com/bounswe/2021SpringGroup9/wiki/Use-Case-Diagram)
   * [Class Diagram](https://github.com/bounswe/2021SpringGroup9/wiki/Class-Diagram)
   * [Sequence Diagrams](https://github.com/bounswe/2021SpringGroup9/wiki/Sequence-Diagrams)
-* [Milestone Report 1](https://github.com/bounswe/2021SpringGroup9/blob/master/deliverables/M1-Group9.pdf)
-* Practice App
-  * [Documentation](https://github.com/bounswe/2021SpringGroup9/wiki/Practice-App---API-Documentation)
 
 ### 📝 Regular Meeting Reports 
 #### CMPE 352 Meetings
