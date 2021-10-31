@@ -1,3 +1,5 @@
+- CMPE 352 WEEKLY EFFORTS
+
 <details> 
 <summary> <b> Week 1 (23.03.2021 - 30.03.2021) </b></summary>
 
@@ -230,4 +232,44 @@
     - Type of Work: Documentation
     - Relevant issues: 
 
+</details>
+
+
+- CMPE 451 WEEKLY EFFORTS
+
+<details> 
+<summary> <b> Week 1 (11.10.2021 - 18.10.2021) <\b></summary>
+
+- Task: Attended our weekly lab and discord meetings.
+    - Duration: (Total) 2 hours 40 minutes.
+    - Type of Work: Weekly Meetings
+    - Relevant links: (Respective meeting report links are on the sidebar.)
+
+</details>
+
+<details> 
+<summary> <b> Week 2 (18.10.2021 - 25.10.2021) <\b></summary>
+
+- Task: Attended our weekly lab and discord meetings.
+    - Duration: (Total) 2 and a half hours.
+    - Type of Work: Weekly Meetings
+    - Relevant links: (Respective meeting report links are on the sidebar.)
+- Task: Added the 3 milestones and their descriptions to the issue system.
+    - Duration: 15 minutes.
+    - Type of Work: Issues
+    - Relevant links: https://github.com/bounswe/2021SpringGroup9/issues/232
+</details>
+
+<details> 
+<summary> <b> Week 3 (26.10.2021 - 1.10.2021) <\b></summary>
+
+- Task: Attended our weekly lab and discord meetings.
+    - Duration: (Total) 3 hours.
+    - Type of Work: Weekly Meetings
+    - Relevant links: (Respective meeting report links are on the sidebar.)
+
+- Task: Fixed the scoping on our sequence diagrams. Then made modifications to the diagrams to be more compatible with our class diagram, also tried to make the diagrams more comprehensible.
+    - Duration: ~ 4-4.5 hours.
+    - Type of Work: Documentation
+    - Relevant links: https://github.com/bounswe/2021SpringGroup9/issues/235, https://github.com/bounswe/2021SpringGroup9/issues/233
 </details>
