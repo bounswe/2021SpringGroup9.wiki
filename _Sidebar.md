@@ -57,7 +57,7 @@
 * [Meeting 1 (15.10.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-1-Report-15.10.2021)
 * [Lab 2 (19.10.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Lab-2-Meeting-Report-(19.10.2021))
 * [Meeting 2 (25.10.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-2-Report-25.10.2021)
-* [Lab 3 (26.10.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Lab-3-(26.10.2021))
+* [Lab 3 (26.10.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Lab-3-Meeting-Report-(26.10.2021))
 * [Meeting 3 (31.10.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-3-Report-31.10.2021)
 ### 🔍 Research 
 * [About Git](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-Git)
