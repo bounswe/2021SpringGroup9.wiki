@@ -102,7 +102,6 @@
     * **1.1.2.11.7** Registered users shall choose to receive notifications or not.
   * **1.1.2.12 Reporting**
     * **1.1.2.12.1** Registered users shall be able to report inappropriate content or registered users.
-    * **1.1.2.12.2** Report of an inappropriate content shall notify admins.
   * **1.1.2.13 Editing Posts**
     * **1.1.2.13.1** Registered users shall be able to edit the main part of their posts. 
     * **1.1.2.13.2** Registered users shall be able to edit the tags of their posts. 
@@ -118,8 +117,11 @@
 * **1.2.2 Sign In**
   * **1.2.2.1** System shall have a "Forgotten Password" option in case registered users forget their password. Registered users will enter their emails and a link where they can change their password will be sent by the system via their emails.
   * **1.2.2.2** System shall provide the user a "Remember Me" option to save login information in local.
-* **1.2.3. Guest Entry**
+* **1.2.3 Guest Entry**
   * **1.2.1.1** System should request the guest users to sign up for them to use the Android application. 
+* **1.2.4 Notification** 
+  * **1.2.4.1** System shall notify admins in case of a report of an inappropriate content. 
+
 
 </details>
 
@@ -130,17 +132,16 @@
 
 * **2.1.1** System should grant the registered users options to ensure their privacy.
   * **2.1.1.1** System should ask registered users to choose the permissions granted to the app such as tracing one's location and so on.
-  * **2.1.1.2** System should allow registered users to be able to have their profile private or public. 
-* **2.1.2** Users shall be informed about our privacy policy by the system.
+* **2.1.2** Registered users shall be informed about our privacy policy by the system.
   * **2.1.2.1** There will be a users' agreement (privacy policy) page related to our privacy policy.
 
 </details>
 <details>
 <summary><b>2.2 Security<\b></summary>
 
-* **2.2.1** The user passwords should be encrypted in the database.
-  * **2.2.1.1** User passwords should be at least 8 characters long and should contain at least 1 uppercase letter, 1 number, 1 symbol. 
-  * **2.2.1.2** User passwords should not contain the registered user's username.  
+* **2.2.1** The registered user passwords should be encrypted in the database.
+  * **2.2.1.1** Registered user passwords should be at least 8 characters long and should contain at least 1 uppercase letter, 1 number, 1 symbol. 
+  * **2.2.1.2** Registered user passwords should not contain the registered user's username.  
 * **2.2.2** A verification email should be sent to the registered user if password change is requested. Until the registered user verifies the change, the password should not be changed.
 * **2.2.3** Admins should change their passwords every 180 days. This should be reminded to the admin via email. 
 * **2.2.4** After 4 unsuccessful password entries, the registered users should verify that it was them by clicking the verification link sent to them via email. 
