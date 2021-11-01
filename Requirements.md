@@ -72,7 +72,7 @@
   * **1.1.2.5 Viewing Posts**
     * **1.1.2.5.1** Registered users shall be able to view the posts of the registered users, places and tags that they follow.
     * **1.1.2.5.2** Registered users shall be able to view posts on the locations they choose from the map. 
-    * **1.1.2.5.3** For all posts, number of view will be displayed on the post.
+    * **1.1.2.5.3** Registered users shall be able to view the number of views of a post.
   * **1.1.2.6 Searching and Filtering**
     * **1.1.2.6.1** Registered users shall be able to search for posts posted at a specific time and date.  
     * **1.1.2.6.1** Registered users shall be able to search for posts using the map.  
