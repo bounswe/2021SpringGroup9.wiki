@@ -1,10 +1,10 @@
 # 1. View a User's Profile
-**Actor**: Guest, Registered User or Admin
+**Actor**: Guest, Registered User, or Admin
 
 **Preconditions**: None
 
 **Actions:**
-* Clicks on a profile to see the see the user's profile page.
+* Clicks on a profile to see the user's profile page.
 
 <p>
 <img src = "https://github.com/bounswe/2021SpringGroup9/blob/master/wiki-images/sequence-diagrams/sequencediagrams-1.drawio.png" width="80%" height="80%">
@@ -35,16 +35,16 @@
 **Actions:**
  - Report a post that a registered user thinks is inappropriate
 
-![ReportSequence](https://github.com/bounswe/2021SpringGroup9/blob/master/wiki-images/sequence-diagrams/sequencediagrams-3.drawio.png)
+![ReportSequence](https://user-images.githubusercontent.com/35606355/139731200-aef12808-b1a8-4659-9c6e-1916b3e18fa6.png)
 
 # 4. Sign up
 **Actor:** Guest
 
 **Preconditions:**
-- Since this is user, he/she is not logged in.
+- Since this is a user, he/she is not logged in.
 
 **Actions:**
-- Writes down an username, password, email and his/her name surname.
+- Writes down a username, password, email, and his/her name surname.
 
 ![Untitled Diagram-Mert Alkan](https://github.com/bounswe/2021SpringGroup9/blob/master/wiki-images/sequence-diagrams/sequencediagrams-4.drawio.png)
 
@@ -65,7 +65,7 @@
 **Preconditions:**
  - User is registered to the application.
  - Their login credentials are saved.
- - They are at the page of a post.
+ - They are on the page of a post.
 
 **Actions:**
  - User comments on a post.
@@ -76,7 +76,7 @@
 **Actor:** Registered User
 
 **Preconditions:**
-- The user is signed in and is checking profile of another user.
+- The user is signed in and is checking the profile of another user.
 
 **Actions:**
 - Clicks the follow button.
@@ -84,25 +84,25 @@
 ![Follow Diagram](https://github.com/bounswe/2021SpringGroup9/blob/master/wiki-images/sequence-diagrams/sequencediagrams-7.drawio.png)
 
 # 8. Search a User
-**Actor:** Guest, Registered User or Admin
+**Actor:** Guest, Registered User, or Admin
 
 **Preconditions:** 
-- The user is on search page for users.
+- The user is on the search page for users.
 
 **Actions:** 
-- Writes a user name and searchs for users with that name.
+- Writes a user name and search for users with that name.
 
 ![Search Diagram](https://github.com/bounswe/2021SpringGroup9/blob/master/wiki-images/sequence-diagrams/sequencediagrams-8.drawio.png)
 
 # 9. Search Posts Containing a Location
 
-**Actor:** Guest, Registered User or Admin
+**Actor:** Guest, Registered User, or Admin
 
 **Preconditions:** 
 - The user is on explore page for locations.
 
 **Actions:** 
-- Writes a location name and searchs for posts with that location.
+- Writes a location name and search for posts with that location.
 
 ![Search Diagram](https://github.com/bounswe/2021SpringGroup9/blob/master/wiki-images/sequence-diagrams/sequencediagrams-9.drawio.png)
 
