@@ -33,7 +33,7 @@
 
 * **1.1.1 User Types**
   * **1.1.1.1 Registered User**
-    * **1.1.1.1.1** Registered Users shall be able to fill their profile page with their information.
+    * **1.1.1.1.1** Registered Users shall be able to fill their profile page with their information. This information includes their  names, surnames, profile photos.
     * **1.1.1.1.2** Registered Users shall be able to view posts.
     * **1.1.1.1.3** Registered Users shall be able to sign in by using their username or email, and password.
     * **1.1.1.1.4** Registered Users shall be able to sign out.
@@ -60,9 +60,6 @@
     * **1.1.2.1.1** Guests shall be able to sign up via providing their name, surname and e-mail address, and choosing a username and password. 
   * **1.1.2.2 Sign In**
     * **1.1.2.2.1** Registered users shall be able to sign in with their username/e-mail address and password.
-    * **1.1.2.2.2** There shall be a "Forgotten Password" option in case registered users forget their password.
-    * **1.1.2.2.3** There shall be a "Remember Me" option to save login information in local.
-    * **1.1.2.2.3** Registered users should reset their passwords in case they forgot their passwords. 
   * **1.1.2.3 Guest Entry**
     * **1.1.2.3.1** Guests shall be able to enter the web application without signing up. 
   * **1.1.2.4 Creating Posts**
@@ -92,7 +89,7 @@
     * **1.1.2.9.4** Posts from followed users or posts that contain the followed places/tags will show up on the registered user's main page.
     * **1.1.2.9.5** Registered users will be able to follow a private profile only if the owner of the private profile approves the follow request.
   * **1.1.2.10 Registered User Profile Page**
-    * **1.1.2.10.1** Registered users shall be able to edit their bios and other information that is displayed.
+    * **1.1.2.10.1** Registered users shall be able to edit their bios, names, surnames.
     * **1.1.2.10.2** Registered users shall have a feed to display their activities.
     * **1.1.2.10.3** Registered users shall be able to choose whether the profile page will be accessible to guests or registered users.
   * **1.1.2.11 Notification**
@@ -117,14 +114,11 @@
 <summary><b>1.2 System Requirements<\b></summary>
 
 * **1.2.1 Sign Up**
-  * **1.2.1.1** System shall request name, surname, e-mail address, username and password from guests who sign up.
-  * **1.2.1.2** System shall ask the guests to verify their email addresses after signing up.
-  * **1.2.1.3** System should wait for the guests to accept the Privacy Policy to complete signing up. 
+  * **1.2.1.1** System shall ask the user to verify their address.
 * **1.2.2 Sign In**
-  * **1.2.2.1** System should request username or e-mail address and password from registered users who sign in.
-  * **1.2.2.2** There shall be a "Forgotten Password" option.
-    * **1.2.2.2.1** System should request registered user's username or e-mail address. Then, system should send an e-mail to reset the password.
-  * **1.2.2.3** There shall be a "Remember Me" option to save login information in local.
+  * **1.2.2.1** System shall have a "Forgotten Password" option in case registered users forget their password. Registered users will enter their emails and a link where they can change their password will be sent by the system via their emails.
+    * **1.2.2.1.1** System should request registered user's username or e-mail address. Then, system should send an e-mail to reset the password.
+  * **1.2.2.2** System shall provide the user a "Remember Me" option to save login information in local.
 * **1.2.3. Guest Entry**
   * **1.2.1.1** System should request the guest users to sign up for them to use the Android application. 
 
@@ -135,10 +129,10 @@
 <details>
 <summary><b>2.1 Privacy<\b></summary> 
 
-* **2.1.1** Registered users shall be granted with many options to ensure privacy.
-  * **2.1.1.1** Registered users shall be able to have private profile or public profile. They can choose either or them. 
-  * **2.1.1.2** Registered users shall be able to choose the permissions granted to the app such as tracing one's location.
-* **2.1.2** Users shall be informed about our privacy policy.
+* **2.1.1** System should grant the registered users options to ensure their privacy.
+  * **2.1.1.1** System should ask registered users to choose the permissions granted to the app such as tracing one's location and so on.
+  * **2.1.1.2** System should allow registered users to be able to have their profile private or public. 
+* **2.1.2** Users shall be informed about our privacy policy by the system.
   * **2.1.2.1** There will be a users' agreement (privacy policy) page related to our privacy policy.
 
 </details>
