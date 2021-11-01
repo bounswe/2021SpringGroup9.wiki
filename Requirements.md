@@ -110,7 +110,7 @@
   * **1.2.1.1** System shall ask the user to verify their address.
 * **1.2.2 Sign In**
   * **1.2.2.1** System shall have a "Forgotten Password" option in case registered users forget their password. Registered users will enter their emails and a link where they can change their password will be sent by the system via their emails.
-  * **1.2.2.2** System shall provide the user a "Remember Me" option to save login information in local.
+  * **1.2.2.2** System shall provide the user a "Remember Me" option to save username and password in local.
 * **1.2.3 Guest Entry**
   * **1.2.3.1** System should request the guest users to sign up for them to use the Android application. 
 * **1.2.4 Notification** 
