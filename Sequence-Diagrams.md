@@ -26,14 +26,14 @@
 
 
 
-# 3. Report
-**Actor:** Registered User ,Admin or Guest
+# 3. Report a Post
+**Actor:** Registered User
 
 **Preconditions:**
  - User is registered to the application
 
 **Actions:**
- - Report a post that one thinks is inappropriate
+ - Report a post that a registered user thinks is inappropriate
 
 ![ReportSequence](https://github.com/bounswe/2021SpringGroup9/blob/master/wiki-images/sequence-diagrams/sequencediagrams-3.drawio.png)
 
