@@ -1,9 +1,14 @@
 # Welcome to CMPE 352 / 451 - Group 9 Wiki!
+
+
 ## About Us 
 We are a group of 8 Boğaziçi University students gathered for the course CMPE 352 Fundamentals of Software Engineering, and CMPE 451 Project Development in Software Engineering. Our objective for this course is to learn and apply the fundamentals of software engineering using up-to-date technologies. The product we will be developing throughout the course is a social media platform named **Postory**. 
 
 ## About Postory Project
 Our project focuses on two main aspects of human memories: location and time. The users will be able to share 'location and time based stories' in Postory. One of our main aims is to provide our users a flexible way of defining location and time similar to the way they prefer. The other one is to build a system that contribute to creating crowdsourced memoirs about locations and time periods. If you're interested, there's a lot more to discover about our project! You can learn much more by checking our requirements, scenarios & mockups and design documents. 
+
+  <img src="https://user-images.githubusercontent.com/52619088/139734287-271be973-fb00-44c1-a1bc-d561cb6e8e42.jpeg" width="350" height="350" />
+
 
 ## 👪 Team Members
 [Mert Alkan](https://github.com/bounswe/2021SpringGroup9/wiki/Mert-Alkan)
