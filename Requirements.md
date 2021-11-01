@@ -93,13 +93,7 @@
     * **1.1.2.10.2** Registered users shall have a feed to display their activities.
     * **1.1.2.10.3** Registered users shall be able to choose whether the profile page will be accessible to guests or registered users.
   * **1.1.2.11 Notification**
-    * **1.1.2.11.1** Registered users shall be notified when the anniversary of a certain event comes near. 
-    * **1.1.2.11.2** Registered users shall be notified in the case that they are not too active on the app on a regular basis.
-    * **1.1.2.11.3** Registered users with private account will receive notification when they receive a follow request.
-    * **1.1.2.11.4** Registered users shall be notified when someone starts to follow them.
-    * **1.1.2.11.5** Registered users shall be notified when someone likes their posts.
-    * **1.1.2.11.6** Registered users shall be notified when someone comments on their posts.
-    * **1.1.2.11.7** Registered users shall choose to receive notifications or not.
+    * **1.1.2.11.1** Registered users shall choose to receive notifications or not.
   * **1.1.2.12 Reporting**
     * **1.1.2.12.1** Registered users shall be able to report inappropriate content or registered users.
   * **1.1.2.13 Editing Posts**
@@ -121,7 +115,10 @@
   * **1.2.1.1** System should request the guest users to sign up for them to use the Android application. 
 * **1.2.4 Notification** 
   * **1.2.4.1** System shall notify admins in case of a report of an inappropriate content. 
-
+  * **1.2.4.4** System shall notify registered users with private accounts when they receive a follow request.
+  * **1.2.4.5** System shall notify registered users when someone starts to follow them.
+  * **1.2.4.6** System shall notify registered users when someone likes their posts.
+  * **1.2.4.7** System shall notify registered users when someone comments on their posts.
 
 </details>
 
