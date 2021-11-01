@@ -73,6 +73,7 @@
     * **1.1.2.5.1** Registered users shall be able to view the posts of the registered users, places and tags that they follow.
     * **1.1.2.5.2** Registered users shall be able to view posts on the locations they choose from the map. 
     * **1.1.2.5.3** Registered users shall be able to view the number of views of a post.
+    * **1.1.2.5.4** Registered users shall be able to view the posts from registered users they follow or posts that contain the places/tags they follow on the registered user's main page.
   * **1.1.2.6 Searching and Filtering**
     * **1.1.2.6.1** Registered users shall be able to search for posts posted at a specific time and date.  
     * **1.1.2.6.1** Registered users shall be able to search for posts using the map.  
@@ -86,14 +87,13 @@
     * **1.1.2.9.1** Registered users shall be able to follow the registered users with public profiles without sending request.
     * **1.1.2.9.2** Registered users shall be able to send follow requests to private profiles.
     * **1.1.2.9.3** Registered users shall be able to follow locations.
-    * **1.1.2.9.4** Posts from followed users or posts that contain the followed places/tags will show up on the registered user's main page.
-    * **1.1.2.9.5** Registered users will be able to follow a private profile only if the owner of the private profile approves the follow request.
+    * **1.1.2.9.4** Registered users will be able to follow a private profile only if the owner of the private profile approves the follow request.
   * **1.1.2.10 Registered User Profile Page**
     * **1.1.2.10.1** Registered users shall be able to edit their bios, names, surnames.
     * **1.1.2.10.2** Registered users shall have a feed to display their activities.
     * **1.1.2.10.3** Registered users shall be able to choose whether the profile page will be accessible to guests or registered users.
   * **1.1.2.11 Notification**
-    * **1.1.2.11.1** Registered users shall choose to receive notifications or not.
+    * **1.1.2.11.1** Registered users shall be able to choose to receive notifications or not.
   * **1.1.2.12 Reporting**
     * **1.1.2.12.1** Registered users shall be able to report inappropriate content or registered users.
   * **1.1.2.13 Editing Posts**
@@ -112,7 +112,7 @@
   * **1.2.2.1** System shall have a "Forgotten Password" option in case registered users forget their password. Registered users will enter their emails and a link where they can change their password will be sent by the system via their emails.
   * **1.2.2.2** System shall provide the user a "Remember Me" option to save login information in local.
 * **1.2.3 Guest Entry**
-  * **1.2.1.1** System should request the guest users to sign up for them to use the Android application. 
+  * **1.2.3.1** System should request the guest users to sign up for them to use the Android application. 
 * **1.2.4 Notification** 
   * **1.2.4.1** System shall notify admins in case of a report of an inappropriate content. 
   * **1.2.4.2** System shall notify registered users with private accounts when they receive a follow request.
