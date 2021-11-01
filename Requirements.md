@@ -115,10 +115,10 @@
   * **1.2.1.1** System should request the guest users to sign up for them to use the Android application. 
 * **1.2.4 Notification** 
   * **1.2.4.1** System shall notify admins in case of a report of an inappropriate content. 
-  * **1.2.4.4** System shall notify registered users with private accounts when they receive a follow request.
-  * **1.2.4.5** System shall notify registered users when someone starts to follow them.
-  * **1.2.4.6** System shall notify registered users when someone likes their posts.
-  * **1.2.4.7** System shall notify registered users when someone comments on their posts.
+  * **1.2.4.2** System shall notify registered users with private accounts when they receive a follow request.
+  * **1.2.4.3** System shall notify registered users when someone starts to follow them.
+  * **1.2.4.4** System shall notify registered users when someone likes their posts.
+  * **1.2.4.5** System shall notify registered users when someone comments on their posts.
 
 </details>
 
