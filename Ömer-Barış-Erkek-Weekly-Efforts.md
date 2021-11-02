@@ -279,3 +279,16 @@
 	- [Meeting Report](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-2-Report-25.10.2021)
 - Total time spent: 2 hours and 30 minutes
 </details>
+<details>
+<summary> Week 3 </summary>
+
+- I attended the weekly Lab meeting of our group. We reviewed feedback notes of TA and discussed project material
+    - Type of work: Meeting
+    - Time spent: 2 hours
+    - [Meeting Report](https://github.com/bounswe/2021SpringGroup9/wiki/Lab-3-Meeting-Report-(26.10.2021)) 
+- I attended the weekly Discord meeting of our group. We finalized the discussion of project material and decided on a logo.
+    - Type of work: Meeting
+    - Time spent: 1 hours and 30 minutes
+    - [Meeting Report](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-3-Report-31.10.2021)
+- Total time spent: 3 hours and 30 minutes 
+</details>
