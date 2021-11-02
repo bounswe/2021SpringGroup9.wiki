@@ -15,7 +15,7 @@
 * **Profile Page:** A specific page for a registered user that includes her personal knowledge that she wants to share.
 * **Public Profile:** A user's page that can be viewed by everyone.
 * **Registered User:** The people who have signed up and verified their email addresses.
-* **Report:** Informing against a content that may be inappropriate to the admins to be evaluated and deleted if necessary. 
+* **Report:** Informing against a post that may be inappropriate to the admins to be evaluated and deleted if necessary. 
 * **Reset Password:** After clicking the link sent by admins when registered users forget their passwords, the registered user selects a new password and signs in again. 
 * **Sign in:** Entering the application by providing the correct password and email. 
 * **Sign up:** Creating an account via providing email, username, password to use the application not as a guest.
@@ -43,7 +43,7 @@
     * **1.1.1.1.8** Registered Users shall be able to save posts.
   * **1.1.1.2 Admin**
     * **1.1.1.2.1** Admins shall be able to view posts.
-    * **1.1.1.2.2** Admins shall be able to revise reports of inappropriate content.
+    * **1.1.1.2.2** Admins shall be able to revise reports of inappropriate post.
     * **1.1.1.2.3** Admins shall be able to ban registered users.
     * **1.1.1.2.4** Admins shall be able to remove a post.
     * **1.1.1.2.5** Admins shall be able to remove a comment under a post.
@@ -95,7 +95,7 @@
   * **1.1.2.11 Notification**
     * **1.1.2.11.1** Registered users shall be able to choose to receive notifications or not.
   * **1.1.2.12 Reporting**
-    * **1.1.2.12.1** Registered users shall be able to report inappropriate content or registered users.
+    * **1.1.2.12.1** Registered users shall be able to report inappropriate posts.
   * **1.1.2.13 Editing Posts**
     * **1.1.2.13.1** Registered users shall be able to edit the main part of their posts. 
     * **1.1.2.13.2** Registered users shall be able to edit the tags of their posts. 
@@ -114,7 +114,7 @@
 * **1.2.3 Guest Entry**
   * **1.2.3.1** System should request the guest users to sign up for them to use the Android application. 
 * **1.2.4 Notification** 
-  * **1.2.4.1** System shall notify admins in case of a report of an inappropriate content. 
+  * **1.2.4.1** System shall notify admins in case of a report of an inappropriate post.
   * **1.2.4.2** System shall notify registered users with private accounts when they receive a follow request.
   * **1.2.4.3** System shall notify registered users when someone starts to follow them.
   * **1.2.4.4** System shall notify registered users when someone likes their posts.
