@@ -81,7 +81,7 @@
 **Actions:**
 - Clicks the follow button.
 
-![Follow Diagram](https://github.com/bounswe/2021SpringGroup9/blob/master/wiki-images/sequence-diagrams/sequencediagrams-7.drawio.png)
+![Follow](https://user-images.githubusercontent.com/48022538/139824698-ab257f00-d580-43c7-b2f1-d7fd79460320.jpg)
 
 # 8. Search a User
 **Actor:** Guest, Registered User, or Admin
