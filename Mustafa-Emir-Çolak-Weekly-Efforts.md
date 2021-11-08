@@ -1,4 +1,4 @@
-- CMPE 451 WEEKLY EFFORTS
+# CMPE 451 WEEKLY EFFORTS
 
 <details> 
 <summary> <b> Week 1 (11.10.2021 - 18.10.2021) <\b></summary>
@@ -50,12 +50,12 @@
 <summary> <b> Week 4 (2.11.2021 - 8.11.2021) <\b></summary>
 
 - Task: Attended our weekly lab and discord meetings.
-    - Duration: 2-3 hours.
+    - Duration: ~ 3 hours.
     - Type of Work: Weekly Meetings
     - Relevant links: (Respective meeting report links are on the sidebar.)
 
-- Task: Implemented the general post content for the frontend home page.
-    - Duration: 4 hours.
+- Task: Implemented the general post content for the frontend home page. Also added some general styling for the home page.
+    - Duration: 4-5 hours.
     - Type of Work: Implementation
     - Relevant links: https://github.com/bounswe/2021SpringGroup9/issues/248
 
@@ -85,7 +85,7 @@
 
 
 
-- CMPE 352 WEEKLY EFFORTS
+# CMPE 352 WEEKLY EFFORTS
 
 <details> 
 <summary> <b> Week 1 (23.03.2021 - 30.03.2021) </b></summary>
