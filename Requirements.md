@@ -173,3 +173,10 @@
     * **2.5.2.1** Measures shall be taken to shorten the downtime as much as possible.
 
 </details>
+
+<details>
+<summary><b>2.6 Protocols<\b></summary>
+
+* **2.6.1**  [W3C Activity Streams 2.0 Protocol](https://www.w3.org/TR/activitystreams-core/) will be followed throughout the project implementation. 
+* **2.6.2** [W3C Standards](https://www.w3.org/standards/) will be followed. 
+</details>
