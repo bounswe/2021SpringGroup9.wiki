@@ -28,7 +28,7 @@
 </details>
 
 <details> 
-<summary> <b> Week 3 (26.10.2021 - 1.10.2021) <\b></summary>
+<summary> <b> Week 3 (26.10.2021 - 1.11.2021) <\b></summary>
 
 - Task: Attended our weekly lab and discord meetings.
     - Duration: (Total) 3 hours.
@@ -44,6 +44,21 @@
     - Duration: ~ 4-4.5 hours.
     - Type of Work: Documentation
     - Relevant links: https://github.com/bounswe/2021SpringGroup9/issues/235, https://github.com/bounswe/2021SpringGroup9/issues/233
+</details>
+
+<details> 
+<summary> <b> Week 4 (2.11.2021 - 8.11.2021) <\b></summary>
+
+- Task: Attended our weekly lab and discord meetings.
+    - Duration: 2-3 hours.
+    - Type of Work: Weekly Meetings
+    - Relevant links: (Respective meeting report links are on the sidebar.)
+
+- Task: Implemented the general post content for the frontend home page.
+    - Duration: 4 hours.
+    - Type of Work: Implementation
+    - Relevant links: https://github.com/bounswe/2021SpringGroup9/issues/248
+
 </details>
 
 
