@@ -393,3 +393,65 @@
 </details>
 
 ## CMPE 451
+
+<details> 
+<summary> <b>  Week 1 (12.10.2021 - 18.10.2021) </b></summary>
+
+* **Requirements Improvement**
+   
+    I removed UI elements from the requirements and wrote a better explanation for the location requirement. I added new explanations to the glossary and reordered it alphabetically: _50 minutes_ 
+
+    Related Issues: [Issue 217](https://github.com/bounswe/2021SpringGroup9/issues/217),[#Issue 218](https://github.com/bounswe/2021SpringGroup9/issues/218)
+
+* **Meetings**
+
+   Attended two meetings this week.
+   1. [Lab 1](https://github.com/bounswe/2021SpringGroup9/wiki/Lab-1-Meeting-Report-(12.10.2021)): _2 hours_
+   2. [Meeting 1](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-1-Report-15.10.2021): _40 minutes_
+
+* **Meeting Notes**
+
+   Took notes during [Meeting 1](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-1-Report-15.10.2021) and shared them after editing: _20 minutes_
+
+</details> 
+
+<details> 
+<summary> <b>  Week 2 (19.10.2021 - 25.10.2021) </b></summary>
+
+* **Meeting Report Template**
+   
+   Edited the [Meeting Report Template](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-Report-Template) according to the feedbacks from our TA: _20 minutes_
+
+    Related Issues: [Issue 231](https://github.com/bounswe/2021SpringGroup9/issues/231)
+
+* **Meetings**
+
+   Attended two meetings this week.
+   1. [Lab 2](https://github.com/bounswe/2021SpringGroup9/wiki/Lab-2-Meeting-Report-(19.10.2021)): _2 hours_
+   2. [Meeting 2](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-2-Report-25.10.2021): _30 minutes_
+
+</details> 
+
+<details> 
+<summary> <b>  Week 3 (26.10.2021 - 01.11.2021) </b></summary>
+
+* **Issue Templates**
+   
+   Researched about issue templates and created 3 issue templates for better project management: _1 hour 30 minutes_
+
+   Related Issues: [Issue 237](https://github.com/bounswe/2021SpringGroup9/issues/237)
+
+* **Logo**
+
+   Created logo for the project: _3 hours_
+
+   Related Issues: [Issue 238](https://github.com/bounswe/2021SpringGroup9/issues/238)
+
+* **Meetings**
+
+   Attended 2 meetings this week.
+
+   1. [Lab 3](https://github.com/bounswe/2021SpringGroup9/wiki/Lab-3-Meeting-Report-(26.10.2021)): _2 hours_
+   2. [Meeting 3](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-3-Report-31.10.2021): _1 hour 30 minutes_
+
+</details> 
