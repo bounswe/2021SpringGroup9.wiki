@@ -23,8 +23,7 @@
 ## Discussion
 1. We reviewed Project Plan and Class diagram, we decided on what to change in them
 2. We discussed how to handle and store the keys.
-3. We reorganized some parts of the project repository and made it ready for the implementation.
-4. We discussed how to advance on the implementation of the project and how Frontend, Backend, and Android crews should operate.
+3. We discussed how to advance on the implementation of the project and how Frontend, Backend, and Android crews should operate.
 
 
 ## Decisions
