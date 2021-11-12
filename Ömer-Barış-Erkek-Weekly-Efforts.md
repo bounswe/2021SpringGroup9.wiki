@@ -292,3 +292,36 @@
     - [Meeting Report](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-3-Report-31.10.2021)
 - Total time spent: 3 hours and 30 minutes 
 </details>
+<details>
+<summary> Week 4 </summary>
+
+- I attended the weekly Lab meeting of our group. We discussed implementation of the project and how each crew should operate.
+	- Type of work: Meeting
+	- Time spent: 1 hour and 45 minutes
+	- [Meeting Report](https://github.com/bounswe/2021SpringGroup9/wiki/Lab-4-Meeting-Report-(02.11.2021))
+- As the Frontend team, we met up and discussed how we should begin the implementation. We decided to implement _Homepage_ first and split up the components among team members.
+	- Type of work: Meeting
+	- Time spent: 1 hours and 30 minutes
+- My part of the work was to implement the top bar of _Homepage_. I created my own branch under the [frontend](https://github.com/bounswe/2021SpringGroup9/tree/frontend) branch, and implemented the top bar. I created two React components named _TopBar_ and _SearchBar_.
+	- Type of work: Implementation
+	- Time spent: 3 hours and 20 minutes
+	-  [frontend-topbar branch](https://github.com/bounswe/2021SpringGroup9/tree/frontend-topbar)
+	- [Relevant issue](https://github.com/bounswe/2021SpringGroup9/issues/249)
+- After all Frontend team members completed their implementations, we met up again to merge our sub-branches with the [frontend](https://github.com/bounswe/2021SpringGroup9/tree/frontend) branch. We merged the branches, closed our issues, and decided to continue with _Creating Posts_ page.
+	- Type of work: Meeting
+	- Time spent: 1 hour
+	- [Pull request for merging frontend-topbar branch](https://github.com/bounswe/2021SpringGroup9/pull/251)
+	- [Comment that closed my issue](https://github.com/bounswe/2021SpringGroup9/issues/249#issuecomment-962484030)
+- My part of the work was to implement text entering and time choosing components of _Creating Posts_ page. I created two branches under the frontend branch: branch to implement _TextChooser_ component and branch to implement _TimeChooser_ component. I implemented both components in their own branches.
+	- Type of work: Implementation
+	- Time spent: 1 hours and 55 minutes
+	- [frontend-textchooser branch](https://github.com/bounswe/2021SpringGroup9/tree/frontend-textchooser)
+	- [frontend-timechooser branch](https://github.com/bounswe/2021SpringGroup9/tree/frontend-timechooser)
+	- [Issue for TextChooser branch](https://github.com/bounswe/2021SpringGroup9/issues/253)
+	- [Issue for TimeChooser branch](https://github.com/bounswe/2021SpringGroup9/issues/254)
+- I attended the weekly Discord meeting of our group. We discussed activity streams and frontend-backend communication.
+	- Type of work: Meeting
+	- Time spent: 1 hour
+	- [Meeting Report](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-4-Report-08.11.2021)
+- Total time spent: 10 hours and 30 minutes
+</details>
