@@ -21,7 +21,7 @@
 1. Previously we could not be able to send images properly to the backend. This topic needs a bit of research. 
 2. Users should also be able to select only one time for post. So, the TimeChooser component should be updated accordingly.
 3. Frontend server should be deployed
-4. A guide for a presentation should be prepared. We decided we will use [this scenario] in the presentation. A detailed guide should be created as well.
+4. A guide for a presentation should be prepared. We decided we will use [this scenario](https://github.com/bounswe/2021SpringGroup9/wiki/Creating-Posts-Scenario-&-Mockup) in the presentation. A detailed guide should be created as well.
 5. Edit post page should be implemented
 
 
