@@ -71,6 +71,7 @@ job easier for the assignment of the week.
 
 * **Requirement - 1 hour - Wiki and Research - [Issue #27](https://github.com/bounswe/2021SpringGroup9/wiki/Requirements)**
 <br /> I made some research about requirements to grasp a better idea of the topic. I think [this](https://www.tutorialspoint.com/software_engineering/software_requirements.htm) explains the topic short and clear. I created **Sign Up**, **Sign In** sections in **System Requirements** and **Database** section in **Non-functional Requirements**. They can be found in [Requirements](https://github.com/bounswe/2021SpringGroup9/wiki/Requirements) page.
+
 </details>
 
 <details> 
