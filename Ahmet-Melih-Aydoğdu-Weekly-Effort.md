@@ -381,47 +381,108 @@ In this project, I spent a lot of time to research and learn new concepts becaus
 
 ## CMPE 451 Weekly Efforts
 <details> 
-<summary> <b> Week 1 (23.03.2021 - 29.03.2021) </b></summary>
-
-### Before Meeting
-* **Meeting Preparation - 1 hour - Research**
-<br /> We determined our meeting time in the lecture. Before the meeting, I examined the
-repositories that are created in the previous years. Based on both the assignment pdf and the
-repositories of the past years, I prepared the topics that will be discussed in the meeting.
-These topics were:
-  * Customizing labels and creating issues
-  * Creating communication plan
-  * Modifying README file
-  * Writing meeting note
-  * Taking lecture notes
-  * Research GitHub repositories that we like
-  * Creating Doodle for weekly meeting time
-  * Creating Wiki home page
-  * Creating Wiki side bar
-  * Creating personal Wiki page
+<summary> <b> Week 1 (12.10.2021 - 18.10.2021) </b></summary>
 
 ### Meeting
-* **Weekly Meeting - 1 hour - Meeting**
-<br /> At the meeting, we went through the topics that I prepared and discuss about how they
-should be done. We assigned each topic to one person in the group. Some tasks will be done
-individually by everyone. Each task was assigned to someone in the meeting. Creating issues
-task was assigned to our friend named Zehranaz Canfes. Because it was her task, I did not
-create an issue this week. Week after week tasks will be assigned to different people. Meeting report is [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-1-Report-26.03.2021).
+* **Weekly Lab - 2 hours - Meeting**
+<br /> At the meeting, we went through our wiki page, old TA's feedbacks and our deliverables. We decided to make some changes on those deliverables so that the implementation will be easier. We wrote down the necessary changes that should be made and each task was assigned to someone in the meeting. Our backend, frontend and android teams are formed. Also, we decided on our application's name. Meeting report can be found [here](https://github.com/bounswe/2021SpringGroup9/wiki/Lab-1-Meeting-Report-(12.10.2021)).
 
 ### Tasks
-* **Take Lecture Notes - 2 hours - Research - [Issue #2](https://github.com/bounswe/2021SpringGroup9/issues/2)**
-<br /> I took lecture notes on March 30. We thought that taking lecture notes would make our
-job easier for the assignment of the week.
+* **Enhance the Glossary - 1 hour - Wiki - [Issue #226](https://github.com/bounswe/2021SpringGroup9/issues/226)**
+<br /> In the requirements page, not all terms are defined and explained in the glossary section such as main page, inappropriate content and profile page. I added explanation in the glossary for those terms so that we and the people who reads the requirements can understand them easily. The glossary and requirements can be found [here](https://github.com/bounswe/2021SpringGroup9/wiki/Requirements).
+</details> 
 
-* **Research GitHub Repositories - 1.5 hours - Research - [Issue #12](https://github.com/bounswe/2021SpringGroup9/issues/12)**
-<br /> I made some research about GitHub repositories. I chose a repository that I like and added it to [Useful GitHub Repositories](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-GitHub-Repositories) together with my comments about it.
+<details> 
+<summary> <b> Week 2 (19.10.2021 - 25.10.2021) </b></summary>
 
-* **Learn More Git - 1.5 hours - Research - [Issue #15](https://github.com/bounswe/2021SpringGroup9/issues/15)**
-<br /> I watched a [video](https://youtu.be/1ffBJ4sVUb4) on YouTube.
+### Meeting
+* **Weekly Lab - 2 hours - Meeting**
+<br /> We reviewed our requirements page and the changes that we made last week. Also, our teacher and TA informed us about issue template. We discussed about which issue templates should we create. Meeting report can be found [here](https://github.com/bounswe/2021SpringGroup9/wiki/Lab-2-Meeting-Report-(19.10.2021)).
 
-* **Edit Personal Wiki Page - 30 minutes - Wiki - [Issue #11](https://github.com/bounswe/2021SpringGroup9/issues/11)**
-<br /> I prepared my own [Wiki page](https://github.com/bounswe/2021SpringGroup9/wiki/Ahmet-Melih-Aydo%C4%9Fdu).
+### Tasks
+* **Mail to TA - 10 Minutes - Wiki**
+<br /> We had some questions about the project in the weekly lab. Those were creation of issue templates, location logic in our application and technologies that can be used. I send an email about this topics to our  TA.
 
-* **Contact Assistan about Discussion Section on Github - 10 minutes - GitHub - [Issue #3](https://github.com/bounswe/2021SpringGroup9/issues/3)**
-<br /> I emailed to assistant and [Discussion](https://github.com/bounswe/2021SpringGroup9/discussions) section is now available on GitHub.
+<details> 
+<summary> <b> Week 3 (26.10.2021 - 01.11.2021) </b></summary>
+
+### Meeting
+* **Weekly Lab - 2 hours - Meeting**
+<br /> Before this lab, we received a feedback mail for our project from our TA. In this meeting, we reviewed all of the topics and discussed how to fix them. We separate these topic into 4 and those were:
+  * Finalize Requirements
+  * Finalize Project Plan
+  * Finalize Class and Sequence Diagrams
+  * Finalize Issue Templates
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; We assigned these tasks to different groups in the meeting. Meeting report can be found [here](https://github.com/bounswe/2021SpringGroup9/wiki/Lab-3-Meeting-Report-(26.10.2021)).
+
+* **Weekly Meeting - 1 hour and 30 minutes - Metting**
+<br /> We discussed the project plan that me and Ahmet Şentürk prepared. Everyone was OK with it. Niyazi Ülke and Zehranaz Canfer created some logos for our project. We reiviewed the logos and decided to use the logo that Niyazi Ülke created. We also reviewed the sequence diagram changes and we find inconsistencies in Follow a User and Report a User diagrams. We discussed about how to fix them. Meeting report can be found [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-3-Report-31.10.2021).
+
+### Tasks
+* **Finalize Project Plan - 2 hours - Wiki - [Issue #239](https://github.com/bounswe/2021SpringGroup9/issues/239)**
+<br /> Previously, we prepared a tentative project plan but a more detailed project plan is required to progress better. Me and Ahmet Şentürk had a meeting and prepared a project plan. We have 3 milestones. In the first milestone, we planned to run our application successfully. In the second milestone, we planned to add the fundemental structure of the application which is Google Maps. In the final milestone, we planned to finalize our application by adding admin and notification systems. We created the project plan in Project Libre and it can be found [here](https://github.com/bounswe/2021SpringGroup9/wiki/451---Project-Plan)
+
+* **Update Follow a User Sequence Diagram - 15 minutes - Wiki - [Issue #244](https://github.com/bounswe/2021SpringGroup9/issues/244)**
+<br /> There was an unnecessary step to follow a user. I changed it and make the sequence diagram consistent with other sequence diagrams.
+
+<details> 
+<summary> <b> Week 4 (02.11.2021 - 08.11.2021) </b></summary>
+
+### Meeting
+* **Weekly Lab - 2 hours - Meeting**
+<br /> We reviewed the project plan, issue templates, requirements, class and sequence diagrams. We also discuseed Activity Streams and the purpose of it and ask questions about it to our TA. We discussed about how to start implementation and how to organize files in the repository. We decided that every team will meet up in 1 or 2 days and start the implementation. Meeting notes can be found [here](https://github.com/bounswe/2021SpringGroup9/wiki/Lab-4-Meeting-Report-(02.11.2021)).
+
+* **Weekly Meeting - 1 hour - Meeting**
+<br /> We discussed activity streams and how to implement them in our application. We had questions about the purpose of this and how to use it. We decided to ask them in lab meeting. Also, we discussed about how to store images on backend and whether store a list or a json string in the backend for fields that require more than one objects. The backend team will further research and inform the group members. Meeting notes can be found [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-4-Report-08.11.2021).
+
+* **Backend Meeting - 1 hour - Meeting**
+<br /> We initialized the backend project and determined the steps to implement and give them priorities. Those were:
+    1. Initializing Backend Project
+    2. MongoDB and Django Integration
+    3. Implementing API Functionalities
+    4. Deploying the Project with GitHub Actions
+    
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; We researched about how to integrate MongoDB and Django. We found there were several ways to do it. We decided to research further about that and start implementation. Also, we should learn how to work with GitHub actions. Meeting notes can be found [here](https://github.com/bounswe/2021SpringGroup9/wiki/Backend-Meeting-1-(02.11.2021)).
+
+### Tasks
+* **Add Activity Stream to the Project Plan - 10 minutes - Wiki - [Issue #262](https://github.com/bounswe/2021SpringGroup9/issues/262)**
+<br /> In this week's lab, we talked about Activity Stream and when to implement it. We decided to implement at the final milestone. I added it to the our project plan. Project Plan can be found [here](https://github.com/bounswe/2021SpringGroup9/wiki/451---Project-Plan).
+
+* **Research MongoDB and Django Integration - 1 hour - Research**
+<br /> I watched a youtube tutorial video and create an example project to learn how to integrate and work with MongoDB. I used Docker for creating MongoDB server. I also created Dockerfile to run MongoDB and our backend together. In the following backend meeting, we created the models for Posts and connected MongoDB to our Django application. Youtube video can be found [here](https://www.youtube.com/watch?v=I17uA1sVQ2g).
+
+* **Research GitHub Actions - 1 hour - Research**
+<br /> I watched a youtube video to learn the basics of the GitHub actions. After that, I researched some actions that we can use to deploy our application. We need only two actions for deployment. One of them is for building and pushing the docker image and the other one is for connecting to AWS EC2 instance and running our application. Youtube video I watched can be found [here](https://www.youtube.com/watch?v=mFFXuXjVgkU).
+
+* **Create EC2 Instance on AWS - 30 minutes - Implementation**
+<br /> I created an EC2 Instance. The ports should be arranged so that they can accessible anywhere. After creating, the instance I installed docker and tested our application.
+
+<details> 
+<summary> <b> Week 5 (09.11.2021 - 15.11.2021) </b></summary>
+
+### Meeting
+* **Weekly Lab - 1 hour 45 minutes - Meeting**
+<br /> We discussed about how to write milestone report. We asked questions to our TA if we are going to put old deliverables to our milestone report or not. We also asked questions about activity stream. After this meeting, we received email from our TA which answers those questions. Also, we will send the secrets that we will use for deployment to our TA. Meeting notes can be found [here](https://github.com/bounswe/2021SpringGroup9/wiki/Lab-5-Meeting-Report-(09.11.2021)).
+
+
+### Tasks
+* **Send Mail to TA for Secrets - 15 minutes - Implementation**
+<br /> I arranged all the secrets and send an email to TA. The secrets will be used in GitHub actions.
+
+* **Create Workflow for Backend Deployment - 2 hour - Implementation - [Issue #283](https://github.com/bounswe/2021SpringGroup9/issues/283) - [PR #274](https://github.com/bounswe/2021SpringGroup9/pull/274)**
+<br /> Last week, I made research about GitHub actions. I used two actions in the workflow to deploy. First one uses Dockerfile to build and push the docker image and second one connects to EC2 instance with ssh and runs the docker images. Before deploying, I also run the docker images to see whether they work as we expected.
+
+* **Implement GET, PUT and DELETE API Functionalities - 2 hour - Implementation - [Issue #282](https://github.com/bounswe/2021SpringGroup9/issues/282) - [PR #275](https://github.com/bounswe/2021SpringGroup9/pull/275)**
+<br /> We only created the model for the posts that user creates and for those posts, I implemented GET, PUT and DELETE functionalities. I tested these functionalities with Postman.
+
+* **Add Backend Corsheaders - 15 minutes - Implementation**
+<br /> After implementing the API functionalities, frontend team informed us about an error they were getting. They cannot get the expected response from our API. The reason was that backend side was missing corsheaders. I added corsheaders and the problem is solved.
+
+* **Add Image Store Mechanism to Backend - 2 hour - Implementation**
+<br /> We decided to store the images on AWS S3 bucket so that when we redeploy the application the image database does not reset. I used [this](https://testdriven.io/blog/storing-django-static-and-media-files-on-amazon-s3/) website as reference. We use multipart/form-data while sending data to our backend and store the images directly to S3 bucket.
+
+* **Help Frontend Team for Deployment - 1 hour - Implementation**
+<br /> We used nearly the same workflow used for backend deployment. I showed how to adjust the backend workflow to deploy frontend.
+
 </details> 
