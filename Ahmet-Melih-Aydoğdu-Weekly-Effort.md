@@ -1,4 +1,5 @@
 **The headings indicate "Title - Time - Type of Work - Issue Link".**
+## CMPE 352 Weekly Efforts
 <details> 
 <summary> <b> Week 1 (23.03.2021 - 29.03.2021) </b></summary>
 
@@ -377,3 +378,5 @@ In this project, I spent a lot of time to research and learn new concepts becaus
 
 
 </details>
+
+## CMPE 451 Weekly Efforts
