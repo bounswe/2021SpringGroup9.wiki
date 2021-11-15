@@ -390,6 +390,7 @@ In this project, I spent a lot of time to research and learn new concepts becaus
 ### Tasks
 * **Enhance the Glossary - 1 hour - Wiki - [Issue #226](https://github.com/bounswe/2021SpringGroup9/issues/226)**
 <br /> In the requirements page, not all terms are defined and explained in the glossary section such as main page, inappropriate content and profile page. I added explanation in the glossary for those terms so that we and the people who reads the requirements can understand them easily. The glossary and requirements can be found [here](https://github.com/bounswe/2021SpringGroup9/wiki/Requirements).
+
 </details> 
 
 <details> 
@@ -402,6 +403,8 @@ In this project, I spent a lot of time to research and learn new concepts becaus
 ### Tasks
 * **Mail to TA - 10 Minutes - Wiki**
 <br /> We had some questions about the project in the weekly lab. Those were creation of issue templates, location logic in our application and technologies that can be used. I send an email about this topics to our  TA.
+
+</details> 
 
 <details> 
 <summary> <b> Week 3 (26.10.2021 - 01.11.2021) </b></summary>
