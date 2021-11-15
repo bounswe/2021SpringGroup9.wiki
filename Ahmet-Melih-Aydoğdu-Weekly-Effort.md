@@ -430,6 +430,8 @@ In this project, I spent a lot of time to research and learn new concepts becaus
 * **Update Follow a User Sequence Diagram - 15 minutes - Wiki - [Issue #244](https://github.com/bounswe/2021SpringGroup9/issues/244)**
 <br /> There was an unnecessary step to follow a user. I changed it and make the sequence diagram consistent with other sequence diagrams.
 
+</details> 
+
 <details> 
 <summary> <b> Week 4 (02.11.2021 - 08.11.2021) </b></summary>
 
@@ -461,6 +463,8 @@ In this project, I spent a lot of time to research and learn new concepts becaus
 
 * **Create EC2 Instance on AWS - 30 minutes - Implementation**
 <br /> I created an EC2 Instance. The ports should be arranged so that they can accessible anywhere. After creating, the instance I installed docker and tested our application.
+
+</details> 
 
 <details> 
 <summary> <b> Week 5 (09.11.2021 - 15.11.2021) </b></summary>
