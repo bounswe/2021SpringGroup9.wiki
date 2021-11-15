@@ -425,5 +425,3 @@ job easier for the assignment of the week.
 * **Contact Assistan about Discussion Section on Github - 10 minutes - GitHub - [Issue #3](https://github.com/bounswe/2021SpringGroup9/issues/3)**
 <br /> I emailed to assistant and [Discussion](https://github.com/bounswe/2021SpringGroup9/discussions) section is now available on GitHub.
 </details> 
-
-<details> 
