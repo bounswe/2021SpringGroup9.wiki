@@ -4,17 +4,17 @@
 
 ### Summary - Type of Work
 
-1. At the very first week of the Software Engineering course, our team initially decided on a meeting day and time, to discuss the things that we have covered on the first class and the first assignment. We have agreed on some crucial details like the first version of our communication plan as well as the task allocation of the first assignment. You can see the our first meeting report, written by Niyazi Ulke, [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-1-Report-26.03.2021). 
-2. My task for this week was to create the wiki page for the documentation on our research for useful GitHub repositories. I have created the [page](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-GitHub-Repositories) and add the first comments. 
-3. Like my teammates, I conducted a research on GitHub repositories and document the my favorite one for out wiki page, Transformers GitHub repository. It is an NLP repository which is crucial for everybody dealing with ML/IE related subjects. You can see my detailed documentation about it [here](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-GitHub-Repositories#transformers)
-4. I have created [my personal wiki page](https://github.com/bounswe/2021SpringGroup9/wiki/Ahmet-İbrahim-Şentürk)
+1. At the very first week of the Software Engineering course, our team initially decided on a meeting day and time, to discuss the things that we have covered in the first class and the first assignment. We have agreed on some crucial details like the first version of our communication plan as well as the task allocation of the first assignment. You can see our first meeting report, written by Niyazi Ulke, [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-1-Report-26.03.2021). 
+2. My task for this week was to create the wiki page for the documentation on our research for useful GitHub repositories. I have created the [page](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-GitHub-Repositories) and added the first comments. 
+3. Like my teammates, I researched GitHub repositories and document my favorite one for our wiki page, the Transformers GitHub repository. It is an NLP repository that is crucial for everybody dealing with ML/IE-related subjects. You can see my detailed documentation about it [here](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-GitHub-Repositories#transformers)
+4. I have created [my wiki page](https://github.com/bounswe/2021SpringGroup9/wiki/Ahmet-İbrahim-Şentürk)
 5. Finally for this week, I have discovered the basics of GitHub from Wikipedia and various websites.
 
 
 
 ## Time Table - Effort Tracking
 
-I kept track of the time I've spent on the tasks with a MacBook application "Be Focused". It is easy to use; you can open it from top bar and enter a task name for each task.
+I kept track of the time I've spent on the tasks with a MacBook application "Be Focused". It is easy to use; you can open it from the top bar and enter a task name for each task.
 
 You can see the details of the works for the tasks also by clicking on the task names.
 
@@ -35,11 +35,11 @@ You can see the details of the works for the tasks also by clicking on the task 
 
 ### Summary - Type of Work
 
-1. This week we had two meetings. In the first one we agreed on the requirements of our project and in the second one we discussed the details. We have distributed the tasks over the team members. You can see the  meeting reports, written by Niyazi Ulke and Zehranaz Canfes respectively: [1st]() and [2nd](). 
-2. My task for this week was to document the sign in/up and recommendation sections of requirements and to open an issue about it. 
+1. This week we had two meetings. In the first one, we agreed on the requirements of our project, and in the second one, we discussed the details. We have distributed the tasks to the team members. You can see the meeting reports, written by Niyazi Ulke and Zehranaz Canfes respectively: [1st]() and [2nd](). 
+2. My task for this week was to document the sign-in/up and recommendation sections of requirements and to open an issue about it. 
 3. Find a similar software product [here](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-Related-Software-Systems#hearhere)
 4. Writing down questions for customers [here](https://github.com/bounswe/2021SpringGroup9/wiki/Ahmet-İbrahim-Şentürk)
-5. Creating team board on Trello 
+5. Creating a team board on Trello 
 
 ### Time Table - Effort Tracking
 
@@ -68,21 +68,21 @@ You can see the details of the works for the tasks also by clicking on the task 
 ### Meetings
 
 * **Regular Weekly Meeting (Meeting 5) - 1 hour** 
-<br /> We decided on the 3 scenarios which were: creating posts, viewing posts and exploring. Then we divided into 3 groups to do the mockups and each scenario is assigned to seperate group. The details of the meeting: [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-5-Report-15.04.2021).
+<br /> We decided on the 3 scenarios which were: creating posts, viewing posts, and exploring. Then we divided into 3 groups to do the mockups and each scenario is assigned to a separate group. The details of the meeting: [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-5-Report-15.04.2021).
 
 * **Mock-Up Template Meeting (Meeting 6)- 1 hour**
-<br /> After creating scenarios, we gathered to create template for both android an web pages. The details of the meeting: [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-6-Report-17.04.2021).
+<br /> After creating scenarios, we gathered to create templates for both android and web pages. The details of the meeting: [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-6-Report-17.04.2021).
 
 * **Customer Meeting - 1 hour**
 <br /> We asked our questions to the customer. The details of the meeting: [here](https://github.com/bounswe/2021SpringGroup9/wiki/Customer-Meeting-1-Report-14.04.2021)
 
 ### Tasks
 * **Creating The Searching and Filtering Scenario - 1 hour and 20 mins** 
-<br /> Melih Özcan, Niyazi Ülke and I worked on together as a small group to create a searching and filtering scenario for a guest persona. My job was to write down the scenario step by step which can be seen [here](https://github.com/bounswe/2021SpringGroup9/wiki/Searching-and-Filtering-Scenario-&-Mockup#scenario).
+<br /> Melih Özcan, Niyazi Ülke, and I worked together as a small group to create a searching and filtering scenario for a guest persona. My job was to write down the scenario step by step which can be seen [here](https://github.com/bounswe/2021SpringGroup9/wiki/Searching-and-Filtering-Scenario-&-Mockup#scenario).
 * **Creating The Android Mockup - 2 hours** 
-<br />Again with Melih Özcan and Niyazi Ülke we developed our mockup pages after deciding on the persona and the scenario. We started with andriod with  layout from our baseline template that we have decided before on Meeting 6. Refer [here](https://github.com/bounswe/2021SpringGroup9/wiki/Searching-and-Filtering-Scenario-&-Mockup#mockups)
+<br />Again with Melih Özcan and Niyazi Ülke we developed our mockup pages after deciding on the persona and the scenario. We started with Andriod with a layout from our baseline template that we have decided before on Meeting 6. Refer [here](https://github.com/bounswe/2021SpringGroup9/wiki/Searching-and-Filtering-Scenario-&-Mockup#mockups)
 * **Creating The Web Mockup - 2 hours and 30 mins** 
-<br />From anroid pages that we have created as a group before, I developed the web mockup pages using the same resources with android mockup. Then I upload the web mockup pages to the wiki page, [here](https://github.com/bounswe/2021SpringGroup9/wiki/Searching-and-Filtering-Scenario-&-Mockup#mockups).
+<br />From android pages that we have created as a group before, I developed the web mockup pages using the same resources with the android mockup. Then I upload the web mockup pages to the wiki page, [here](https://github.com/bounswe/2021SpringGroup9/wiki/Searching-and-Filtering-Scenario-&-Mockup#mockups).
 * **Examining Mockup Platforms - 30 mins** 
 <br />Since I have used draw.io before, I've checked the platform to see whether we could use it for our mockups or not. Our team decided on using draw.io
 
@@ -95,11 +95,11 @@ _See [issue 58](https://github.com/bounswe/2021SpringGroup9/issues/58)_
 ### Meetings
 
 * **Regular Weekly Meeting (Meeting 7) - 1 hour and 10 mins** 
-<br />In this meeting we talked about diagrams in general and how we can split the work. We assign a sequence diagram and 2 classes to each member, and decided to merge the classes and do the use case diagram together. I was assigned to do the sequence diagram for viewing a user's profile and the class diagrams for share and sign up classes.
+<br />In this meeting we talked about diagrams in general and how we can split the work. We assign a sequence diagram and 2 classes to each member and decided to merge the classes and do the use case diagram together. I was assigned to do the sequence diagram for viewing a user's profile and the class diagrams for sharing and signing up for classes.
 The details of the meeting: [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-7-Report-21.04.2021).
 
 * **Use Case Meeting (Meeting 6)- 1 hour**
-<br />In this meeting we started to implement the use case diagram and we checked each other's sequence diagram. We also talked about some additional requirements that we came up with during the implementation of the sequence diagrams. I was assigned to update the "User" as "Registered User". We decided to learn the fundementals of UML and ask our questions to Gokhan (TA) on Tuesday's PS
+<br />In this meeting we started to implement the use case diagram and we checked each other's sequence diagram. We also talked about some additional requirements that we came up with during the implementation of the sequence diagrams. I was assigned to update the "User" as "Registered User". We decided to learn the fundamentals of UML and ask our questions to Gokhan (TA) on Tuesday's PS
 The details of the meeting: [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-8-Report-25.04.2021).
 
 * **Regular Weekly Meeting (Meeting 9) - 2 hours and 25 mins**
@@ -108,9 +108,9 @@ The details of the meeting: [here](https://github.com/bounswe/2021SpringGroup9/w
 
 ### Tasks
 * **Creating The Sign Up and Share Class Diagrams- 30 mins - [issue #69](https://github.com/bounswe/2021SpringGroup9/issues/69)** 
-<br />I first learn the fundemantals of class diagrams from lecture slides and go through couple of examples online. Then I implemented the diagrams. The Class Diagram of our can be seen [here](https://github.com/bounswe/2021SpringGroup9/wiki/Class-Diagram).
+<br />I first learn the fundamentals of class diagrams from lecture slides and go through a couple of examples online. Then I implemented the diagrams. The Class Diagram of our can be seen [here](https://github.com/bounswe/2021SpringGroup9/wiki/Class-Diagram).
 * **Creating The Sequence Diagram for Viewing a User's Profile - 1 hour - [issue #69](https://github.com/bounswe/2021SpringGroup9/issues/69)** 
-<br />I learned the basics of sequence diagrams and go through couple of examples online. Later I implemented the diagram. However after the PS we had with Gokhan (our TA), he suggested us to look up the [official documentation of the UML](https://www.omg.org/spec/UML/2.5.1/PDF) and modify the diagrams accordingly. So we modify all the diagrams on meeting 9. The complete versions of the sequence diagrams can be seen [here](https://github.com/bounswe/2021SpringGroup9/wiki/Sequence-Diagrams)
+<br />I learned the basics of sequence diagrams and go through a couple of examples online. Later I implemented the diagram. However after the PS, we had with Gokhan (our TA), he suggested we look up the [official documentation of the UML](https://www.omg.org/spec/UML/2.5.1/PDF) and modify the diagrams accordingly. So we modify all the diagrams on meeting 9. The complete versions of the sequence diagrams can be seen [here](https://github.com/bounswe/2021SpringGroup9/wiki/Sequence-Diagrams)
 * **Updating User to Registered User - 10 mins - [issue #86](https://github.com/bounswe/2021SpringGroup9/issues/86)** 
 <br />To prevent ambiguity, we decided to use the term "registered user" instead of "user" to describe the users who have signed up. This had to be changed in requirements [wiki page](https://github.com/bounswe/2021SpringGroup9/wiki/Requirements).
 * **Completing and Uploading the Use Case Diagram - 30 mins - [issue #85](https://github.com/bounswe/2021SpringGroup9/issues/85)** 
@@ -186,9 +186,9 @@ I have gathered all the things I have done for Milestone 2 under this section. Y
   * Source code of the views that I have implemented can be found [here](https://github.com/bounswe/2021SpringGroup9/blob/master/practice-app/api/views/views_covidAPI.py).
 
 * **Learn Unittest and Implement - 2 hours**
-<br> Firstly my teammate Ömer Barış Erkek showed me the basics of unittesting. Then my other teammate Ahmet Melih Aydoğdu advised me to watch a YouTube playlist that teaches the basic implementation of the unittest in Django Application.
+<br> Firstly my teammate Ömer Barış Erkek showed me the basics of unit-testing. Then my other teammate Ahmet Melih Aydoğdu advised me to watch a YouTube playlist that teaches the basic implementation of the unit test in Django Application.
   * [Youtube Playlist](https://www.youtube.com/playlist?list=PLbpAWbHbi5rMF2j5n6imm0enrSD9eQUaM)
-  * Source code of the unittest that I have implemented can be found [here](https://github.com/bounswe/2021SpringGroup9/blob/master/practice-app/api/tests/test_covidAPI.py)
+  * Source code of the unit test that I have implemented can be found [here](https://github.com/bounswe/2021SpringGroup9/blob/master/practice-app/api/tests/test_covidAPI.py)
 
 </details>
 
@@ -211,7 +211,7 @@ I have gathered all the things I have done for Milestone 2 under this section. Y
 <br> After implementing the COVID-19 API, I have opened a pull request to merge the functionality into master branch.
 
 * **Reorganize File Organization for Easier Merge - 30 minutes - [Issue #140](https://github.com/bounswe/2021SpringGroup9/issues/140)**
-<br> While merging the functionalities implemented by each group member into the master branch we have encountered conflicts since every one of us has written the functionalities in python files with the same name. So in order to prevent this from happening, we have reorganized the file names and folders before merging the pull requests.
+<br> While merging the functionalities implemented by each group member into the master branch we have encountered conflicts since every one of us has written the functionalities in python files with the same name. So to prevent this from happening, we have reorganized the file names and folders before merging the pull requests.
 
 * **Review Pull Requests - 1 hour**
 <br> I reviewed the pull requests of group members. I've left comments if there was anything that I could not figure out by myself, but almost all of the codes implemented by our team were self-explanatory so I've approved everyone's pull requests.
@@ -243,7 +243,7 @@ A [decent tutorial](https://www.youtube.com/watch?v=Iy4niMCsbEE&ab_channel=TheNe
 
 
 * **Add Story to Application - 15 minutes - [Issue #197](https://github.com/bounswe/2021SpringGroup9/issues/197)**
-<br> To able to test our application and our API functionalities, each group member added a story to our application.
+<br> To be able to test our application and our API functionalities, each group member added a story to our application.
 
 * **Write Individual Efforts to Milestone 2 Report - 30 minutes - [Issue #172](https://github.com/bounswe/2021SpringGroup9/issues/172)**
 <br> I wrote down my individual efforts into our group Milestone 2 report. The report can be seen [here](https://github.com/bounswe/2021SpringGroup9/blob/master/deliverables/M2_Group9.pdf)
@@ -262,8 +262,14 @@ To handle the problem, I have subscribed to GeoDB Cities API, and we have modifi
 </details>
 
 ## CMPE 451 Weekly Efforts
+### Milestone 1 
+
+I have gathered all the things I have done for Milestone 1 under this section. You can see all the information week by week below.
+<br>
 <details> 
 <summary> <b> Week 1 (12.10.2021 - 18.10.2021) </b></summary>
+
+
 
 ### Meeting
 * **Weekly Lab - 2 hours - Meeting**
@@ -292,7 +298,7 @@ To handle the problem, I have subscribed to GeoDB Cities API, and we have modifi
 <br /> We walked through the project requirements once again before moving on with the implementation phase. We have also reviewed the updates from the last week's tasks. Also, our teacher and TA informed us about the issue template. We have discussed which issue templates should we create and decided that we should keep in touch with the TA about the subject. Meeting report can be found [here](https://github.com/bounswe/2021SpringGroup9/wiki/Lab-2-Meeting-Report-(19.10.2021)).
 
 * **Regular Meeting- 30 minutes - Meeting**
-<br /> IIn this meeting we have discussed the technologies and frameworks that each team (i.e., backend, frontend, and android) should use. As a member of the frontend team I did not have any experience with frontend so we talked that I should look into the fundamentals and etc. The meeting report can be found [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-2-Report-25.10.2021).
+<br /> IIn this meeting we have discussed the technologies and frameworks that each team (i.e., backend, frontend, and android) should use. As a member of the frontend team, I did not have any experience with frontend so we talked that I should look into the fundamentals, etc. The meeting report can be found [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-2-Report-25.10.2021).
 
 
 </details> 
