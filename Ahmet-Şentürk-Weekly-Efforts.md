@@ -1,3 +1,4 @@
+## CMPE 352 Weekly Efforts
 <details> 
 <summary> <b> Week 1 (23.03.2021 - 30.03.2021) </b></summary>
 
@@ -259,3 +260,39 @@ To handle the problem, I have subscribed to GeoDB Cities API, and we have modifi
 
 </details>
 </details>
+
+## CMPE 451 Weekly Efforts
+<details> 
+<summary> <b> Week 1 (12.10.2021 - 18.10.2021) </b></summary>
+
+### Meeting
+* **Weekly Lab - 2 hours - Meeting**
+<br /> At the first meeting of the semester, we first went through our repository from last semester. Specifically, we have spent time investigating the last semester's TA feedbacks, deliverables (mostly class diagram and requirements), and the wiki page. We have decided to make some changes overall before moving on to the implementation phase. We underlined the points that should be updated and/or redesigned and allocated those tasks. Our backend, frontend, and android teams are formed. Also, we decided on our application's name. Meeting report can be found [here](https://github.com/bounswe/2021SpringGroup9/wiki/Lab-1-Meeting-Report-(12.10.2021)).
+
+* **Regular Meeting- 1 hour - Meeting**
+<br /> In this meeting we have created a tentative project plan which can be seen from [here](https://github.com/bounswe/2021SpringGroup9/wiki/Tentative-Project-Plan-CMPE-451). I was sharing my screen and we have used MS Excel for the plan. The meeting report can be found [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-1-Report-15.10.2021).
+
+### Tasks
+* **Update the Wiki Home Page- 1 hour - Wiki - [Issue #224](https://github.com/bounswe/2021SpringGroup9/issues/224)**
+<br /> I updated the home page by adding a description about our project and adding necessary information underneath. The edited version of the home page can be found [here](https://github.com/bounswe/2021SpringGroup9/wiki/Home/06ee44b2676132042536b2e3886c477b618286a9).
+* **Update the Wiki Communication Page- 20 minutes - Wiki - [Issue #225](https://github.com/bounswe/2021SpringGroup9/issues/225)**
+<br /> I updated the communication page by changing the old communication plan with the new one. The updated version of the communication plan page can be found [here](https://github.com/bounswe/2021SpringGroup9/wiki/Communication-Plan).
+* **Taking Meeting Notes & Upload to Wiki - 1 hour - Wiki/Documentation**
+<br /> I was taking the notes of the first week's lab session and after that, I uploaded it as a well-written report to our wiki page. Meeting report can be found [here](https://github.com/bounswe/2021SpringGroup9/wiki/Lab-1-Meeting-Report-(12.10.2021)).
+* **Upload Tentative Project Plan to Wiki - 10 minutes - Wiki**
+<br /> I have uploaded the tentative project plan we have created to our repository. The plan can be seen from [here](https://github.com/bounswe/2021SpringGroup9/wiki/Tentative-Project-Plan-CMPE-451).
+
+</details> 
+
+<details> 
+<summary> <b> Week 2 (19.10.2021 - 25.10.2021) </b></summary>
+
+### Meeting
+* **Weekly Lab - 2 hours - Meeting**
+<br /> We walked through the project requirements once again before moving on with the implementation phase. We have also reviewed the updates from the last week's tasks. Also, our teacher and TA informed us about the issue template. We have discussed which issue templates should we create and decided that we should keep in touch with the TA about the subject. Meeting report can be found [here](https://github.com/bounswe/2021SpringGroup9/wiki/Lab-2-Meeting-Report-(19.10.2021)).
+
+* **Regular Meeting- 30 minutes - Meeting**
+<br /> IIn this meeting we have discussed the technologies and frameworks that each team (i.e., backend, frontend, and android) should use. As a member of the frontend team I did not have any experience with frontend so we talked that I should look into the fundamentals and etc. The meeting report can be found [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-2-Report-25.10.2021).
+
+
+</details> 
