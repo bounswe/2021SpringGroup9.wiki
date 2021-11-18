@@ -1,4 +1,6 @@
 <details>
+<summary> CmpE352 personal efforts</summary>
+<details>
 <summary><b>1st week personal efforts</b></summary>
 
 - Our first meeting was hold at 8PM-9PM 26th of March (1 hour)
@@ -254,4 +256,89 @@ Details can be found here: [Meeting 4](https://github.com/bounswe/2021SpringGrou
 
 - Write efforts to Milestone 2 Group Report. (1 hour)
 > [Issue#201](https://github.com/bounswe/2021SpringGroup9/issues/201)
+</details>
+</details>
+
+<details>
+<summary>CmpE451 Personal efforts</summary>
+
+<details>
+<summary>1st week</summary>
+
+*  Attended the first lab for CmpE451.
+
+   *  Type of work: Meeting
+   *  Duration : 2 hours
+   *  [Report](https://github.com/bounswe/2021SpringGroup9/wiki/Lab-1-Meeting-Report-(12.10.2021))
+
+*  Attended the first meeting of our group for CmpE451. Our task was to redesign the plan of the project. We talked about it and shared the tasks.
+
+   *  Type of work: Meeting
+   *  Duration : 40 minutes
+   *  [Report](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-1-Report-15.10.2021)
+
+
+*  Corrected issues in requirements.
+   *  Type of work: Documentation
+   *  Duration: 15 minutes
+   *  [Issue](https://github.com/bounswe/2021SpringGroup9/issues/243)
+</details>
+
+<details>
+<summary>2nd week</summary>
+
+*  Attended weekly lab. Discussed about project plan. Reviewed the requirements.
+   * Type of work: Meeting
+   * Duration: 2 hours
+   * [Meeting](https://github.com/bounswe/2021SpringGroup9/wiki/Lab-2-Meeting-Report-(19.10.2021))
+
+* Attended meeting on discord. Discussed about the technologies to be used.
+   * Type of work: Meeting
+   * Duration: 30 minutes
+   * [Meeting](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-2-Report-25.10.2021)
+</details>
+
+<details>
+<summary>3rd week</summary>
+
+* Attended weekly lab. We were given a feedback on our requirements etc. We discussed about them with the TA.
+   * Type of work: Meeting
+   * Duration: 2 hours
+   * [Meeting](https://github.com/bounswe/2021SpringGroup9/wiki/Lab-3-Meeting-Report-(26.10.2021))
+
+* Attended to meeting on discord. Discussed about the new project plan, finalized it, reviewed our diagrams and selected a logo.
+   * Type of work: Meeting
+   * Duration: 1.5 hours
+   * [Meeting](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-3-Report-31.10.2021)
+</details>
+
+<details>
+<summary>4th week</summary>
+
+* Attended weekly lab. Decided on folder structure. Discussed how to start implementing.
+   * Type of work: Meeting
+   * Duration: 1 hours 45 minutes
+   * [Meeting](https://github.com/bounswe/2021SpringGroup9/wiki/Lab-4-Meeting-Report-(02.11.2021))
+
+* Attended group meeting on discord. 
+   * Type of work: Meeting
+   * Duration: 1 hour
+   * [Meeting](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-4-Report-08.11.2021)
+
+* Attended to backend team meeting on discord. We decided first to learn about mongo, django.
+   * Type of work: Meeting
+   * Duration: 1 hour 5 minutes
+   * [Meeting](https://github.com/bounswe/2021SpringGroup9/wiki/Backend-Meeting-1-(02.11.2021))
+
+* I was to implement the post creation API for the project. And I was using Google Maps API. 
+   * Type of work: Coding
+   * Duration: 1 hour
+   * [Issue](https://github.com/bounswe/2021SpringGroup9/issues/261)
+
+* Then as the whole group we decided that locations and tags should be multiple. I started to research about it. We changed our model and I implemented my part.
+   * Type of work: Coding
+   * Duration: 2 hours
+   * [Issue](https://github.com/bounswe/2021SpringGroup9/issues/265) about revising the model.
+   * [Issue](https://github.com/bounswe/2021SpringGroup9/issues/266) about reimplementing create post functionality.
+</details>
 </details>
