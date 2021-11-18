@@ -302,3 +302,32 @@ I have gathered all the things I have done for Milestone 1 under this section. Y
 
 
 </details> 
+
+<details> 
+<summary> <b> Week 3 (26.10.2021 - 01.11.2021) </b></summary>
+
+### Meeting
+* **Weekly Lab - 2 hours - Meeting**
+<br /> In this lab we have reviewed the feedback notes that our TA handed us through our communicator Melih Aydoğdu. We discussed how can we change/update the issues that are noted in the feedback. These issues were:
+  * Finalize Requirements
+  * Finalize Project Plan
+  * Finalize Class and Sequence Diagrams
+  * Finalize Issue Templates
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; We allocated the above tasks so that they can be poerformed in groups. Meeting report can be found [here](https://github.com/bounswe/2021SpringGroup9/wiki/Lab-3-Meeting-Report-(26.10.2021)).
+
+* **Weekly Meeting - 1 hour and 30 minutes - Meeting**
+<br /> In this meeting we have discussed the following:
+  * The project plan that I and Melih Aydoğdu prepared. 
+  * The designs for the logo of our project, created by Niyazi Ülke and Zehranaz Canfer.
+  * Sequence diagram changes. and we find inconsistencies in Follow a User and Report User diagrams. We discussed how to fix them. 
+We have decided that the project plan was alright, and selected our logo. We also ran into some inconsistencies in the sequence diagrams and discussed how we can fix them. We then allocated tasks of updating the sequence diagrams. The meeting report can be found [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-3-Report-31.10.2021).
+
+### Tasks
+* **Finalize Project Plan - 2 hours - Wiki - [Issue #240](https://github.com/bounswe/2021SpringGroup9/issues/240)**
+<br /> The tentative project plan we have previously created was not detailed enough to help us through our implementation process. So, we figured out it should be updated as soon as possible. Me and Melih Aydoğdu had a meeting and prepared a project plan using Project Libre. For the first milestone, we planned to run our application successfully (i.e., successfully connected backend and frontend is crucial for this milestone). By the end of the second milestone, we planned to implement the key performance metric of the application which is the Google Maps API (i.e., since our project is location-based stories, the location part requires careful attention here). In the final milestone, we planned to finalize our application by adding admin and notification systems. The project plan can be found [here](https://github.com/bounswe/2021SpringGroup9/wiki/451---Project-Plan)
+
+* **Update Report Sequence Diagram - 15 minutes - Wiki - [Issue #241](https://github.com/bounswe/2021SpringGroup9/issues/241)**
+<br /> The sequence diagram was incompatible with our class diagram, so, it needed to be updated accordingly. I corrected the sequence diagram considering our requirements and the class diagram. The updated version can be found [here](https://github.com/bounswe/2021SpringGroup9/wiki/Sequence-Diagrams#3-report-a-post)
+
+</details> 
