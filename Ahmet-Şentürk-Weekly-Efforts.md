@@ -331,3 +331,33 @@ We have decided that the project plan was alright, and selected our logo. We als
 <br /> The sequence diagram was incompatible with our class diagram, so, it needed to be updated accordingly. I corrected the sequence diagram considering our requirements and the class diagram. The updated version can be found [here](https://github.com/bounswe/2021SpringGroup9/wiki/Sequence-Diagrams#3-report-a-post)
 
 </details> 
+
+<details> 
+<summary> <b> Week 4 (02.11.2021 - 08.11.2021) </b></summary>
+
+### Meeting
+* **Weekly Lab - 2 hours - Meeting**
+<br /> In this lab session we have reviewed the updated project plan, issue templates, requirements, class, and sequence diagrams. We also discussed Activity Streams and their purpose and ask questions about them to our TA. Our TA showed an insightful resource about Activity Streams and described their fundamentals. Later we started talking about how to start the implementation phase and how to organize files/branches in the repository (i.e., we have decided that there should be a directory called postory, also, besides every feature, each team should have a master branch own their own just to merge the features before master branch). We decided that every team should discuss how to start the implementation. Meeting notes can be found [here](https://github.com/bounswe/2021SpringGroup9/wiki/Lab-4-Meeting-Report-(02.11.2021)).
+
+* **Weekly Meeting - 1 hour - Meeting**
+<br /> In this meeting we had further discussions about the activity streams and how to implement them in our application. We could not resolve some of our questions, so, we decided to ask them in the lab session. Also, we discussed how to store images on the backend. The backend team will further research and inform the group members. Meeting notes can be found [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-4-Report-08.11.2021).
+
+### Tasks
+* **Taking Meeting Notes & Upload to Wiki - 1 hour - Wiki/Documentation**
+<br /> I was taking the notes of this week's meeting and after that, I uploaded it as a well-written report to our wiki page. The meeting report can be found [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-4-Report-08.11.2021).
+
+* **Implementing Post Buttons - 3 hours - Implementation - [Issue #247](https://github.com/bounswe/2021SpringGroup9/issues/247) - [PR #252](https://github.com/bounswe/2021SpringGroup9/pull/252)**
+<br /> As we were starting the frontend side of our project, we first decided to implement the home page (i.e., as it is also planned accordingly in the project plan). Since I had no experience with REACT before, my teammates gave me a relatively easy part of the home page. I first followed this [tutorial](https://reactjs.org/tutorial/tutorial.html) in order to gain some insights about REACT. After completing the tutorial I moved on and implemented the feature. 
+
+* **Implementing Add Tag Section - 3 hours - Implementation - [Issue #256](https://github.com/bounswe/2021SpringGroup9/issues/256) - [PR #268](https://github.com/bounswe/2021SpringGroup9/pull/268)**
+<br /> Before implementing this feature, I first learned the fundamentals of array manipulation in REACT from [here](https://reactjs.org/docs/lists-and-keys.html) and [here](https://www.robinwieruch.de/react-state-array-add-update-remove). After learning the concept I have move on with the implentation and successfully completed the task.
+
+* **Implementing Add People Section - 30 minutes - Implementation - [Issue #257](https://github.com/bounswe/2021SpringGroup9/issues/257) - [PR #271](https://github.com/bounswe/2021SpringGroup9/pull/271)**
+<br /> Since the design and the functionality of this feature was really close to tag feature (see [Issue #256](https://github.com/bounswe/2021SpringGroup9/issues/256)) I have used code snippets from that feature. So, this did not take much of my time to implement it. 
+
+* **Implementing Add Location Section - 30 minutes - Implementation - [Issue #258](https://github.com/bounswe/2021SpringGroup9/issues/258) - [PR #272](https://github.com/bounswe/2021SpringGroup9/pull/272)**
+<br /> As like the people feature (see [Issue #257](https://github.com/bounswe/2021SpringGroup9/issues/257)), this one also higly resembles the tag feature (see [Issue #256](https://github.com/bounswe/2021SpringGroup9/issues/256)) in terms of desing and functionality. Hnece, I have used code snippets from that feature. So, this did not take much of my time to implement it. 
+
+
+
+</details> 
