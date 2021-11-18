@@ -361,3 +361,29 @@ We have decided that the project plan was alright, and selected our logo. We als
 
 
 </details> 
+
+
+
+
+
+<details> 
+<summary> <b> Week 5 (09.11.2021 - 15.11.2021) </b></summary>
+
+### Meeting
+* **Weekly Lab - 2 hours - Meeting**
+<br /> In this session we mostly discussed how to write the milestone report and how should present our product. We asked some questions to our TA to clarify some points in the milestone report description. We also asked questions about the activity stream. TA also denoted that we should send the secrets that we will use for deployment. Meeting notes can be found [here](https://github.com/bounswe/2021SpringGroup9/wiki/Lab-5-Meeting-Report-(09.11.2021)).
+
+* **Weekly Meeting - 2 hours - Meeting**
+<br /> In this meeting we have focussed on merging the main branches (i.e., the master branches for frontend, backend, and android). We have opened up PRs and merged them. Meeting notes can be found [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-5-(15.11.2021)).
+
+### Tasks
+
+* **Popup for Unimplemented Features - 2 hour - Implementation - [Issue #280](https://github.com/bounswe/2021SpringGroup9/issues/280) - [PR #292](https://github.com/bounswe/2021SpringGroup9/pull/292)**
+<br /> After discussing with TA, we have decided that we should display some popups to users in order for them to understand that feature is not working at the moment, rather than leaving them unresponsive. I was assigned to implement this feature. As a guideline, my teammate Mustafa suggested me to follow [this resource](https://mui.com/components/snackbars/) for implementing popups. After reading it through, I have grasped the idea and implemented the feature successfully.
+
+* **Deployment of the Frontend Server - 3 hours - Implementation - [Issue #303](https://github.com/bounswe/2021SpringGroup9/issues/303)**
+<br /> I have created the Dockerfiler and tested the dockerized application on my local. Then I asked the backend team if they can help me with the deployment process. Melih Aydoğdu showed me his work on the backend side (i.e., workflow). We used nearly the same workflow he used for backend deployment. He also gave me some insights into GitHub actions. 
+
+* **Guideline for the Milestone-1 Presentation - 1 hour - Documentation - [Issue #304](https://github.com/bounswe/2021SpringGroup9/issues/304)**
+<br /> I have written down a scenario script for our Milestone 1 presentation (the frontend part). I carefully added all of the features we have implemented to the script without making them too obvious. We, as the frontend team, then rehearse the script before the actual presentation.
+</details> 
