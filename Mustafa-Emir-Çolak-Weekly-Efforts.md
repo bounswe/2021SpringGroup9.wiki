@@ -28,7 +28,7 @@
 </details>
 
 <details> 
-<summary> <b> Week 3 (26.10.2021 - 1.11.2021) <\b></summary>
+<summary> <b> Week 3 (25.10.2021 - 1.11.2021) <\b></summary>
 
 - Task: Attended our weekly lab and discord meetings.
     - Duration: (Total) 3 hours.
@@ -47,7 +47,7 @@
 </details>
 
 <details> 
-<summary> <b> Week 4 (2.11.2021 - 8.11.2021) <\b></summary>
+<summary> <b> Week 4 (1.11.2021 - 8.11.2021) <\b></summary>
 
 - Task: Attended our weekly lab and discord meetings.
     - Duration: ~ 3 hours.
@@ -58,6 +58,44 @@
     - Duration: 4-5 hours.
     - Type of Work: Implementation
     - Relevant links: https://github.com/bounswe/2021SpringGroup9/issues/248
+
+</details>
+
+<details> 
+<summary> <b> Week 5 (8.11.2021 - 16.11.2021) <\b></summary>
+
+- Task: Attended our weekly lab and discord meetings (general and frontend).
+    - Duration: 5-6 hours.
+    - Type of Work: Weekly Meetings
+    - Relevant links: (Respective meeting report links are on the sidebar.)
+
+- Task: Implemented the create post page (the general page structure and information gathering/sending to backend).
+    - Duration: 3 hours.
+    - Type of Work: Implementation
+    - Relevant links: https://github.com/bounswe/2021SpringGroup9/issues/263, https://github.com/bounswe/2021SpringGroup9/issues/263
+
+- Task: Implemented an image selector component for creating posts.
+    - Duration: 30 minutes
+    - Type of Work: Implementation
+    - Relevant links: https://github.com/bounswe/2021SpringGroup9/issues/296, https://github.com/bounswe/2021SpringGroup9/pull/297
+
+- Task: Implemented the edit page for the frontend. Added a button to the post react component that directs to the edit page.
+    - Duration: 2 hours.
+    - Type of Work: Implementation
+    - Relevant links: https://github.com/bounswe/2021SpringGroup9/issues/299, https://github.com/bounswe/2021SpringGroup9/pull/301
+
+- Task: Various enhancements for the pages I implemented. (Feedback for post creation, bugfixes etc.)
+    - Duration: 3 hours.
+    - Type of Work: Implementation
+    - Relevant links: https://github.com/bounswe/2021SpringGroup9/issues/311, https://github.com/bounswe/2021SpringGroup9/issues/286,
+https://github.com/bounswe/2021SpringGroup9/pull/312, https://github.com/bounswe/2021SpringGroup9/pull/290
+
+- Task: Written a script and presented it in the customer presentation for the edit post functionality. Created two posts for the customer demo.
+    - Duration: 1 hour
+    - Type of Work: Implementation
+    - Relevant links: https://github.com/bounswe/2021SpringGroup9/issues/325
+
+
 
 </details>
 
