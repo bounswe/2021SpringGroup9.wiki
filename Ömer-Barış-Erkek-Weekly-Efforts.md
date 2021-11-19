@@ -325,3 +325,53 @@
 	- [Meeting Report](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-4-Report-08.11.2021)
 - Total time spent: 10 hours and 30 minutes
 </details>
+<details>
+<summary> Week 5 </summary>
+
+- I attended the weekly Lab meeting of our group. We discussed current situation of the project
+	- Type of work: Meeting
+	- Time spent: 1 hours and 45 minutes
+	- [Meeting Report](https://github.com/bounswe/2021SpringGroup9/wiki/Lab-5-Meeting-Report-(09.11.2021))
+- As the Frontend team, we conducted a meeting. We merged our sub-branches for the components of _Creating Post_ page. We also discussed what to do next.
+	- Type of work: Meeting
+	- Time spent: 1 hour and 5 minutes
+	- [Meeting Report](https://github.com/bounswe/2021SpringGroup9/wiki/Frontend-Meeting-1-(09.11.2021))
+	- [Pull request for merging frontend-textchooser branch](https://github.com/bounswe/2021SpringGroup9/pull/269)
+	- [Pull request for merging frontend-timechooser branch](https://github.com/bounswe/2021SpringGroup9/pull/270)
+	- [Comment that closed TextChooser component issue](https://github.com/bounswe/2021SpringGroup9/issues/253#issuecomment-964410483)
+	- [Comment that closed TimeChooser component issue](https://github.com/bounswe/2021SpringGroup9/issues/254#issuecomment-964407182)
+- My job was to add a checkbox to the TimeChooser component so that the user could switch between single-time post and time-duration post. I created the _frontend-timecheckbox_ branch for this and implemented the feature there. After implementing the feature, I created a pull request for merging it with the frontend branch, then we merged it.
+	- Type of work: Implementation
+	- Time spent: 35 minutes
+	- [frontend-timecheckbox branch](https://github.com/bounswe/2021SpringGroup9/tree/frontend-timecheckbox)
+	- [Pull request for merging frontend-timecheckbox branch](https://github.com/bounswe/2021SpringGroup9/pull/289)
+	- [Relevant issue](https://github.com/bounswe/2021SpringGroup9/issues/273)
+- I attended the weekly Discord meeting of our group. We discussed what to do in the presentation, we also merged frontend, backend, and android branches to master.
+	- Type of work: Meeting
+	- Tme spent: 1 hour
+	- [Meeting Report](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-5-(15.11.2021))
+- As the Frontend team, we conducted a meeting. We discussed what to do next.
+	- Type of work: Meeting
+	- Time spent: 45 minutes
+	- [Meeting Report](https://github.com/bounswe/2021SpringGroup9/wiki/Frontend-Meeting-2-(13.11.2021))
+- My job was to fix small bugs in the TimeChooser component. I created the _frontend-timecheckbox-fix_ branch for this and implemented the feature there. After fixing the problems, I created a pull request for merging it with the frontend branch, then we merged it.
+	- Type of work: Implementation
+	- Time spent: 15 minutes
+	- [frontend-timechecbox-fix branch](https://github.com/bounswe/2021SpringGroup9/tree/frontend-timecheckbox-fix)
+	- [Pull request for merging frontend-timecheckbox-fix branch](https://github.com/bounswe/2021SpringGroup9/pull/298)
+	- [Relevant issue](https://github.com/bounswe/2021SpringGroup9/issues/295)
+- There was a problem with the alignment of our search bar on macOS systems. I quickly fixed that problem in a new branch called _frontend-searchbar-fix_, and created a pull request for ny fix. Then we merged that branch with the frontend branch
+	- Type of work: Implementation
+	- Time spent: 15 minutes
+	- [frontend-searchbar-fix branch](https://github.com/bounswe/2021SpringGroup9/tree/frontend-searchbar-fix)
+	- [Pull request for merging frontend-searchbar-fix branch](https://github.com/bounswe/2021SpringGroup9/pull/309)
+- I have created two posts for our Postory application so that we could populate the app with real posts.
+	- Type of work: Documentation
+	- Time spent: 20 minutes
+	- [Relevant Issue](https://github.com/bounswe/2021SpringGroup9/issues/328)
+- I attended a Discord meeting of our group. We split up the work for milestone report
+	- Type of work: Meeting
+	- Time spent: 20 minutes
+	- [Meeting Report](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-6-(18.11.2021))
+- Total time spent: 6 hours and 10 minutes
+</details>
