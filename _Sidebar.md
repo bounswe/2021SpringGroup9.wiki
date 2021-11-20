@@ -1,4 +1,7 @@
 ### 🏠 [Home](https://github.com/bounswe/2021SpringGroup9/wiki) 
+<details> 
+<summary> <b> Team Members </b></summary>
+</details> 
 
 ### 💬 Communication 
 * [Communication Plan](https://github.com/bounswe/2021SpringGroup9/wiki/Communication-Plan)
