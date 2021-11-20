@@ -31,14 +31,25 @@ Check out my weekly efforts during CmpE 352 [here](https://github.com/bounswe/20
 <details> 
 <summary> <b> Week 2 (19.10.2021 - 26.10.2021) </b></summary>
 
-* **Meeting**: 
-    - **Duration**:   
-    - **Type of Work**: 
+* **Meeting**: [Lab 2](https://github.com/bounswe/2021SpringGroup9/wiki/Lab-2-Meeting-Report-(19.10.2021))
+    - **Duration**: 2 hours
+    - **Type of Work**: Lab Meeting
 
-1. **Task**:
-    - **Duration**: 
-    - **Type of Work**: 
+* **Meeting**: [Meeting 2](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-2-Report-25.10.2021)
+    - **Duration**: 30 minutes
+    - **Type of Work**: General Meeting
 
+1. **Task**: I have deleted the 1.1.1.1.2 requirement and added 1.1.2.12 [Editing Posts Requirements](https://github.com/bounswe/2021SpringGroup9/wiki/Requirements#1-functional-requirements).
+    - **Duration**: 15 minutes
+    - **Type of Work**: Documentation
+
+2. **Task**: Research tools that can be used during implementation of backend. 
+    - **Duration**: 30 minutes
+    - **Type of Work**: Research
+
+3. **Task**: Organized my issues according to the things we learned in the lectures. 
+    - **Duration**: 45 minutes
+    - **Type of Work**: Documentation
 
 </details>
 
