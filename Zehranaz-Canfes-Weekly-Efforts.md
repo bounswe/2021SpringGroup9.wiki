@@ -78,3 +78,42 @@ Check out my weekly efforts during CmpE 352 [here](https://github.com/bounswe/20
 
 
 </details>
+
+<details> 
+<summary> <b> Week 4 (02.11.2021 - 09.11.2021) </b></summary>
+
+* **Meeting**: [Lab 4](https://github.com/bounswe/2021SpringGroup9/wiki/Lab-4-Meeting-Report-(02.11.2021))
+    - **Duration**:  2 hours
+    - **Type of Work**: Lab Meeting
+
+* **Meeting**: [Meeting 4](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-4-Report-08.11.2021)
+    - **Duration**: 1 hour
+    - **Type of Work**: General Meeting
+
+* **Meeting**: [Backend Meeting 1](https://github.com/bounswe/2021SpringGroup9/wiki/Backend-Meeting-1-(02.11.2021))
+    - **Duration**: 1 hour
+    - **Type of Work**: Backend Meeting
+
+1. **Task**: [Read Django Documentation to remember and improve - Issue #334](https://github.com/bounswe/2021SpringGroup9/issues/334)
+    - **Duration**: 2 hours
+    - **Type of Work**: Research
+
+2. **Task**: [Learn MongoDB and its integration with Django - Issue #335](https://github.com/bounswe/2021SpringGroup9/issues/335): I found Djongo and PyMongo. I made a research on how to use those and changed the settings in Django and tried using them. Also, I did not use MongoDB before, that's why I learned the general aspects of MongoDB and the differences of it with SQL.
+    - **Duration**: 2 hours
+    - **Type of Work**: Research
+
+3. **Task**: Add Activity Stream to requirements. 
+    - **Duration**: 15 minutes
+    - **Type of Work**: Documentation
+
+</details>
+
+<details> 
+<summary> <b> Week 5 (09.11.2021 - 16.11.2021) </b></summary>
+
+</details>
+
+<details> 
+<summary> <b> Week 4 (16.11.2021 - 25.11.2021) </b></summary>
+
+</details>
