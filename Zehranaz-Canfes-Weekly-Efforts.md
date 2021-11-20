@@ -186,6 +186,14 @@ Check out my weekly efforts during CmpE 352 [here](https://github.com/bounswe/20
     - **Duration**: 30 minutes
     - **Type of Work**: Documentation
 
+3. **Task**: I have written the personal effort table for myself in the group report. 
+    - **Duration**: 1 hour
+    - **Type of Work**: Documentation
+
+4. **Task**: I have written the weekly efforts. 
+    - **Duration**: 2 hours
+    - **Type of Work**: Documentation
+
 
 
 </details>
