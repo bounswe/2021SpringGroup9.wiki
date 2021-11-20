@@ -172,5 +172,20 @@ Check out my weekly efforts during CmpE 352 [here](https://github.com/bounswe/20
 
 <details> 
 <summary> <b> Week 6 (16.11.2021 - 25.11.2021) </b></summary>
+<summary> <b> Week 5 (09.11.2021 - 16.11.2021) </b></summary>
+
+* **Meeting**: Lab 6
+    - **Duration**:  2 hours
+    - **Type of Work**: Presentation
+
+1. **Task**: I have written the Individual Milestone Report. 
+    - **Duration**: 3 hours
+    - **Type of Work**: Documentation
+
+2. **Task**: I have written the last part of the executive summary of the group milestone report. 
+    - **Duration**: 30 minutes
+    - **Type of Work**: Documentation
+
+
 
 </details>
