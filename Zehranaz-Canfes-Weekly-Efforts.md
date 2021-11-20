@@ -94,6 +94,10 @@ Check out my weekly efforts during CmpE 352 [here](https://github.com/bounswe/20
     - **Duration**: 1 hour
     - **Type of Work**: Backend Meeting
 
+* **Meeting**: I had a meeting with Melih to explain him Amazon S3 and do the set up together. 
+    - **Duration**: 1 hour
+    - **Type of Work**: Backend Meeting
+
 1. **Task**: [Read Django Documentation to remember and improve - Issue #334](https://github.com/bounswe/2021SpringGroup9/issues/334)
     - **Duration**: 2 hours
     - **Type of Work**: Research
@@ -106,10 +110,24 @@ Check out my weekly efforts during CmpE 352 [here](https://github.com/bounswe/20
     - **Duration**: 15 minutes
     - **Type of Work**: Documentation
 
+4. **Task**: I implemented an API for getting all posts from the database. While doing this, since the locations', images', and tags' ids are kept in the 'post' model, I had to implement a function that converts those ids to content of lcoations, tags, and images. 
+    - **Duration**: 1.5 hours
+    - **Type of Work**: Implementation
+
+5. **Task**: Fix errors: I faced a lot of errors and bugs related to my computer. I spent a lot of my time to fix those. The issues related to the bugs can be found [here](https://github.com/bounswe/2021SpringGroup9/issues/278) and [here](https://github.com/bounswe/2021SpringGroup9/issues/279).
+    - **Duration**: 8 hours
+    - **Type of Work**: Bugs and Errors
+
+5. **Task**: I made a research on tools to store the images. I looked at some projects and read multiple articles to find examples. I saw that most of the projects use Amazon S3 whose integration with frontend and android is easy. I read about S3BotoStorage and django-storages and learned how to set up. I opened an AWS account but we decided to use Melih's account instead. 
+    - **Duration**: 5 hours
+    - **Type of Work**: Research
+
 </details>
 
 <details> 
 <summary> <b> Week 5 (09.11.2021 - 16.11.2021) </b></summary>
+
+
 
 </details>
 
