@@ -94,8 +94,12 @@ Check out my weekly efforts during CmpE 352 [here](https://github.com/bounswe/20
     - **Duration**: 1 hour
     - **Type of Work**: Backend Meeting
 
-* **Meeting**: I had a meeting with Melih to explain him Amazon S3 and do the set up together. 
+* **Meeting**: [Backend Meeting 2](https://github.com/bounswe/2021SpringGroup9/wiki/Backend-Meeting-2-(05.11.2021))
     - **Duration**: 1 hour
+    - **Type of Work**: Backend Meeting
+
+* **Meeting**: I had a meeting with Melih to explain him Amazon S3 and do the set up together. 
+    - **Duration**: 1.5 hours
     - **Type of Work**: Backend Meeting
 
 1. **Task**: [Read Django Documentation to remember and improve - Issue #334](https://github.com/bounswe/2021SpringGroup9/issues/334)
@@ -127,11 +131,46 @@ Check out my weekly efforts during CmpE 352 [here](https://github.com/bounswe/20
 <details> 
 <summary> <b> Week 5 (09.11.2021 - 16.11.2021) </b></summary>
 
+* **Meeting**: [Lab 5](https://github.com/bounswe/2021SpringGroup9/wiki/Lab-5-Meeting-Report-(09.11.2021))
+    - **Duration**:  2 hours
+    - **Type of Work**: Lab Meeting
+
+* **Meeting**: [Meeting 5](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-5-(15.11.2021))
+    - **Duration**: 1 hour
+    - **Type of Work**: General Meeting
+
+* **Meeting**: Backend Meeting 3
+    - **Duration**: 2 hours
+    - **Type of Work**: Backend Meeting
+
+1. **Task**: Fix errors: I faced a lot of errors and bugs related to my computer. I spent a lot of my time to fix those. The issues related to the bugs can be found [here](https://github.com/bounswe/2021SpringGroup9/issues/278) and [here](https://github.com/bounswe/2021SpringGroup9/issues/279).
+    - **Duration**: 8 hours
+    - **Type of Work**: Bugs and Errors
+
+2. **Task**: As backend team, we decided to keep the Locations and tags in lists to enable multiple locations and tags in a post. We wrote the code for that together in the meeting. After that we had to change our APIs accordingly. The Pull Request can be found [here](https://github.com/bounswe/2021SpringGroup9/pull/264).
+    - **Duration**: 2 hours
+    - **Type of Work**: Implementation
+
+3. **Task**: Review PRs: [Backend's last Pull Request for Milestone](https://github.com/bounswe/2021SpringGroup9/pull/319), [API for creating posts](https://github.com/bounswe/2021SpringGroup9/pull/264), [Locations and Tags models are added and they are kept in lists](https://github.com/bounswe/2021SpringGroup9/pull/264), [Workflows created](https://github.com/bounswe/2021SpringGroup9/pull/274), [Get, Put, Delete Functionality](https://github.com/bounswe/2021SpringGroup9/pull/275)
+    - **Duration**: 2 hours
+    - **Type of Work**: Documentation
+
+4. **Task**: Made a research on Activity Streams. I looked at the official documentation [here](https://www.w3.org/TR/activitystreams-core/) and [here](https://django-activity-stream.readthedocs.io/en/latest/). I shared these with the group. 
+    - **Duration**: 2 hours
+    - **Type of Work**: Research
+
+5. **Task**: I prepared a presentation for the customer presentation. I wrote a text including how our models work, how get post, get all posts, delete post functionalities work. I talked about our future plans during the presentation and explained the Amazon S3 tool that we used.[Create Presentation for Backend - Issue #347](https://github.com/bounswe/2021SpringGroup9/issues/347). 
+    - **Duration**: 2 hours
+    - **Type of Work**: Documentation
+
+5. **Task**: I have written 2 posts for the Postory app. These can be found via the [issue 329](https://github.com/bounswe/2021SpringGroup9/issues/329). 
+    - **Duration**: 20 minutes
+    - **Type of Work**: Documentation
 
 
 </details>
 
 <details> 
-<summary> <b> Week 4 (16.11.2021 - 25.11.2021) </b></summary>
+<summary> <b> Week 6 (16.11.2021 - 25.11.2021) </b></summary>
 
 </details>
