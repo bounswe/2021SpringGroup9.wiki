@@ -15,10 +15,16 @@ Check out my weekly efforts during CmpE 352 [here](https://github.com/bounswe/20
     - **Duration**:  40 minutes
     - **Type of Work**: General Meeting
 
-1. **Task**: 
-    - **Duration**: 
-    - **Type of Work**: 
+1. **Task**: Checked each entry of 'user' and changed them to 'registered user'. Did this for every part of the repository including design, scenarios, mockups, and ReadME. [Issue #215]([Changed All Occurences of 'user' to 'registered user' in the Repository - Issue #215](https://github.com/bounswe/2021SpringGroup9/issues/215))
+    - **Duration**: 1 hour
+    - **Type of Work**: Documentation
 
+2. **Task**: Thought about new requirements and examined each requirement we had written and found no new requirement to add. Instead extended the [glossary](https://github.com/bounswe/2021SpringGroup9/wiki/Requirements#glossary). [Issue #216]((https://github.com/bounswe/2021SpringGroup9/issues/216)).
+    - **Duration**: 1 hour
+    - **Type of Work**: Documentation
+3. **Task**: Prepared 3 questions to ask to the customer. We had a meeting and asked those questions during the Tuesday Lab. [Issue ](https://github.com/bounswe/2021SpringGroup9/issues/227).
+    - **Duration**: 1 hour
+    - **Type of Work**: Documentatio
 
 </details>
 
