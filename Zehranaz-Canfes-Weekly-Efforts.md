@@ -56,13 +56,25 @@ Check out my weekly efforts during CmpE 352 [here](https://github.com/bounswe/20
 <details> 
 <summary> <b> Week 3 (26.10.2021 - 02.11.2021) </b></summary>
 
-* **Meeting**: 
-    - **Duration**:   
-    - **Type of Work**: 
+* **Meeting**: [Lab 3](https://github.com/bounswe/2021SpringGroup9/wiki/Lab-3-Meeting-Report-(26.10.2021))
+    - **Duration**:   2 hours
+    - **Type of Work**: Lab Meeting
 
-1. **Task**:
-    - **Duration**: 
-    - **Type of Work**: 
+* **Meeting**: [Meeting 3](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-3-Report-31.10.2021)
+    - **Duration**: 1.5 hours
+    - **Type of Work**: General Meeting
+
+1. **Task**: Added the group name to ReadME and remove the members that left. 
+    - **Duration**: 10 minutes
+    - **Type of Work**: Documentation
+
+2. **Task**: Changed the requirements by keeping actor/agent in mind. I seperated the requirements that contained more than one functionality and added new terms to glossary. [Issue #242](https://github.com/bounswe/2021SpringGroup9/issues/242)
+    - **Duration**: 1 hour
+    - **Type of Work**: Documentation
+
+3. **Task**: Although I was not assigned to do this, I worked on some logo designs. The ones I created can be found [here](https://drive.google.com/file/d/10b344xTbo5jLosrO0f_cdACknnszqNxk/view?usp=sharing). [Create Logo for Postory - Issue #344](https://github.com/bounswe/2021SpringGroup9/issues/344).
+    - **Duration**: 2 hours
+    - **Type of Work**: Documentation
 
 
 </details>
