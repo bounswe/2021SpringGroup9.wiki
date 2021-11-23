@@ -375,3 +375,19 @@
 	- [Meeting Report](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-6-(18.11.2021))
 - Total time spent: 6 hours and 10 minutes
 </details>
+<details>
+<summary> Week 6 </summary>
+
+- In 16th of November we had our Milestone 1 presentation. I presented some of our group's presentation, listened to presentations of other groups, and wrote feedback for three of these groups.
+	- Type of work: Presentation
+	- Time spent: 3 hours
+- I contributed to the Milestone 1 group report
+	- Type of work: Documentation
+	- Time spent: 45 minutes
+	- _Milestone 1 group report is uploaded to Moodle by group communicator_
+- I wrote my own Milestone 1 personal report
+	- Type of work: Documentation
+	- Time spent: 3 hours and 35 minutes
+	- _Milestone 1 personal report is uploaded to Moodle_
+- Total time spent: 7 hours and 10 minutes
+</details>
