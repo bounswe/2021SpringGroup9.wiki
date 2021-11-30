@@ -28,9 +28,20 @@
 1. Jwt will be used for authentication.
 2. The model for a user is set, so the communication between frontend, android and backend will be smoother.
 3. Location tab of create post page should have a map instead of names.
+4. Djoser will be used in the backend for authentication.
+
+
+
 
 
 ## Common Tasks
 | Assignee(s)| Task | Deadline |
 |------------------|----------------------------------|----------------------------------|
 |_Each team member_|Each team continues implementation according to the plan and what we discussed in this meeting.| Until the next meeting (07.12.2021)|
+
+## Personal Tasks
+| Assignee(s)| Task |Deadline |
+|------------------|----------------------------------|----------------------------------|
+|_Ahmet İbrahim Şentürk_, _Mustafa Emir Çolak_, _Ömer Barış Erkek_|Add some information about the technologies used for the frontend to the wiki|07.12.2021|
+|_Ahmet Melih Aydoğdu_, _Mert Alkan_, _Zehranaz Canfes_|Add some information about the technologies used for the backend to the wiki|07.12.2021|
+|_Melih Özcan_, _Niyazi Ülke_|Add some information about the technologies used for android to the wiki|07.12.2021|
