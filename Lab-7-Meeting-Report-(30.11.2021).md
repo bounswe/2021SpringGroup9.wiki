@@ -38,9 +38,9 @@ Time, day or month information may be omitted and the information types will be 
 For the dates that are not omitted either an interval or a point will be specified. 
 
 Example dates:
-Year: 1982, Month: 09 to 11, Day and time is omitted. (The fall of 1982)
-Year: 2021, Month: 11, Day: 30, Time 17.00 to 17:30 (The date this report is written)
-Year: 1990, Month: 01 to 04, Day 01 to 30, Time: 16.00 to 18.00 (In the winter of 1990 I was playing snowball with my friends after school)
+- Year: 1982, Month: 09 to 11, Day and time is omitted. (The fall of 1982)
+- Year: 2021, Month: 11, Day: 30, Time 17.00 to 17:30 (The date this report is written)
+- Year: 1990, Month: 01 to 04, Day 01 to 30, Time: 16.00 to 18.00 (In the winter of 1990 I was playing snowball with my friends after school)
 
 
 
