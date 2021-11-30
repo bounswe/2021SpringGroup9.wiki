@@ -1,4 +1,4 @@
-**Time: 15.00 - 16.00**
+**Time: 15.00 - 16.50**
 
 **Attendance:**
 -   Mert Alkan
