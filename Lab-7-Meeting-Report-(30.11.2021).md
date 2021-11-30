@@ -33,7 +33,7 @@
 4. Djoser will be used in the backend for authentication.
 5. A location is represented with latitude, longitude and a name.
 6. Time will be represented like this:
-Time, day or month information may be omitted and the information types will be ordered like this: 1-Time, 2-Day, 3-Month, 4-Year. If a higher ordered type of date is omitted the lower ordered ones has to be omitted as well. (I.e only year or year and month or year and month and day or al of them)
+Time, day or month information may be omitted and the information types will be ordered like this: 1-Time, 2-Day, 3-Month, 4-Year. If a higher ordered type of date is omitted the lower ordered ones has to be omitted as well. (I.e only year or year and month or year and month and day or all of them)
 
 For the dates that are not omitted either an interval or a point will be specified. 
 
