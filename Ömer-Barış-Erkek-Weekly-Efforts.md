@@ -391,3 +391,17 @@
 	- _Milestone 1 personal report is uploaded to Moodle_
 - Total time spent: 7 hours and 10 minutes
 </details>
+<details>
+<summary> Week 7 </summary>
+
+- I attended weekly lab meeting of our group. We discussed time of posts and signin / signup functionality.
+    - Type of work: Meeting
+    - Time spent: 2 hours
+    - [Meeting report](https://github.com/bounswe/2021SpringGroup9/wiki/Lab-6-Meeting-Report-(23.11.2021))
+- I started implementing SignIn and SignUp React components for the frontend. Some of the implementation has been done in Week 7
+    - Type of work: Implementation
+    - Time spent: 3 hours
+    - [SignUp component issue](https://github.com/bounswe/2021SpringGroup9/issues/355), [SignUp component branch](https://github.com/bounswe/2021SpringGroup9/tree/frontend-signup)
+    - [SignIn component issue](https://github.com/bounswe/2021SpringGroup9/issues/354), [SignIn component branch](https://github.com/bounswe/2021SpringGroup9/tree/frontend-signin)
+- Total time spent: 5 hours
+</details>
