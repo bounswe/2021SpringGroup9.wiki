@@ -405,3 +405,29 @@
     - [SignIn component issue](https://github.com/bounswe/2021SpringGroup9/issues/354), [SignIn component branch](https://github.com/bounswe/2021SpringGroup9/tree/frontend-signin)
 - Total time spent: 5 hours
 </details>
+<details>
+<summary> Week 8 </summary>
+
+- I attended weekly lab meeting of our group. We discussed some implementation decisions and issues for our project
+    - Type of work: Meeting
+    - Time spent: 2 hours and 5 minutes
+    - [Meeting Report](https://github.com/bounswe/2021SpringGroup9/wiki/Lab-7-Meeting-Report-(30.11.2021))
+- I realized that handling authentication related components in separate branches was a bad idea, so I decided to continue all authentication related frontend implementation in the frontend-authentication branch
+    - Type of work: Implementation
+    - Time spent: 25 minutes
+    - [frontend-authentication branch](https://github.com/bounswe/2021SpringGroup9/tree/frontend-authentication)
+    - [PR for merging frontend-signin into frontend-authentication](https://github.com/bounswe/2021SpringGroup9/pull/362), [PR for merging frontend-signup into frontend-authentication](https://github.com/bounswe/2021SpringGroup9/pull/363)
+- I completed implementation of all authentication related components (Activation, ForgotPassword, ForgotPasswordConfirm, SignIn, SignUp) as well as their backend integrations in the frontend-authentication branch
+    - Type of work: Implementation
+    - Time spent: 4 hours and 30 minutes
+    - [frontend-authentication branch](https://github.com/bounswe/2021SpringGroup9/tree/frontend-authentication)
+    - [Related issue](https://github.com/bounswe/2021SpringGroup9/issues/364)
+    - [PR for merging frontend-authentication into frontend](https://github.com/bounswe/2021SpringGroup9/pull/372)
+- I have also improved the TimeChooser component as we discussed in the previous lab meeting.
+    - Type of work: Implementation
+    - Time spent: 45 minutes
+    - [frontend-timechooser-improvement branch](https://github.com/bounswe/2021SpringGroup9/tree/frontend-timechooser-improvement)
+    - [Related issue](https://github.com/bounswe/2021SpringGroup9/issues/357)
+    - [PR for merging frontend-timechooser-improvement into frontend](https://github.com/bounswe/2021SpringGroup9/pull/358)
+- Total time spent: 7 hours and 45 minutes
+</details>
