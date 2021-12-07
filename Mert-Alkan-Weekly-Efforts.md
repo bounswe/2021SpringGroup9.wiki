@@ -337,8 +337,76 @@ Details can be found here: [Meeting 4](https://github.com/bounswe/2021SpringGrou
 
 * Then as the whole group we decided that locations and tags should be multiple. I started to research about it. We changed our model and I implemented my part.
    * Type of work: Coding
-   * Duration: 2 hours
+   * Duration: 3 hours
+   * [Issue](https://github.com/bounswe/2021SpringGroup9/issues/264) about locations and tags.
    * [Issue](https://github.com/bounswe/2021SpringGroup9/issues/265) about revising the model.
    * [Issue](https://github.com/bounswe/2021SpringGroup9/issues/266) about reimplementing create post functionality.
 </details>
+
+<details>
+<summary>5th week</summary>
+
+* Attended weekly lab.
+   * Type of work: Meeting
+   * Duration: 2 hours
+   * [Meeting](https://github.com/bounswe/2021SpringGroup9/wiki/Lab-5-Meeting-Report-(09.11.2021))
+
+* Attended group meeting on discord. 
+   * Type of work: Meeting
+   * Duration: 1 hour
+   * [Meeting](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-5-(15.11.2021))
+
+* Attended to backend team meeting on discord.
+   * Type of work: Meeting
+   * Duration: 2 hours
+   * [Meeting](https://github.com/bounswe/2021SpringGroup9/wiki/Backend-Meeting-1-(02.11.2021))
+
+* PR review.
+   * Type of work: Review
+   * [PR Workflows](https://github.com/bounswe/2021SpringGroup9/pull/274)
+   * [PR Get,Post,Delete](https://github.com/bounswe/2021SpringGroup9/pull/275)
+   * [PR Milestone 1](https://github.com/bounswe/2021SpringGroup9/pull/319)
+   * Duration: 2 hours
+</details>
+
+<details>
+<summary>6th week</summary>
+
+* Attended customer meeting and wrote about other teams' presentations.
+   * Type of work: Presentation
+   * Duration: 3 hours
+
+* Milestone 1 Report.
+   * Added executive summary, introduction part. [Issue](https://github.com/bounswe/2021SpringGroup9/issues/345)
+   * Added evaluation of Google Maps API. [Issue](https://github.com/bounswe/2021SpringGroup9/issues/346)
+   * Wrote my personal effort. [Issue](https://github.com/bounswe/2021SpringGroup9/issues/349)
+   * Duration: 3 hours
+
+* Researched about how to implement authentication. Found some resources, shared them with the group. 
+   * One of them is [here](https://www.youtube.com/playlist?list=PLJRGQoqpRwddrFlVEQV16D1jdol40ETyx).
+   * Learned about Djoser.
+   * Learned about JWT.
+   * Talked about them and shared my insights with backend team.
+   * Duration: 3 hours
+</details>
+
+<details>
+<summary>7th week</summary>
+
+* Attended weekly lab.
+   * Type of work: Meeting
+   * Duration: 2 hours
+   * [Meeting](https://github.com/bounswe/2021SpringGroup9/wiki/Lab-6-Meeting-Report-(23.11.2021))
+
+* I implemented;
+   * Getting posts of a specific user. [Issue](https://github.com/bounswe/2021SpringGroup9/issues/380)
+   * Discover page posts. [Issue](https://github.com/bounswe/2021SpringGroup9/issues/381)
+   * Main page posts. [Issue](https://github.com/bounswe/2021SpringGroup9/issues/382)
+   * Duration: 3 hours 30 minutes
+
+* Wrote weekly efforts.
+   * [Here](https://github.com/bounswe/2021SpringGroup9/wiki/Mert-Alkan-Weekly-Efforts)
+   * Duration: 2 hours
+</details>
+
 </details>
