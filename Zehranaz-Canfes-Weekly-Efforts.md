@@ -171,8 +171,7 @@ Check out my weekly efforts during CmpE 352 [here](https://github.com/bounswe/20
 </details>
 
 <details> 
-<summary> <b> Week 6 (16.11.2021 - 25.11.2021) </b></summary>
-<summary> <b> Week 5 (09.11.2021 - 16.11.2021) </b></summary>
+<summary> <b> Week 6 (16.11.2021 - 23.11.2021) </b></summary>
 
 * **Meeting**: Lab 6
     - **Duration**:  2 hours
@@ -194,6 +193,24 @@ Check out my weekly efforts during CmpE 352 [here](https://github.com/bounswe/20
     - **Duration**: 2 hours
     - **Type of Work**: Documentation
 
+</details>
+
+<details> 
+<summary> <b> Week 7 (23.11.2021 - 30.11.2021) </b></summary>
+
+</details>
+
+<details> 
+<summary> <b> Week 8 (30.11.2021 - 07.12.2021) </b></summary>
+
+</details>
+
+<details> 
+<summary> <b> Week 9 (07.12.2021 - 14.12.2021) </b></summary>
+
+* **Meeting**: Lab 8
+    - **Duration**:  2 hours
+    - **Type of Work**: Lab Meeting
 
 
 </details>
