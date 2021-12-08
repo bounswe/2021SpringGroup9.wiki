@@ -113,6 +113,7 @@ https://github.com/bounswe/2021SpringGroup9/pull/312, https://github.com/bounswe
     - Relevant links: https://github.com/bounswe/2021SpringGroup9/wiki/Frontend-Meeting-3-(20.11.2021).
 
 </details>
+<details>
 <summary> <b> Week 7 (22.11.2021 - 29.11.2021) <\b></summary>
 
 - Task: Attended our weekly lab and discord meetings.
@@ -126,6 +127,7 @@ https://github.com/bounswe/2021SpringGroup9/pull/312, https://github.com/bounswe
     - Relevant links: https://github.com/bounswe/2021SpringGroup9/issues/352, https://github.com/bounswe/2021SpringGroup9/pull/371
 
 </details>
+<details>
 <summary> <b> Week 8 (29.11.2021 - 06.11.2021) <\b></summary>
 
 - Task: Attended our weekly lab and discord meetings.
