@@ -99,6 +99,51 @@ https://github.com/bounswe/2021SpringGroup9/pull/312, https://github.com/bounswe
 
 </details>
 
+<details> 
+<summary> <b> Week 6 (16.11.2021 - 22.11.2021) <\b></summary>
+
+- Task: Attended our weekly lab and discord meetings.
+    - Duration: 30 mins
+    - Type of Work: Weekly Meetings
+    - Relevant links: (Respective meeting report links are on the sidebar.)
+
+- Task: Discussed what should we do with the frontend team until milestone 2.
+    - Duration: ~ 1 hours.
+    - Type of Work: Communication
+    - Relevant links: https://github.com/bounswe/2021SpringGroup9/wiki/Frontend-Meeting-3-(20.11.2021).
+
+</details>
+<summary> <b> Week 7 (22.11.2021 - 29.11.2021) <\b></summary>
+
+- Task: Attended our weekly lab and discord meetings.
+    - Duration: ~ 2 hours.
+    - Type of Work: Weekly Meetings
+    - Relevant links: (Respective meeting report links are on the sidebar.)
+
+- Task: Implemented the view post page. The page has all the post pictures on a slider and there is a part for adding and viewing comments.
+    - Duration: ~ 3 hours.
+    - Type of Work: Implementation
+    - Relevant links: https://github.com/bounswe/2021SpringGroup9/issues/352, https://github.com/bounswe/2021SpringGroup9/pull/371
+
+</details>
+<summary> <b> Week 8 (29.11.2021 - 06.11.2021) <\b></summary>
+
+- Task: Attended our weekly lab and discord meetings.
+    - Duration: ~ 2 hours.
+    - Type of Work: Weekly Meetings
+    - Relevant links: (Respective meeting report links are on the sidebar.)
+
+- Task: Written the meeting notes for this weeks meeting.
+    - Duration: ~ 1 hours(had to make lots of edits).
+    - Type of Work: Documentation
+    - Relevant links: https://github.com/bounswe/2021SpringGroup9/wiki/Lab-7-Meeting-Report-(30.11.2021)
+
+- Task: Implemented a map for selecting the location on the create post page using google maps. 
+    - Duration: ~ 3 hours.
+    - Type of Work: Implementation
+    - Relevant links: https://github.com/bounswe/2021SpringGroup9/issues/377
+
+</details>
 
 
 
