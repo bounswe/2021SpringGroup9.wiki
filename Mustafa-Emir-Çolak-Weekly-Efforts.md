@@ -146,7 +146,16 @@ https://github.com/bounswe/2021SpringGroup9/pull/312, https://github.com/bounswe
     - Relevant links: https://github.com/bounswe/2021SpringGroup9/issues/377
 
 </details>
+<details>
+<summary> <b> Week 8 (06.11.2021 - 13.11.2021) <\b></summary>
 
+
+- Task: Held a meeting with the frontend team to integrate the frontend with the backend API. In the meeting we merged some of our previous work to the main frontend branch, integrated the sign in/up part. After the meeting I integrated the main and view post pages for another hour and a half.
+    - Duration: 3 hours.
+    - Type of Work: Implementation
+    - Relevant links: https://github.com/bounswe/2021SpringGroup9/pull/408/
+
+</details>
 
 
 
