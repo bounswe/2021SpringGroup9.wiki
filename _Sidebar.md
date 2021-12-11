@@ -86,6 +86,7 @@
 
 #### Android Meetings 
 * [Android Meeting 1 (03.11.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Android-Meeting-1-(03.11.2021))
+* [Android Meeting 2 (30.11.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Android-Meeting-2-(30.11.2021))
 #### Backend Meetings
 * [Backend Meeting 1 (02.11.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Backend-Meeting-1-(02.11.2021))
 * [Backend Meeting 2 (05.11.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Backend-Meeting-2-(05.11.2021))
