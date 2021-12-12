@@ -155,6 +155,11 @@ https://github.com/bounswe/2021SpringGroup9/pull/312, https://github.com/bounswe
     - Type of Work: Implementation
     - Relevant links: https://github.com/bounswe/2021SpringGroup9/pull/408/
 
+- Task: Held another meeting with the frontend team for continuing the integration. In the meeting we integrated discover page tested signup, activate sign in functionality and talked about how we will do the liking a post part. After the meeting I spent another hour integrating the create/edit post pages.
+    - Duration: 2.5 hours.
+    - Type of Work: Implementation
+    - Relevant links: https://github.com/bounswe/2021SpringGroup9/issues/425, https://github.com/bounswe/2021SpringGroup9/pull/428
+
 </details>
 
 
