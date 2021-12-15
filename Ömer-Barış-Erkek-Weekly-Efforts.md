@@ -431,3 +431,37 @@
     - [PR for merging frontend-timechooser-improvement into frontend](https://github.com/bounswe/2021SpringGroup9/pull/358)
 - Total time spent: 7 hours and 45 minutes
 </details>
+<details>
+<summary> Week 9 </summary>
+
+-  I attended the meeting of our Frontend team. We discussed about how user profile should be like, we also discussed JWT tokens
+    - [Meeting report](https://github.com/bounswe/2021SpringGroup9/wiki/Frontend-Meeting-4-(09.12.2021))
+    -  Type of work: Meeting
+    -  Time spent: 50 minutes  
+- As our backend team decided to use Djoser and JWT as the authentication system of Postory, I studied on Djoser, JWT tokens, and how to use them in the frontend. After this, in a separate branch, I implemented auxiliary functions that facilities the use of JWT tokens in the frontend.
+    - Tutorials/documentations that I followed: ['Django & React Authentication' playlist by 'Bryan Dunn'](https://www.youtube.com/playlist?list=PLJRGQoqpRwdfoa9591BcUS6NmMpZcvFsM), [djoser official documentation](https://djoser.readthedocs.io/en/latest/)
+    - [Related issue](https://github.com/bounswe/2021SpringGroup9/issues/401)
+    - [frontend-jwt branch](https://github.com/bounswe/2021SpringGroup9/tree/frontend-jwt)
+    - [PR for merging frontend-jwt branch with frontend](https://github.com/bounswe/2021SpringGroup9/pull/404)
+    - Type of work: Research, Implementation
+    - Time spent: 3 hours and 15 minutes
+- Frontend had made some changes in EditPost and TimeChooser components, and we weren't able to edit time of the post. I edited these two components so that time of the post could be edited through TimeChooser component. I implemented my changes in frontend-edittime-fix branch
+    - [Related issue](https://github.com/bounswe/2021SpringGroup9/issues/431)
+    - [frontend-edittime-fix branch](https://github.com/bounswe/2021SpringGroup9/tree/frontend-edittime-fix)
+    - [PR for merging frontend-edittime-fix branch with frontend](https://github.com/bounswe/2021SpringGroup9/pull/432)
+    - Type of work: Implementation
+    - Time spent: 1 hour and 20 minutes
+- There was a logic error while evaluating response code of our request responses. I edited response code evaluation logic in our project files to fix the error. I implemented my changes in frontend-response-fix branch
+    - [Related issue](https://github.com/bounswe/2021SpringGroup9/issues/406)
+    - [frontend-response-fix branch](https://github.com/bounswe/2021SpringGroup9/tree/frontend-response-fix)
+    - [PR for merging frontend-response-fix with frontend](https://github.com/bounswe/2021SpringGroup9/pull/407)
+    - Type of work: Implementation
+    - Time spent: 20 minutes
+- There was a small bug in Activation component of the frontend, the component couldn't read URL parameters. I edited the component to fix this bug. I implemented my changes in frontend-activation-fix branch.
+    - [Related issue](https://github.com/bounswe/2021SpringGroup9/issues/429)
+    - [frontend-activation-fix branch](https://github.com/bounswe/2021SpringGroup9/tree/frontend-activation-fix)
+    - [PR for merging frontend-activation-fix with the frontend](https://github.com/bounswe/2021SpringGroup9/pull/430)
+    - Type of work: Implementation
+    - Time spent: 45 minutes
+- Total time spent: 6 hours and 30 minutes
+</details>
