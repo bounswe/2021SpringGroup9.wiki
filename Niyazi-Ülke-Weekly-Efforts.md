@@ -455,3 +455,72 @@
    2. [Meeting 3](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-3-Report-31.10.2021): _1 hour 30 minutes_
 
 </details> 
+
+<details> 
+<summary> <b>  Week 4 (02.11.2021 - 08.11.2021) </b></summary>
+
+* **Android**
+
+  Attended [Android Meeting 1](https://github.com/bounswe/2021SpringGroup9/wiki/Android-Meeting-1-(03.11.2021)) : _2 hours_
+  1. Initialized Android project with Melih Özcan.
+  2. Created a simple homepage layout.
+  3. Took notes during the meeting and uploaded them to Wiki after organizing.
+
+  Related Issues: [Issue 246](https://github.com/bounswe/2021SpringGroup9/issues/246)
+
+* **Meetings**
+
+  Attended 2 meetings this week.
+
+  1. [Lab 4](https://github.com/bounswe/2021SpringGroup9/wiki/Lab-4-Meeting-Report-(02.11.2021)): _2 hours_
+  2. [Meeting 4](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-4-Report-08.11.2021): _1 hour_
+
+* **Learning**
+  Researched about Android development with Java from [the official documentation](https://developer.android.com/docs): _3 hours_
+
+</details> 
+
+<details> 
+
+<summary> <b>  Week 5 (09.11.2021 - 15.11.2021) </b></summary>
+
+
+* **Meetings**
+
+  Attended 2 meetings this week.
+
+  1. [Lab 5](https://github.com/bounswe/2021SpringGroup9/wiki/Lab-5-Meeting-Report-(09.11.2021)): _1 hour 45 minutes_
+  2. [Meeting 5](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-5-(15.11.2021)): _1 hour 30 minutes_
+
+* **Android Development**
+
+  1. Researched and created new icons for the Android app with Material Design Extension. Also added the logo to Android app as icon : _3 hours_
+
+     Related Issues: [Issue 276](https://github.com/bounswe/2021SpringGroup9/issues/276)
+
+     Related Pull Requests: [PR 285](https://github.com/bounswe/2021SpringGroup9/pull/285), [PR 304](https://github.com/bounswe/2021SpringGroup9/pull/304)
+
+  2. Wrote an Activity for creating and editing posts : _3 hours_
+
+     Related Issues: [Issue 305](https://github.com/bounswe/2021SpringGroup9/issues/305)
+
+     Related Pull Requests: [PR 306](https://github.com/bounswe/2021SpringGroup9/pull/306)  
+
+  3. Implemented "Continue Reading" Button for Android app : _1 hour_
+
+     Related Issues: [Issue 291](https://github.com/bounswe/2021SpringGroup9/issues/291), [Issue 293](https://github.com/bounswe/2021SpringGroup9/issues/293)
+
+     Related Pull Requests: [PR 294](https://github.com/bounswe/2021SpringGroup9/pull/294)
+
+  4. Created Toolbar for Android app: _1 hour 30 minutes_
+
+     Related Issues: [Issue 300](https://github.com/bounswe/2021SpringGroup9/issues/300)
+
+     Related Pull Requests: [PR 302](https://github.com/bounswe/2021SpringGroup9/pull/302)
+
+* **PR Reviews**
+
+   Reviewed 5 pull requests: _2 hours_
+   1. [PR 310](https://github.com/bounswe/2021SpringGroup9/pull/310), [PR 315](https://github.com/bounswe/2021SpringGroup9/pull/315), [PR 317](https://github.com/bounswe/2021SpringGroup9/pull/317), [PR 320](https://github.com/bounswe/2021SpringGroup9/pull/320), [PR 327](https://github.com/bounswe/2021SpringGroup9/pull/327)
+
+</details> 
