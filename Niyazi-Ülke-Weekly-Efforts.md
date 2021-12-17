@@ -524,3 +524,40 @@
    1. [PR 310](https://github.com/bounswe/2021SpringGroup9/pull/310), [PR 315](https://github.com/bounswe/2021SpringGroup9/pull/315), [PR 317](https://github.com/bounswe/2021SpringGroup9/pull/317), [PR 320](https://github.com/bounswe/2021SpringGroup9/pull/320), [PR 327](https://github.com/bounswe/2021SpringGroup9/pull/327)
 
 </details> 
+<details>
+<summary> <b>  Week 6 (16.11.2021 - 22.11.2021) </b></summary>
+
+* **Milestone Presentation**
+
+  1. Wrote two posts for the Postory application: _1 hour 30 minutes_
+   
+     Related Issues : [Issue 324](https://github.com/bounswe/2021SpringGroup9/issues/324)
+  
+  2. Worked on presentation scenario with Melih Özcan: _2 hours_
+  3. Presented the application during customer meeting.
+
+* **Meetings**
+   
+  Attended 1 meeting this week.
+  1. [Meeting 6](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-6-(18.11.2021)) : _20 minutes_
+
+* **Group Milestone Report**
+
+  1. Wrote the status of requirements : _3 hours_
+
+     Related Issues: [Issue 338](https://github.com/bounswe/2021SpringGroup9/issues/338)
+
+  2. Wrote evaluation of Java and Android SDK : _1 hour_
+     
+     Related Issues: [Issue 343](https://github.com/bounswe/2021SpringGroup9/issues/343)
+
+  3. Wrote my personal efforts in tabular format : _2 hours_
+
+     Related Issues: [Issue 348](https://github.com/bounswe/2021SpringGroup9/issues/348)
+
+* **Personal Milestone Report**
+
+  Wrote my personal milestone report for the first milestone: _4 hours_
+  
+ 
+</details>
