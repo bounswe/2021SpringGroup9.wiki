@@ -533,7 +533,7 @@
    
      Related Issues : [Issue 324](https://github.com/bounswe/2021SpringGroup9/issues/324)
   
-  2. Worked on presentation scenario with Melih Özcan: _2 hours_
+  2. Worked on presentation scenario with Melih Özcan: _1 hour 30 minutes_
   3. Presented the application during customer meeting.
 
 * **Meetings**
@@ -557,7 +557,31 @@
 
 * **Personal Milestone Report**
 
-  Wrote my personal milestone report for the first milestone: _4 hours_
+  Wrote my personal milestone report for the first milestone: _4 hours 30 minutes_
   
  
+</details>
+
+<details>
+<summary> <b>  Week 7 (23.11.2021 - 29.11.2021) </b></summary>
+
+* **Android**
+   
+    1. I created CI/CD pipeline for Android application: _2 hours 30 minutes_
+
+       Related Issues: [Issue 332](https://github.com/bounswe/2021SpringGroup9/issues/332)
+
+       Related Pull Request: [PR 350](https://github.com/bounswe/2021SpringGroup9/pull/350)
+
+    2. Started code refactoring for Android application: _2 hours_
+
+       Related Issues: [Issue 351](https://github.com/bounswe/2021SpringGroup9/issues/351)
+
+       Related Pull Requests: [PR 359](https://github.com/bounswe/2021SpringGroup9/pull/359)  
+
+* **Meetings**
+
+    Attended 1 meeting this week.
+    1. [Lab 6](https://github.com/bounswe/2021SpringGroup9/wiki/Lab-6-Meeting-Report-(23.11.2021)): _2 hours_
+      
 </details>
