@@ -585,3 +585,11 @@
     1. [Lab 6](https://github.com/bounswe/2021SpringGroup9/wiki/Lab-6-Meeting-Report-(23.11.2021)): _2 hours_
       
 </details>
+
+<details>
+<summary> <b>  Week 8 (30.11.2021 - 06.12.2021) </b></summary>
+</details>
+
+<details>
+<summary> <b>  Week 9 (07.11.2021 - 14.12.2021) </b></summary>
+</details>
