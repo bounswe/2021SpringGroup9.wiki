@@ -620,4 +620,43 @@
 
 <details>
 <summary> <b>  Week 9 (07.11.2021 - 14.12.2021) </b></summary>
+
+* **Android Development** 
+
+    1. Implemented profile page and follow functionality for Android app : _4 hours 30 minutes_
+      
+       Related Issues: [Issue 446](https://github.com/bounswe/2021SpringGroup9/issues/446), [Issue 466](https://github.com/bounswe/2021SpringGroup9/issues/466)
+
+       Related Pull Requests: [PR 451](https://github.com/bounswe/2021SpringGroup9/pull/451)
+       
+    2. Connected sign in and sign up functionalities to backend API : _1 hour_
+
+    3. Implemented password reset functionality for Android app. : _30 minutes_
+
+       Related Issues: [Issue 361](https://github.com/bounswe/2021SpringGroup9/issues/361), [Issue 466](https://github.com/bounswe/2021SpringGroup9/issues/466)
+
+       Related Pull Requests: [PR 427](https://github.com/bounswe/2021SpringGroup9/pull/427)
+
+    4. Implemented time choosing with different precision levels for Android. : _4 hours_
+
+       Related Issues: [Issue 398](https://github.com/bounswe/2021SpringGroup9/issues/398)
+
+       Related Pull Requests: [PR 427](https://github.com/bounswe/2021SpringGroup9/pull/409)
+
+    5. Implemented logout functionality: _1 hour_
+
+       Related Pull Requests: [PR 460](https://github.com/bounswe/2021SpringGroup9/pull/460)
+
+    6. Implemented direct login functionality that allows user to login without rewriting her email and password if the last login was not long ago: _1 hour_
+
+       Related Pull Requests: [PR 415](https://github.com/bounswe/2021SpringGroup9/pull/415) [PR 416](https://github.com/bounswe/2021SpringGroup9/pull/416)
+
+
+* **PR Reviews**
+   
+  Reviewed 9 pull requests: [PR 412](https://github.com/bounswe/2021SpringGroup9/pull/412), [PR 414](https://github.com/bounswe/2021SpringGroup9/pull/414), [PR 421](https://github.com/bounswe/2021SpringGroup9/pull/421), [PR 423](https://github.com/bounswe/2021SpringGroup9/pull/423), [PR 442](https://github.com/bounswe/2021SpringGroup9/pull/442), [PR 453](https://github.com/bounswe/2021SpringGroup9/pull/453), [PR 456](https://github.com/bounswe/2021SpringGroup9/pull/456), [PR 457](https://github.com/bounswe/2021SpringGroup9/pull/457), [PR 458](https://github.com/bounswe/2021SpringGroup9/pull/458) : _3 hours_
+
+* **Milestone Presentation**
+
+  Decided on the presentation scenario with Melih Özcan.
 </details>
