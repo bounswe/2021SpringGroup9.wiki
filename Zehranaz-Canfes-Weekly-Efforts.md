@@ -251,9 +251,51 @@ Check out my weekly efforts during CmpE 352 [here](https://github.com/bounswe/20
 <details> 
 <summary> <b> Week 9 (07.12.2021 - 14.12.2021) </b></summary>
 
-* **Meeting**: Lab 8
+* **Meeting**: Lab 9
     - **Duration**:  2 hours
     - **Type of Work**: Lab Meeting
+
+* **Meeting**: Backend Meeting
+    - **Duration**:  2 hours
+    - **Type of Work**: Backend Meeting
+
+1. **Task**: Make a research for session storage of signed in user
+    - **Duration**: 2 hours
+    - **Type of Work**: Research
+
+2. **Task**: Try to use JWT and fix the bugs occured during it. I saw that the requirements.txt was incompatible with the others. I used other requirements for the code to work. e.g. I added sql-parse and a different PyJWT version.
+    - **Duration**: 3 hours
+    - **Type of Work**: Implementation and bug fix
+
+3. **Task**: Implemented the user follow functionality. I encountered nany bugs during the implementation. That's why it took a lot of my time. 
+    - **Duration**: 8 hours
+    - **Type of Work**: Implementation and bug fix
+    - **Issue**: [Implement the user follow functionality #368](https://github.com/bounswe/2021SpringGroup9/issues/368)
+
+4. **Task**: Implemented get user by id functionality. 
+    - **Duration**: 2 hours
+    - **Type of Work**: Implementation
+    - **Issue**: [Add get user functionality #378](https://github.com/bounswe/2021SpringGroup9/issues/378)
+
+5. **Task**: Add authentication control for user follow and get user by id functionality. Only signed up users can use these functionalities. 
+    - **Duration**: 1 hour
+    - **Type of Work**: Implementation
+
+6. **Task**: Extend "get post by id" functionality for checking if user has access to other user's posts. We wrote this functionality in the first milestone and now since we added the users, the authentication should be checked. 
+    - **Duration**: 2 hours
+    - **Type of Work**: Implementation
+    - **Issue**: [Extend "get post by id" functionality for checking if user has access to other user's posts #373](https://github.com/bounswe/2021SpringGroup9/issues/373)
+
+7. **Task**: Add user_id check to update post. We wrote this functionality in the first milestone and now since we added the users, the authentication should be checked. 
+    - **Duration**: 2 hours
+    - **Type of Work**: Implementation
+    - **Issue**: [Add user_id check to update post #388](https://github.com/bounswe/2021SpringGroup9/issues/388)
+
+</details>
+
+<details> 
+<summary> <b> Week 10 (14.12.2021 - 21.12.2021) </b></summary>
+
 
 
 </details>
