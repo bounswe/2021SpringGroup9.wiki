@@ -585,7 +585,7 @@ In this project, I spent a lot of time to research and learn new concepts becaus
 <br /> AWS S3 bucket is used for image storage and there was a single IAM user to use that bucket. All the group members were using the same IAM user. AWS took those different IP addresses as a threat and blocked my account. I created a new AWS account, a new EC2 instance, a new S3 bucket and a new IAM user. The project deployed again by using these new settings
 
 * **Updating IP Addresses for New EC2 Instance - 10 minutes - Fix**
-<br /> New IP addresses are updated in the backend code.
+<br /> New IP addresses are updated in the backend project.
 
 * **Updating Corsheaders for Authentication - 30 minutes - Fix**
 <br /> After deploying the backend of the application, frontend team got an CORS error. The reason was the authentication mechanism. After some research, I added necessary setting to the backend project.
