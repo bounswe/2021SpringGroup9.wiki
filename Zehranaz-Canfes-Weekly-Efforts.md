@@ -198,10 +198,53 @@ Check out my weekly efforts during CmpE 352 [here](https://github.com/bounswe/20
 <details> 
 <summary> <b> Week 7 (23.11.2021 - 30.11.2021) </b></summary>
 
+* **Meeting**: Lab 7
+    - **Duration**:  2 hours
+    - **Type of Work**: Lab Meeting
+
+* **Meeting**: Backend Meeting
+    - **Duration**:  1 hour
+    - **Type of Work**: Backend Meeting
+
+1. **Task**: Make a Research for Authentication
+    - **Duration**: 3 hours
+    - **Type of Work**: Research
+
+2. **Task**: Watch video for JWT/Djoser Authentication system
+    - **Duration**: 3 hours
+    - **Type of Work**: Research
+
+3. **Task**: Try to implement Authentication
+    - **Duration**: 1 hour
+    - **Type of Work**: Implementation
+
+
 </details>
 
 <details> 
 <summary> <b> Week 8 (30.11.2021 - 07.12.2021) </b></summary>
+
+* **Meeting**: Lab 8
+    - **Duration**:  2 hours
+    - **Type of Work**: Lab Meeting
+
+* **Meeting**: Backend Meeting
+    - **Duration**:  2 hours
+    - **Type of Work**: Backend Meeting
+
+1. **Task**: Read the documentation of [djoser](https://djoser.readthedocs.io/en/latest/sample_usage.html)
+    - **Duration**: 2 hours
+    - **Type of Work**: Research
+
+2. **Task**: Read the [documentation](https://django-rest-framework-simplejwt.readthedocs.io/en/latest/rest_framework_simplejwt.html?highlight=user%20id#rest_framework_simplejwt.authentication.JWTAuthentication.get_user)  to find a way to get user id 
+    - **Duration**: 2 hours
+    - **Type of Work**: Research
+
+3. **Task**: Complete the research for authentication
+    - **Duration**: 1 hour
+    - **Type of Work**: Research
+    - **Issue**: [Make a Research for Login System](https://github.com/bounswe/2021SpringGroup9/issues/366)
+
 
 </details>
 
