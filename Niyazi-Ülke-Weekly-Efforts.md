@@ -644,7 +644,7 @@
        Related Pull Requests: [PR 427](https://github.com/bounswe/2021SpringGroup9/pull/409)
 
     5. Implemented logout functionality: _1 hour_
-
+       Related Issues: [Issue 467](https://github.com/bounswe/2021SpringGroup9/issues/467)
        Related Pull Requests: [PR 460](https://github.com/bounswe/2021SpringGroup9/pull/460)
 
     6. Implemented direct login functionality that allows user to login without rewriting her email and password if the last login was not long ago: _1 hour_
