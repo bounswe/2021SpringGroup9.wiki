@@ -228,17 +228,9 @@
     - **Duration**:  40 minutes
     - **Type of Work**: General Meeting
 
-1. **Task**: Checked each entry of 'user' and changed them to 'registered user'. Did this for every part of the repository including design, scenarios, mockups, and ReadME. [Issue #215]([Changed All Occurences of 'user' to 'registered user' in the Repository - Issue #215](https://github.com/bounswe/2021SpringGroup9/issues/215))
-    - **Duration**: 1 hour
+1. **Task**: Reviewed the requirements and tried to come up with new requirements for the project implementation.
+    - **Duration**: 0.5 hour
     - **Type of Work**: Documentation
-
-2. **Task**: Thought about new requirements and examined each requirement we had written and found no new requirement to add. Instead extended the [glossary](https://github.com/bounswe/2021SpringGroup9/wiki/Requirements#glossary). [Issue #216]((https://github.com/bounswe/2021SpringGroup9/issues/216)).
-    - **Duration**: 1 hour
-    - **Type of Work**: Documentation
-3. **Task**: Prepared 3 questions to ask to the customer. We had a meeting and asked those questions during the Tuesday Lab. [Issue ](https://github.com/bounswe/2021SpringGroup9/issues/227).
-    - **Duration**: 1 hour
-    - **Type of Work**: Documentatio
-
 </details>
 
 <details> 
@@ -252,17 +244,9 @@
     - **Duration**: 30 minutes
     - **Type of Work**: General Meeting
 
-1. **Task**: I have deleted the 1.1.1.1.2 requirement and added 1.1.2.12 [Editing Posts Requirements](https://github.com/bounswe/2021SpringGroup9/wiki/Requirements#1-functional-requirements).
-    - **Duration**: 15 minutes
-    - **Type of Work**: Documentation
-
-2. **Task**: Research tools that can be used during implementation of backend. 
-    - **Duration**: 30 minutes
+1. **Task**: Research on tools and libraries that can be utilized in Android implementation.
+    - **Duration**: 1 hour
     - **Type of Work**: Research
-
-3. **Task**: Organized my issues according to the things we learned in the lectures. 
-    - **Duration**: 45 minutes
-    - **Type of Work**: Documentation
 
 </details>
 
@@ -277,18 +261,9 @@
     - **Duration**: 1.5 hours
     - **Type of Work**: General Meeting
 
-1. **Task**: Added the group name to ReadME and remove the members that left. 
-    - **Duration**: 10 minutes
-    - **Type of Work**: Documentation
-
-2. **Task**: Changed the requirements by keeping actor/agent in mind. I seperated the requirements that contained more than one functionality and added new terms to glossary. [Issue #242](https://github.com/bounswe/2021SpringGroup9/issues/242)
+1. **Task**: Attended the group meetings and tried to visualize the Android implementation roadmap
     - **Duration**: 1 hour
-    - **Type of Work**: Documentation
-
-3. **Task**: Although I was not assigned to do this, I worked on some logo designs. The ones I created can be found [here](https://drive.google.com/file/d/10b344xTbo5jLosrO0f_cdACknnszqNxk/view?usp=sharing). [Create Logo for Postory - Issue #344](https://github.com/bounswe/2021SpringGroup9/issues/344).
-    - **Duration**: 2 hours
-    - **Type of Work**: Documentation
-
+    - **Type of Work**: Research 
 
 </details>
 
@@ -303,41 +278,28 @@
     - **Duration**: 1 hour
     - **Type of Work**: General Meeting
 
-* **Meeting**: [Backend Meeting 1](https://github.com/bounswe/2021SpringGroup9/wiki/Backend-Meeting-1-(02.11.2021))
+* **Meeting**: [Android Meeting 1](https://github.com/bounswe/2021SpringGroup9/wiki/Android-Meeting-1-(03.11.2021))
     - **Duration**: 1 hour
     - **Type of Work**: Backend Meeting
 
-* **Meeting**: [Backend Meeting 2](https://github.com/bounswe/2021SpringGroup9/wiki/Backend-Meeting-2-(05.11.2021))
+* **Meeting**: Had another meeting with Niyazi, talked about our progress.
     - **Duration**: 1 hour
-    - **Type of Work**: Backend Meeting
+    - **Type of Work**: Android Meeting
 
-* **Meeting**: I had a meeting with Melih to explain him Amazon S3 and do the set up together. 
-    - **Duration**: 1.5 hours
-    - **Type of Work**: Backend Meeting
-
-1. **Task**: [Read Django Documentation to remember and improve - Issue #334](https://github.com/bounswe/2021SpringGroup9/issues/334)
+1. **Task**: [Initialize the Android project with two basic layouts - Issue #245](https://github.com/bounswe/2021SpringGroup9/issues/245): 
+I have created 2 basic layouts and initialized an Android Project using Android Studio together with Niyazi. These should be improved later on but it basically will be the backbone of our application.
     - **Duration**: 2 hours
-    - **Type of Work**: Research
-
-2. **Task**: [Learn MongoDB and its integration with Django - Issue #335](https://github.com/bounswe/2021SpringGroup9/issues/335): I found Djongo and PyMongo. I made a research on how to use those and changed the settings in Django and tried using them. Also, I did not use MongoDB before, that's why I learned the general aspects of MongoDB and the differences of it with SQL.
-    - **Duration**: 2 hours
-    - **Type of Work**: Research
-
-3. **Task**: Add Activity Stream to requirements. 
-    - **Duration**: 15 minutes
-    - **Type of Work**: Documentation
-
-4. **Task**: I implemented an API for getting all posts from the database. While doing this, since the locations', images', and tags' ids are kept in the 'post' model, I had to implement a function that converts those ids to content of lcoations, tags, and images. 
-    - **Duration**: 1.5 hours
     - **Type of Work**: Implementation
 
-5. **Task**: Fix errors: I faced a lot of errors and bugs related to my computer. I spent a lot of my time to fix those. The issues related to the bugs can be found [here](https://github.com/bounswe/2021SpringGroup9/issues/278) and [here](https://github.com/bounswe/2021SpringGroup9/issues/279).
-    - **Duration**: 8 hours
-    - **Type of Work**: Bugs and Errors
+2. **Task**: [Implement a ListView that can be populated with a dynamic list - Issue #255](https://github.com/bounswe/2021SpringGroup9/issues/255): I implemented an ArrayAdapter, a class that is included in the Android SDK, to populate the main page with posts, which will come to the ArrayAdapter as a dynamic ArrayList of models. 
+    - **Duration**: 2 hours
+    - **Type of Work**: Implementation
 
-5. **Task**: I made a research on tools to store the images. I looked at some projects and read multiple articles to find examples. I saw that most of the projects use Amazon S3 whose integration with frontend and android is easy. I read about S3BotoStorage and django-storages and learned how to set up. I opened an AWS account but we decided to use Melih's account instead. 
-    - **Duration**: 5 hours
+3. **Task**: Exchange knowledge with Niyazi on Android development
+    - **Duration**: 0.5 hour
     - **Type of Work**: Research
+
+
 
 </details>
 
@@ -352,32 +314,37 @@
     - **Duration**: 1 hour
     - **Type of Work**: General Meeting
 
-* **Meeting**: Backend Meeting 3
-    - **Duration**: 2 hours
-    - **Type of Work**: Backend Meeting
 
-1. **Task**: Fix errors: I faced a lot of errors and bugs related to my computer. I spent a lot of my time to fix those. The issues related to the bugs can be found [here](https://github.com/bounswe/2021SpringGroup9/issues/278) and [here](https://github.com/bounswe/2021SpringGroup9/issues/279).
-    - **Duration**: 8 hours
-    - **Type of Work**: Bugs and Errors
-
-2. **Task**: As backend team, we decided to keep the Locations and tags in lists to enable multiple locations and tags in a post. We wrote the code for that together in the meeting. After that we had to change our APIs accordingly. The Pull Request can be found [here](https://github.com/bounswe/2021SpringGroup9/pull/264).
+1. **Task**: [Get All The Posts - Issue #307](https://github.com/bounswe/2021SpringGroup9/issues/307): Implement a GET request to get all the posts from the backend, store the JSON response into an appropriate Java object as a model. 
     - **Duration**: 2 hours
     - **Type of Work**: Implementation
 
-3. **Task**: Review PRs: [Backend's last Pull Request for Milestone](https://github.com/bounswe/2021SpringGroup9/pull/319), [API for creating posts](https://github.com/bounswe/2021SpringGroup9/pull/264), [Locations and Tags models are added and they are kept in lists](https://github.com/bounswe/2021SpringGroup9/pull/264), [Workflows created](https://github.com/bounswe/2021SpringGroup9/pull/274), [Get, Put, Delete Functionality](https://github.com/bounswe/2021SpringGroup9/pull/275)
+2. **Task**: [Integrate the returned model to the flow - Issue #308](https://github.com/bounswe/2021SpringGroup9/issues/308): I have integrated the returned response from the backend to the flow such that the returned posts are shown on the homepage. Users can navigate their homepages to review the posts.
     - **Duration**: 2 hours
+    - **Type of Work**: Implementation
+
+3. **Task**: [Show tags horizontally - Issue #313](https://github.com/bounswe/2021SpringGroup9/issues/313):Posts can have multiple tags in the returned response. In order to show multiple tags under a post, I again used an ArrayAdapter with a ListView but this time, I've implemented it horizontally so that the tags are shown one after another. 
+    - **Duration**: 2 hours
+    - **Type of Work**: Implementation
+
+4. **Task**: [Edit Posts - Issue #316](https://github.com/bounswe/2021SpringGroup9/issues/316): Users should be able to create and edit posts and these edited or newly created posts should be visible right after the action. For this purpose, I've created an activity and depending on whether the user wants to create a new post or edit an existing one layout changes (For edit post, the existing post's information is displayed). After the desired change takes effect, a request is sent to the backend.
+    - **Duration**: 3 hours
+    - **Type of Work**: Implementation
+
+5. **Task**: [Add new photo to edit post - Issue #318](https://github.com/bounswe/2021SpringGroup9/issues/318): Users now have the opportunity to change the photo of a post when editing it, choosing the desired image from their gallery. 
+    - **Duration**: 1 hours
+    - **Type of Work**: Implementation
+
+6. **Task**: [Add two posts to the database - Issue #323](https://github.com/bounswe/2021SpringGroup9/issues/323): Add two decent posts to make the customer presentation look more professional. 
+    - **Duration**: 0.5 hours
     - **Type of Work**: Documentation
 
-4. **Task**: Made a research on Activity Streams. I looked at the official documentation [here](https://www.w3.org/TR/activitystreams-core/) and [here](https://django-activity-stream.readthedocs.io/en/latest/). I shared these with the group. 
-    - **Duration**: 2 hours
-    - **Type of Work**: Research
+7. **Task**: [Solve minor issues (Title and image not fitting) - Issue #326](https://github.com/bounswe/2021SpringGroup9/issues/326): Deal with the issues of post images not fitting on the page.
+    - **Duration**: 1 hours
+    - **Type of Work**: Bug Fix
 
-5. **Task**: I prepared a presentation for the customer presentation. I wrote a text including how our models work, how get post, get all posts, delete post functionalities work. I talked about our future plans during the presentation and explained the Amazon S3 tool that we used.[Create Presentation for Backend - Issue #347](https://github.com/bounswe/2021SpringGroup9/issues/347). 
-    - **Duration**: 2 hours
-    - **Type of Work**: Documentation
-
-5. **Task**: I have written 2 posts for the Postory app. These can be found via the [issue 329](https://github.com/bounswe/2021SpringGroup9/issues/329). 
-    - **Duration**: 20 minutes
+8. **Task**: We prepared a scenario for the customer presentation.
+    - **Duration**: 1 hours
     - **Type of Work**: Documentation
 
 
@@ -394,17 +361,19 @@
     - **Duration**: 3 hours
     - **Type of Work**: Documentation
 
-2. **Task**: I have written the last part of the executive summary of the group milestone report. 
-    - **Duration**: 30 minutes
+2. **Task**: [Evaluation of the status of deliverables and its impact on the project - Issue #339](https://github.com/bounswe/2021SpringGroup9/issues/339): Add the evaluation of the status of the deliverables to the milestone group report.
+    - **Duration**: 1 hours
     - **Type of Work**: Documentation
 
-3. **Task**: I have written the personal effort table for myself in the group report. 
+3. **Task**: [Evaluation of tools (IntelliJ IDEA and Gradle) - Issue #340](https://github.com/bounswe/2021SpringGroup9/issues/340): Evaluate the tools we used during the Android project's implementation and add them to the milestone group report.
+    - **Duration**: 1 hours
+    - **Type of Work**: Documentation
+
+
+4. **Task**: I have written my personal efforts to the designated table.
     - **Duration**: 1 hour
     - **Type of Work**: Documentation
 
-4. **Task**: I have written the weekly efforts. 
-    - **Duration**: 2 hours
-    - **Type of Work**: Documentation
 
 </details>
 
@@ -416,6 +385,17 @@
 <details> 
 <summary> <b> Week 8 (30.11.2021 - 07.12.2021) </b></summary>
 
+1. **Task**: [Create the Explore Page on Android - Issue #374](https://github.com/bounswe/2021SpringGroup9/issues/374): 
+Create the explore page on the Android project which later will contain the map, with markers showing the post locations.
+    - **Duration**: 1 hours
+    - **Type of Work**: Implementation
+
+2. **Task**: [Integrate Google Maps SDK with the app - Issue #376](https://github.com/bounswe/2021SpringGroup9/issues/376): 
+Integrate Google Maps SDK with the app and add it into a fragment in the ExploreActivity.
+    - **Duration**: 1 hours
+    - **Type of Work**: Implementation
+
+
 </details>
 
 <details> 
@@ -424,6 +404,49 @@
 * **Meeting**: Lab 8
     - **Duration**:  2 hours
     - **Type of Work**: Lab Meeting
+
+1. **Task**: [Take the map out of the activity and into a fragment - Issue #413](https://github.com/bounswe/2021SpringGroup9/issues/413): 
+Take the Google Map SDK's map out of a seperate activity and 
+    - **Duration**: 1 hours
+    - **Type of Work**: Implementation
+
+2. **Task**: [Show posts on the map - Issue #410](https://github.com/bounswe/2021SpringGroup9/issues/410): 
+Post locations should be marked on the explore page map. 
+    - **Duration**: 1 hours
+    - **Type of Work**: Implementation
+
+3. **Task**: [Fix the create posts crash - Issue #420](https://github.com/bounswe/2021SpringGroup9/issues/420): 
+Creating posts is fixed in such a way such that it works without crashing and with the new features.
+    - **Duration**: 2 hours
+    - **Type of Work**: Implementation
+
+4. **Task**: [Add the toolbar to the explore page - Issue #422](https://github.com/bounswe/2021SpringGroup9/issues/422): 
+Toolbar Activity, that is included in other activities is added to the Explore page as well. 
+    - **Duration**: 0.5 hours
+    - **Type of Work**: Implementation
+
+5. **Task**: [Implement the single post functionality - Issue #443](https://github.com/bounswe/2021SpringGroup9/issues/443): 
+Single posts are shown separately on another activity.
+    - **Duration**: 1.5 hours
+    - **Type of Work**: Implementation
+
+6. **Task**: [Implement Like Functionality - Issue #445](https://github.com/bounswe/2021SpringGroup9/issues/445): 
+Like functionality is added to the single post page.
+    - **Duration**: 1 hours
+    - **Type of Work**: Implementation
+
+7. **Task**: [Implement Comment Functionality - Issue #447](https://github.com/bounswe/2021SpringGroup9/issues/447): 
+Comment functionality is added to the single post page, comments are shown below the posts and when the user comments on a post, it's listed below the post as well. 
+    - **Duration**: 2 hours
+    - **Type of Work**: Implementation
+
+8. **Task**: [Implement Taking Photos Functionality - Issue #459](https://github.com/bounswe/2021SpringGroup9/issues/459): 
+Users can now take photos when creating and editing posts with the device camera.
+    - **Duration**: 1 hours
+    - **Type of Work**: Implementation
+9. **Task**: I've presented our app to the customer, showcasing the various features that come with it.
+    - **Duration**: 15 Minutes
+    - **Type of Work**: Presentation
 
 
 </details>
