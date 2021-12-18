@@ -387,3 +387,82 @@ We have decided that the project plan was alright, and selected our logo. We als
 * **Guideline for the Milestone-1 Presentation - 1 hour - Documentation - [Issue #304](https://github.com/bounswe/2021SpringGroup9/issues/304)**
 <br /> I have written down a scenario script for our Milestone 1 presentation (the frontend part). I carefully added all of the features we have implemented to the script without making them too obvious. We, as the frontend team, then rehearse the script before the actual presentation.
 </details> 
+
+### Milestone 1 2
+
+I have gathered all the things I have done for Milestone 2 under this section. You can see all the information week by week below.
+<br>
+<details> 
+<summary> <b> Week 1 (16.11.2021 - 22.11.2021) </b></summary>
+
+
+
+### Meeting
+* **Weekly Lab - 2 hours - Meeting**
+<br /> 
+
+* **Regular Meeting- 1 hour - Meeting**
+<br /> 
+
+### Tasks
+
+</details> 
+
+<details> 
+<summary> <b> Week 2 (23.11.2021 - 29.11.2021) </b></summary>
+
+### Meeting
+* **Weekly Lab - 2 hours - Meeting**
+<br />
+
+* **Regular Meeting- 30 minutes - Meeting**
+<br />
+
+
+</details> 
+
+<details> 
+<summary> <b> Week 3 (30.11.2021 - 06.12.2021) </b></summary>
+
+### Meeting
+* **Weekly Lab - 2 hours - Meeting**
+<br /> In this lab we have reviewed the feedback notes that our TA handed us through our communicator Melih Aydoğdu. We discussed how can we change/update the issues that are noted in the feedback. These issues were:
+  * Finalize Requirements
+  * Finalize Project Plan
+  * Finalize Class and Sequence Diagrams
+  * Finalize Issue Templates
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; We allocated the above tasks so that they can be poerformed in groups. Meeting report can be found [here](https://github.com/bounswe/2021SpringGroup9/wiki/Lab-3-Meeting-Report-(26.10.2021)).
+
+* **Weekly Meeting - 1 hour and 30 minutes - Meeting**
+<br /> In this meeting we have discussed the following:
+  * The project plan that I and Melih Aydoğdu prepared. 
+  * The designs for the logo of our project, created by Niyazi Ülke and Zehranaz Canfer.
+  * Sequence diagram changes. and we find inconsistencies in Follow a User and Report User diagrams. We discussed how to fix them. 
+We have decided that the project plan was alright, and selected our logo. We also ran into some inconsistencies in the sequence diagrams and discussed how we can fix them. We then allocated tasks of updating the sequence diagrams. The meeting report can be found [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-3-Report-31.10.2021).
+
+### Tasks
+
+</details> 
+
+<details> 
+<summary> <b> Week 4 (07.12.2021 - 13.12.2021) </b></summary>
+
+### Meeting
+* **Weekly Lab - 2 hours - Meeting**
+<br /> 
+
+* **Weekly Meeting - 1 hour - Meeting**
+<br /> 
+
+### Tasks
+
+
+
+
+</details> 
+
+
+
+
+
