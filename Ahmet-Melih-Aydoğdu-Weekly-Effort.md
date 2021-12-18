@@ -494,3 +494,149 @@ In this project, I spent a lot of time to research and learn new concepts becaus
 <br /> We used nearly the same workflow used for backend deployment. I showed how to adjust the backend workflow to deploy frontend.
 
 </details> 
+<details> 
+<summary> <b> Week 6 (16.11.2021 - 22.11.2021) </b></summary>
+
+
+### Presentation
+
+* **Customer Presentation - 3 hours - Presentation**
+
+  <br />This week, we had customer presentation. I attended and listened multiple groups' presentation and wrote feedback to 3 groups. 
+
+### Meeting
+
+* **Weekly Lab - 20 minutes - Meeting**
+  <br /> We distributed the tasks to write the group's milestone report. Meeting notes can be found [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-6-(18.11.2021)).
+
+
+### Tasks
+
+* **Milestone 1 Report - 3 hours - Report**
+  <br />I wrote my milestone report by using my previous weekly efforts.
+
+* **Group Milestone 1 Report - 2 hours - Report**
+
+  <br />
+
+  I wrote the project status part of group milestone report and added evaluation for MongoDB. We wrote the report in markdown. I converted it to PDF and uploaded to moodle.
+
+ </details> 
+
+<details> 
+<summary> <b> Week 7 (23.11.2021 - 29.11.2021) </b></summary>
+
+
+### Meeting
+
+* **Weekly Lab - 2 hours - Meeting**
+  <br />The location and time concepts are discussed. User can be able to enter multiple locations in order by choosing location on a map. Google Maps will be used for this. Also, user can be able to enter time flexibly. Moreover, login mechanism is discussed. Users can login by using their email addresses. Meeting notes can be found [here](https://github.com/bounswe/2021SpringGroup9/wiki/Lab-6-Meeting-Report-(23.11.2021)).
+
+
+### Tasks
+
+* **Researching Authentication Systems - 3 hours - Research**
+  <br />At the beginning of the milestone 2, User will be added to the project. An authentication system should be implemented to do this. I researched Django's default authentication mechanism but instead of using it, implementing our authentication system made more sense for me. However, after some research and discussion with the backend team, we decided to use Djoser. It is a Django framework that provides basic authentication functionalities.
+
+ </details> 
+
+ </details> 
+
+<details> 
+<summary> <b> Week 8 (30.11.2021 - 06.12.2021) </b></summary>
+
+
+### Meeting
+
+* **Weekly Lab - 2 hours 5 minutes - Meeting**
+  <br />Djoser framework and JWT tokens will be used in backend for authentication. Locations is selected from Google Maps. They will be sent to the backend with longitude and latitude. Users enter the time in an ordered way. He/she will first enter year, then months, then day, then hour and then minutes. If a higher ordered type of date is omitted the lower ordered ones has to be omitted as well. Meeting notes can be found [here](https://github.com/bounswe/2021SpringGroup9/wiki/Lab-7-Meeting-Report-(30.11.2021)).
+
+
+### Tasks
+
+* **Adding Djoser Settings - 2 hour - Implementation - [Issue #369](https://github.com/bounswe/2021SpringGroup9/issues/369) - [PR #365](https://github.com/bounswe/2021SpringGroup9/pull/365)**
+
+  <br />
+
+  To enable Djoser, the settings of the Django project should be updated. There were different settings to enable different functionalities. User creation and activation settings are added. Email templates for activation also added. 
+
+* **Updating User Model - 1 hour - Implementation**
+
+  <br />User model is updated so that Djoser authentication mechanism can work. User object should be created and saved to the database in the form as we want. After adding Djoser settings and updating User model, new users can be created and they can login to the application.
+
+* **Adding User Photo Functionality - 30 minutes - Implementation**
+
+  <br />The same mechanism that was used in the post is used. The photo is stored in the S3 bucket. A new API functionality is added for this. A new field is added to User model.
+
+* **Adding Comment and Like Functionalites - 3 hour - Implementation - [Issue #370](https://github.com/bounswe/2021SpringGroup9/issues/370) - [PR #385](https://github.com/bounswe/2021SpringGroup9/pull/385)**
+
+  <br />
+
+  Users can be able to interact with the posts by liking and commenting. By using the ID of the stories, they are able to do that. To implement those functionalities, Post model is updated and two new API functionalities are added. Those functions returns the updated story so a new get story function is written as well.
+
+ </details> 
+
+</details> 
+
+<details> 
+<summary> <b> Week 9 (07.12.2021 - 13.12.2021) </b></summary>
+
+
+### Meeting
+
+* **Weekly Lab - 2 hours - Meeting**
+  <br />The current status of the project is reviewed. Backend team will deploy the backend side in that week so that other teams can work easily. There is no meeting notes for this meeting.
+
+
+### Tasks
+
+* **Adding Updated Location and Time Fields - 2 hour - Implementation - [Issue #397](https://github.com/bounswe/2021SpringGroup9/issues/397) - [PR #396](https://github.com/bounswe/2021SpringGroup9/pull/396)**
+
+  <br />
+
+  The location and time concepts were always being discussed. In the last week's meeting, the concepts are determined and I implemented them. Users can add multiple locations in order and the time can be added flexibly.
+
+* **Creating New EC2 Instance and S3 Bucket - 2 hour - Deployment**
+
+  <br />
+
+  AWS S3 bucket is used for image storage and there was a single IAM user to use that bucket. All the group members were using the same IAM user. AWS took those different IP addresses as a threat and blocked my account. I created a new AWS account, a new EC2 instance, a new S3 bucket and a new IAM user. The project deployed again by using these new settings
+
+* **Updating IP Addresses for New EC2 Instance - 10 minutes - Fix**
+
+  <br />
+
+  New IP addresses are updated in the backend code.
+
+* **Updating Corsheaders for Authentication - 30 minutes - Fix**
+
+  <br />
+
+  After deploying the backend of the application, frontend team got an CORS error. The reason was the authentication mechanism. After some research, I added necessary setting to the backend project.
+
+ </details> 
+
+</details> 
+
+<details> 
+<summary> <b> Week 10 (14.12.2021 - 20.12.2021) </b></summary>
+
+### Presentation
+
+* **Customer Presentation - 3 hours - Presentation**
+
+  <br />This week, we had second customer presentation. I attended and listened multiple groups' presentation and wrote feedback to 3 groups. 
+
+
+### Tasks
+
+* **Milestone 2 Report - 3 hours - Report**
+  <br />I wrote my milestone report by looking at issues, pull requests and meeting notes.
+
+* **Group Milestone 2 Report - 2 hours - Report**
+
+  <br />
+
+  I wrote the project status part and implementation of the core functionality in the backend side. I also added sign up, activation, sign in, post create, post update, comment and like API endpoints. We wrote the report in markdown. I converted it to PDF and uploaded to moodle and GitHub. 
+
+ </details> 
