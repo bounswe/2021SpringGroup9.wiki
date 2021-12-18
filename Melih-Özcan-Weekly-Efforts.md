@@ -1,3 +1,8 @@
+
+
+## CmpE 352
+
+
 <details>
 <summary><b>Week 1(23.03.2021 - 30.03.2021)</b></summary>
 
@@ -206,5 +211,222 @@
 
 
 </details>
+
+
+
+
+## CmpE 451 
+
+<details> 
+<summary> <b> Week 1 (12.10.2021 - 19.10.2021) </b></summary>
+
+* **Meeting**: [Lab 1](https://github.com/bounswe/2021SpringGroup9/wiki/Lab-1-Meeting-Report-(12.10.2021))
+    - **Duration**:  2 hours
+    - **Type of Work**: Lab Meeting
+
+* **Meeting**: [General Meeting 1](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-1-Report-15.10.2021)
+    - **Duration**:  40 minutes
+    - **Type of Work**: General Meeting
+
+1. **Task**: Checked each entry of 'user' and changed them to 'registered user'. Did this for every part of the repository including design, scenarios, mockups, and ReadME. [Issue #215]([Changed All Occurences of 'user' to 'registered user' in the Repository - Issue #215](https://github.com/bounswe/2021SpringGroup9/issues/215))
+    - **Duration**: 1 hour
+    - **Type of Work**: Documentation
+
+2. **Task**: Thought about new requirements and examined each requirement we had written and found no new requirement to add. Instead extended the [glossary](https://github.com/bounswe/2021SpringGroup9/wiki/Requirements#glossary). [Issue #216]((https://github.com/bounswe/2021SpringGroup9/issues/216)).
+    - **Duration**: 1 hour
+    - **Type of Work**: Documentation
+3. **Task**: Prepared 3 questions to ask to the customer. We had a meeting and asked those questions during the Tuesday Lab. [Issue ](https://github.com/bounswe/2021SpringGroup9/issues/227).
+    - **Duration**: 1 hour
+    - **Type of Work**: Documentatio
+
+</details>
+
+<details> 
+<summary> <b> Week 2 (19.10.2021 - 26.10.2021) </b></summary>
+
+* **Meeting**: [Lab 2](https://github.com/bounswe/2021SpringGroup9/wiki/Lab-2-Meeting-Report-(19.10.2021))
+    - **Duration**: 2 hours
+    - **Type of Work**: Lab Meeting
+
+* **Meeting**: [Meeting 2](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-2-Report-25.10.2021)
+    - **Duration**: 30 minutes
+    - **Type of Work**: General Meeting
+
+1. **Task**: I have deleted the 1.1.1.1.2 requirement and added 1.1.2.12 [Editing Posts Requirements](https://github.com/bounswe/2021SpringGroup9/wiki/Requirements#1-functional-requirements).
+    - **Duration**: 15 minutes
+    - **Type of Work**: Documentation
+
+2. **Task**: Research tools that can be used during implementation of backend. 
+    - **Duration**: 30 minutes
+    - **Type of Work**: Research
+
+3. **Task**: Organized my issues according to the things we learned in the lectures. 
+    - **Duration**: 45 minutes
+    - **Type of Work**: Documentation
+
+</details>
+
+<details> 
+<summary> <b> Week 3 (26.10.2021 - 02.11.2021) </b></summary>
+
+* **Meeting**: [Lab 3](https://github.com/bounswe/2021SpringGroup9/wiki/Lab-3-Meeting-Report-(26.10.2021))
+    - **Duration**:   2 hours
+    - **Type of Work**: Lab Meeting
+
+* **Meeting**: [Meeting 3](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-3-Report-31.10.2021)
+    - **Duration**: 1.5 hours
+    - **Type of Work**: General Meeting
+
+1. **Task**: Added the group name to ReadME and remove the members that left. 
+    - **Duration**: 10 minutes
+    - **Type of Work**: Documentation
+
+2. **Task**: Changed the requirements by keeping actor/agent in mind. I seperated the requirements that contained more than one functionality and added new terms to glossary. [Issue #242](https://github.com/bounswe/2021SpringGroup9/issues/242)
+    - **Duration**: 1 hour
+    - **Type of Work**: Documentation
+
+3. **Task**: Although I was not assigned to do this, I worked on some logo designs. The ones I created can be found [here](https://drive.google.com/file/d/10b344xTbo5jLosrO0f_cdACknnszqNxk/view?usp=sharing). [Create Logo for Postory - Issue #344](https://github.com/bounswe/2021SpringGroup9/issues/344).
+    - **Duration**: 2 hours
+    - **Type of Work**: Documentation
+
+
+</details>
+
+<details> 
+<summary> <b> Week 4 (02.11.2021 - 09.11.2021) </b></summary>
+
+* **Meeting**: [Lab 4](https://github.com/bounswe/2021SpringGroup9/wiki/Lab-4-Meeting-Report-(02.11.2021))
+    - **Duration**:  2 hours
+    - **Type of Work**: Lab Meeting
+
+* **Meeting**: [Meeting 4](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-4-Report-08.11.2021)
+    - **Duration**: 1 hour
+    - **Type of Work**: General Meeting
+
+* **Meeting**: [Backend Meeting 1](https://github.com/bounswe/2021SpringGroup9/wiki/Backend-Meeting-1-(02.11.2021))
+    - **Duration**: 1 hour
+    - **Type of Work**: Backend Meeting
+
+* **Meeting**: [Backend Meeting 2](https://github.com/bounswe/2021SpringGroup9/wiki/Backend-Meeting-2-(05.11.2021))
+    - **Duration**: 1 hour
+    - **Type of Work**: Backend Meeting
+
+* **Meeting**: I had a meeting with Melih to explain him Amazon S3 and do the set up together. 
+    - **Duration**: 1.5 hours
+    - **Type of Work**: Backend Meeting
+
+1. **Task**: [Read Django Documentation to remember and improve - Issue #334](https://github.com/bounswe/2021SpringGroup9/issues/334)
+    - **Duration**: 2 hours
+    - **Type of Work**: Research
+
+2. **Task**: [Learn MongoDB and its integration with Django - Issue #335](https://github.com/bounswe/2021SpringGroup9/issues/335): I found Djongo and PyMongo. I made a research on how to use those and changed the settings in Django and tried using them. Also, I did not use MongoDB before, that's why I learned the general aspects of MongoDB and the differences of it with SQL.
+    - **Duration**: 2 hours
+    - **Type of Work**: Research
+
+3. **Task**: Add Activity Stream to requirements. 
+    - **Duration**: 15 minutes
+    - **Type of Work**: Documentation
+
+4. **Task**: I implemented an API for getting all posts from the database. While doing this, since the locations', images', and tags' ids are kept in the 'post' model, I had to implement a function that converts those ids to content of lcoations, tags, and images. 
+    - **Duration**: 1.5 hours
+    - **Type of Work**: Implementation
+
+5. **Task**: Fix errors: I faced a lot of errors and bugs related to my computer. I spent a lot of my time to fix those. The issues related to the bugs can be found [here](https://github.com/bounswe/2021SpringGroup9/issues/278) and [here](https://github.com/bounswe/2021SpringGroup9/issues/279).
+    - **Duration**: 8 hours
+    - **Type of Work**: Bugs and Errors
+
+5. **Task**: I made a research on tools to store the images. I looked at some projects and read multiple articles to find examples. I saw that most of the projects use Amazon S3 whose integration with frontend and android is easy. I read about S3BotoStorage and django-storages and learned how to set up. I opened an AWS account but we decided to use Melih's account instead. 
+    - **Duration**: 5 hours
+    - **Type of Work**: Research
+
+</details>
+
+<details> 
+<summary> <b> Week 5 (09.11.2021 - 16.11.2021) </b></summary>
+
+* **Meeting**: [Lab 5](https://github.com/bounswe/2021SpringGroup9/wiki/Lab-5-Meeting-Report-(09.11.2021))
+    - **Duration**:  2 hours
+    - **Type of Work**: Lab Meeting
+
+* **Meeting**: [Meeting 5](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-5-(15.11.2021))
+    - **Duration**: 1 hour
+    - **Type of Work**: General Meeting
+
+* **Meeting**: Backend Meeting 3
+    - **Duration**: 2 hours
+    - **Type of Work**: Backend Meeting
+
+1. **Task**: Fix errors: I faced a lot of errors and bugs related to my computer. I spent a lot of my time to fix those. The issues related to the bugs can be found [here](https://github.com/bounswe/2021SpringGroup9/issues/278) and [here](https://github.com/bounswe/2021SpringGroup9/issues/279).
+    - **Duration**: 8 hours
+    - **Type of Work**: Bugs and Errors
+
+2. **Task**: As backend team, we decided to keep the Locations and tags in lists to enable multiple locations and tags in a post. We wrote the code for that together in the meeting. After that we had to change our APIs accordingly. The Pull Request can be found [here](https://github.com/bounswe/2021SpringGroup9/pull/264).
+    - **Duration**: 2 hours
+    - **Type of Work**: Implementation
+
+3. **Task**: Review PRs: [Backend's last Pull Request for Milestone](https://github.com/bounswe/2021SpringGroup9/pull/319), [API for creating posts](https://github.com/bounswe/2021SpringGroup9/pull/264), [Locations and Tags models are added and they are kept in lists](https://github.com/bounswe/2021SpringGroup9/pull/264), [Workflows created](https://github.com/bounswe/2021SpringGroup9/pull/274), [Get, Put, Delete Functionality](https://github.com/bounswe/2021SpringGroup9/pull/275)
+    - **Duration**: 2 hours
+    - **Type of Work**: Documentation
+
+4. **Task**: Made a research on Activity Streams. I looked at the official documentation [here](https://www.w3.org/TR/activitystreams-core/) and [here](https://django-activity-stream.readthedocs.io/en/latest/). I shared these with the group. 
+    - **Duration**: 2 hours
+    - **Type of Work**: Research
+
+5. **Task**: I prepared a presentation for the customer presentation. I wrote a text including how our models work, how get post, get all posts, delete post functionalities work. I talked about our future plans during the presentation and explained the Amazon S3 tool that we used.[Create Presentation for Backend - Issue #347](https://github.com/bounswe/2021SpringGroup9/issues/347). 
+    - **Duration**: 2 hours
+    - **Type of Work**: Documentation
+
+5. **Task**: I have written 2 posts for the Postory app. These can be found via the [issue 329](https://github.com/bounswe/2021SpringGroup9/issues/329). 
+    - **Duration**: 20 minutes
+    - **Type of Work**: Documentation
+
+
+</details>
+
+<details> 
+<summary> <b> Week 6 (16.11.2021 - 23.11.2021) </b></summary>
+
+* **Meeting**: Lab 6
+    - **Duration**:  2 hours
+    - **Type of Work**: Presentation
+
+1. **Task**: I have written the Individual Milestone Report. 
+    - **Duration**: 3 hours
+    - **Type of Work**: Documentation
+
+2. **Task**: I have written the last part of the executive summary of the group milestone report. 
+    - **Duration**: 30 minutes
+    - **Type of Work**: Documentation
+
+3. **Task**: I have written the personal effort table for myself in the group report. 
+    - **Duration**: 1 hour
+    - **Type of Work**: Documentation
+
+4. **Task**: I have written the weekly efforts. 
+    - **Duration**: 2 hours
+    - **Type of Work**: Documentation
+
+</details>
+
+<details> 
+<summary> <b> Week 7 (23.11.2021 - 30.11.2021) </b></summary>
+
+</details>
+
+<details> 
+<summary> <b> Week 8 (30.11.2021 - 07.12.2021) </b></summary>
+
+</details>
+
+<details> 
+<summary> <b> Week 9 (07.12.2021 - 14.12.2021) </b></summary>
+
+* **Meeting**: Lab 8
+    - **Duration**:  2 hours
+    - **Type of Work**: Lab Meeting
+
+
+</details>
+
 
 
