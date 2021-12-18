@@ -658,5 +658,5 @@
 
 * **Milestone Presentation**
 
-  Decided on the presentation scenario with Melih Özcan.
+  Decided on the presentation scenario with Melih Özcan: _1 hour_
 </details>
