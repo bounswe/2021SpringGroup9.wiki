@@ -588,6 +588,34 @@
 
 <details>
 <summary> <b>  Week 8 (30.11.2021 - 06.12.2021) </b></summary>
+
+* **Android**
+
+   1. Finished refactoring Android code : _1 hour_
+
+      Related Issues: [Issue 351](https://github.com/bounswe/2021SpringGroup9/issues/351)
+
+      Related Pull Requests: [PR 359](https://github.com/bounswe/2021SpringGroup9/pull/359)  
+   
+   2. Solved bugs in Android CI/CD Pipeline. The changes were directly pushed to android branch because otherwise it was not possible to test the pipeline : _2 hours_
+
+      Related Issues: [Issue 360](https://github.com/bounswe/2021SpringGroup9/issues/360)
+
+      Related Pull Requests:  [PR 359](https://github.com/bounswe/2021SpringGroup9/pull/359): The problem in pipeline was discovered.
+
+   3. Worked on Sign In and Sign Up functionalities of Android app. Two Activities were written. The changes were later connected to the API after the deployment of backend: _4 hours_
+
+      Related Issues: [Issue 361](https://github.com/bounswe/2021SpringGroup9/issues/361)
+
+      Related Pull Requests: [PR 403](https://github.com/bounswe/2021SpringGroup9/pull/403)
+   
+   4. Attended [Android Meeting-2](https://github.com/bounswe/2021SpringGroup9/wiki/Android-Meeting-2-(30.11.2021)), took notes during the meeting and uploaded them after organizing: _2 hours_
+     
+
+* **Meetings**  
+
+    Attended [Lab 7](https://github.com/bounswe/2021SpringGroup9/wiki/Lab-7-Meeting-Report-(30.11.2021)) : _2 hours_
+
 </details>
 
 <details>
