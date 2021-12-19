@@ -388,24 +388,27 @@ We have decided that the project plan was alright, and selected our logo. We als
 <br /> I have written down a scenario script for our Milestone 1 presentation (the frontend part). I carefully added all of the features we have implemented to the script without making them too obvious. We, as the frontend team, then rehearse the script before the actual presentation.
 </details> 
 
-### Milestone 1 2
+### Milestone 2
 
 I have gathered all the things I have done for Milestone 2 under this section. You can see all the information week by week below.
 <br>
 <details> 
 <summary> <b> Week 1 (16.11.2021 - 22.11.2021) </b></summary>
 
-
+### Presentation
+* **Customer Presentation - 3 hours - Presentation**
+<br /> For the milestone 1 presentations we presented our work to the customers. I was sharing my screen for our presentation. I also attended to other groups' presentations and wrote feedback for three of them.
 
 ### Meeting
-* **Weekly Lab - 2 hours - Meeting**
-<br /> 
-
 * **Regular Meeting- 1 hour - Meeting**
-<br /> 
+<br /> We distributed the milestone group report tasks to group members. Meeting note is [here]().
 
 ### Tasks
+* **Milestone 1 Individual Report - 4 hours - Report**
+<br />
 
+* **Milestone 1 Group Report - 2 hours - Report**
+<br />
 </details> 
 
 <details> 
