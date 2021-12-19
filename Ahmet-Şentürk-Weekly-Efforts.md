@@ -508,16 +508,16 @@ We, as the frontend team, then rehearsed the script before the actual presentati
 ### Presentation
 
 * **Customer Presentation - 3 hours - Presentation**
-<br /> This week, we had second customer presentation. I attended and listened multiple groups' presentation and wrote feedback to 3 groups. 
+<br /> For the milestone 2 presentations we presented our work to the customers. I was again sharing my screen for our presentation. I also attended other groups' presentations and wrote feedback for three of them. 
 
 
 ### Tasks
 
-* **Milestone 2 Report - 3 hours - Report**
-<br /> I wrote my milestone report by looking at issues, pull requests and meeting notes.
+* **Milestone 2 Individual Report - 4 hours - Report**
+<br /> I have written down all of the tasks (i.e., management and implementation) during the milestone 2 period, scanning all the issues, pull requests, and weekly efforts.
 
-* **Group Milestone 2 Report - 2 hours - Report**
-<br /> I wrote the project status part and implementation of the core functionality in the backend side. I also added sign up, activation, sign in, post create, post update, comment and like API endpoints. We wrote the report in markdown. I converted it to PDF and uploaded to moodle and GitHub. 
+* **Milestone 2 Group Report - 2 hours - Report**
+<br /> I explained the mapping functionality of the frontend for the milestone 2 group report. We wrote the report in markdown collaboratively.
 
  </details> 
 
