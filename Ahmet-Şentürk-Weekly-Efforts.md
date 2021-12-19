@@ -397,74 +397,129 @@ I have gathered all the things I have done for Milestone 2 under this section. Y
 
 ### Presentation
 * **Customer Presentation - 3 hours - Presentation**
-<br /> For the milestone 1 presentations we presented our work to the customers. I was sharing my screen for our presentation. I also attended to other groups' presentations and wrote feedback for three of them.
+<br /> For the milestone 1 presentations we presented our work to the customers. I was sharing my screen for our presentation. I also attended other groups' presentations and wrote feedback for three of them.
 
 ### Meeting
-* **Regular Meeting- 1 hour - Meeting**
+* **Regular Meeting - 1 hour - Meeting**
 <br /> We distributed the milestone group report tasks to group members. Meeting note is [here]().
+
+* **Frontend Meeting - 1 hour - Meeting**
+<br /> We have divided the initial works for the second milestone. We have especially discussed whether we should use a framework or not. I was assigned to compare two frameworks - Materials UI and React Bootstrap. Meeting note is [here](https://github.com/bounswe/2021SpringGroup9/wiki/Frontend-Meeting-3-(20.11.2021)).
 
 ### Tasks
 * **Milestone 1 Individual Report - 4 hours - Report**
-<br />
+<br /> I have written down all of the tasks (i.e., management and implementation) during the milestone 1 period, scanning all the issues, pull requests, and weekly efforts.
 
 * **Milestone 1 Group Report - 2 hours - Report**
-<br />
+<br /> I wrote the evaluation of the status of deliverables part of the milestone 1 group report and added evaluation for React JS. We wrote the report in markdown collaboratively.
 </details> 
 
 <details> 
 <summary> <b> Week 2 (23.11.2021 - 29.11.2021) </b></summary>
 
+
 ### Meeting
+
 * **Weekly Lab - 2 hours - Meeting**
-<br />
-
-* **Regular Meeting- 30 minutes - Meeting**
-<br />
+<br /> In this lab session we have discussed the location and time concepts again with TAs. Users should be able to enter multiple "geo-locations" and name them. In terms of time, users should also be able to specify the time of their stories flexibly. Meeting notes can be found [here](https://github.com/bounswe/2021SpringGroup9/wiki/Lab-6-Meeting-Report-(23.11.2021)).
 
 
-</details> 
+### Tasks
+
+* **Research: Map API - 5 hours - Research - [Issue #353](https://github.com/bounswe/2021SpringGroup9/issues/353)**
+<br />To implement one of the two crucial KPIs (i.e., location and time) there must be a map interface integrated with our application. There were two famously known APIs that suits our needs, namely Google Maps and Open Street Maps. I have conducted research to find out which one would be easier to use and for which one we could find more insightful resources. I found two resources (i.e., [this](https://dev.to/jessicabetts/how-to-use-google-maps-api-and-react-js-26c2), and [that](https://developers.google.com/maps/documentation/javascript/react-map)) about Google Maps API that can help us throughout the process. I have then shared my findings with my teammates, and we decided to use Google Maps API.
+
+* **Research: Frontend Framework - 3 hours - Research**
+<br />As the frontend team, we did not use any extra framework in the first milestone. We thought we could use one to enhance the application’s styling without excessively coding CSS scripts. I conducted research in which I compared two of the most well-known libraries: Materials-UI and React-Bootstrap. 
+I found out that we could use some of the [components of the React-Bootstrap](https://react-bootstrap.github.io/components/alerts) since they meet our needs (e.g., Badge component for tags). Then I shared my findings with the frontend team.
+
+
+ </details> 
+
+ </details> 
 
 <details> 
 <summary> <b> Week 3 (30.11.2021 - 06.12.2021) </b></summary>
 
+
 ### Meeting
+
 * **Weekly Lab - 2 hours - Meeting**
-<br /> In this lab we have reviewed the feedback notes that our TA handed us through our communicator Melih Aydoğdu. We discussed how can we change/update the issues that are noted in the feedback. These issues were:
-  * Finalize Requirements
-  * Finalize Project Plan
-  * Finalize Class and Sequence Diagrams
-  * Finalize Issue Templates
+<br /> Backend team shared their findings of authentication (i.e., Djoser framework and JWT tokens). I shared the results of my research output of map APIs (Google Maps API vs. Open Street Maps). We have decided that the frontend should send the geolocations to the backend in lat and long format. Users will enter the time in an ordered way in descending order (i.e., first year, then a month, then day, etc.). "If a higher-ordered type of date is omitted the lower ordered ones have to be omitted as well. (I.e only year or year and month or year and month and day or all of them)". Meeting notes can be found [here](https://github.com/bounswe/2021SpringGroup9/wiki/Lab-7-Meeting-Report-(30.11.2021)).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; We allocated the above tasks so that they can be poerformed in groups. Meeting report can be found [here](https://github.com/bounswe/2021SpringGroup9/wiki/Lab-3-Meeting-Report-(26.10.2021)).
-
-* **Weekly Meeting - 1 hour and 30 minutes - Meeting**
-<br /> In this meeting we have discussed the following:
-  * The project plan that I and Melih Aydoğdu prepared. 
-  * The designs for the logo of our project, created by Niyazi Ülke and Zehranaz Canfer.
-  * Sequence diagram changes. and we find inconsistencies in Follow a User and Report User diagrams. We discussed how to fix them. 
-We have decided that the project plan was alright, and selected our logo. We also ran into some inconsistencies in the sequence diagrams and discussed how we can fix them. We then allocated tasks of updating the sequence diagrams. The meeting report can be found [here](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-3-Report-31.10.2021).
 
 ### Tasks
+
+* **Implement Discovery Page - 10 hours - Implementation - [Issue #356](https://github.com/bounswe/2021SpringGroup9/issues/356) - [Issue #379](https://github.com/bounswe/2021SpringGroup9/issues/379)- [PR #384](https://github.com/bounswe/2021SpringGroup9/pull/384)**
+<br /> The discovery page, as I mentioned before in the executive summary was one of our main goals for milestone 2. Since I have previously researched Google Maps API, when we were allocating the tasks within the frontend team, I took this task.
+Before moving on to the implementation phase, I first researched a bit more about Google Maps API libraries for React, and with the help of my teammate Mustafa Emir Çolak we found that “react-google-maps” suits best to our needs. After choosing the exact library, I have learned what is and how to use React Hooks (e.g., useEffect(). , useState()). Because of the wrapped nature of the “react-google-maps”, I needed to learn Hooks and use them, instead of the traditional class structure.
+I have then implemented the baseline of the discovery page with minor layout problems. I have fetched the posts that will be displayed on the discovery page from the backend using this endpoint: /api/post/all/discover
+Finally, using additional sources offered by “react-google-maps” (i.e., InfoBox) I have resolved the layout problems also and successfully implemented the discovery page. 
+**Acknowledgements:** There was a small bug on redirecting using Links on the discovery page. My teammate [Mustafa Emir Çolak](https://github.com/bounswe/2021SpringGroup9/wiki/Mustafa-Emir-%C3%87olak) helped me to resolve this issue. 
+
+
+
+ </details> 
 
 </details> 
 
 <details> 
 <summary> <b> Week 4 (07.12.2021 - 13.12.2021) </b></summary>
 
-### Meeting
-* **Weekly Lab - 2 hours - Meeting**
-<br /> 
 
-* **Weekly Meeting - 1 hour - Meeting**
-<br /> 
+### Meeting
+
+* **Weekly Lab - 2 hours - Meeting**
+<br /> We have discussed whether all subgroups are in line with the project plan or not. The backend team will deploy the backend side as soon as possible so that other frontend and android teams could work on the endpoints easily.
+
 
 ### Tasks
 
+* **Implement User Profile Page - 5 hour - Implementation - [Issue #392](https://github.com/bounswe/2021SpringGroup9/issues/392) - [Issue #449](https://github.com/bounswe/2021SpringGroup9/issues/449) - [PR #418](https://github.com/bounswe/2021SpringGroup9/pull/418) - [PR #450](https://github.com/bounswe/2021SpringGroup9/pull/450)**
+<br /> In the [frontend meeting at 09/12/21](https://github.com/bounswe/2021SpringGroup9/wiki/Frontend-Meeting-4-(09.12.2021)), we have decided on the tentative layout of the user profile page – since we did not previously created a mockup for this page. 
+Implementing the profile page, I made use of the React-Bootstrap framework which I previously conducted research about. Arranging the layouts and gaps between components was much easier using this framework. 
+After that, I have fetched the information of the registered users from the backend using api/post/all/user/userID endpoint. 
 
 
+* **Implementing Like Post Mechanism - 2 hour - Implementation - [Issue #426](https://github.com/bounswe/2021SpringGroup9/issues/426) - [PR #434](https://github.com/bounswe/2021SpringGroup9/pull/434)**
+<br /> After backend team shared the endpoints with us, as the frontend team we needed to integrate these endpoints into our application. For like the endpoint was /api/post/like/postID.
+I successfully implemented this mechanism with the following features:
+  * When a registered user clicks on the like button, she likes the post. When she clicks again, she dislikes that post.
+  * If a registered user previously liked a post when she sees that post later, she can understand that she has already liked it (i.e., the default like button is filled with white – when a registered user clicks on it is filled with black. So, the application checks this state every time before displaying it to users)
+
+
+* **Fixing the Layouf of the Frontend - 1 hour - Fix - [Issue #435](https://github.com/bounswe/2021SpringGroup9/issues/435) - [PR #437](https://github.com/bounswe/2021SpringGroup9/pull/437)**
+<br /> After using the React-Bootstrap library for the profile page, a layout problem occurred due to ambiguity originated from same CSS names. 
+I have fixed those problems and added some styling to the application (i.e., used Badge component from React-Bootstrap for tags, locations, and time)
+
+
+* **Guideline for the Milestone-2 Presentation - 1 hour - Documentation - [Issue #448](https://github.com/bounswe/2021SpringGroup9/issues/448)**
+<br /> I have written down a scenario script for our Milestone 2 presentation. I carefully added all the features we have implemented to the script without making them too obvious. I have also considered the dialogs we have had with TAs in the lab sessions (e.g., attractive scenarios – up-to-date stories, etc.). 
+We, as the frontend team, then rehearsed the script before the actual presentation.
+
+
+ </details> 
 
 </details> 
 
+<details> 
+<summary> <b> Week 5 (14.12.2021 - 20.12.2021) </b></summary>
+
+### Presentation
+
+* **Customer Presentation - 3 hours - Presentation**
+<br /> This week, we had second customer presentation. I attended and listened multiple groups' presentation and wrote feedback to 3 groups. 
+
+
+### Tasks
+
+* **Milestone 2 Report - 3 hours - Report**
+<br /> I wrote my milestone report by looking at issues, pull requests and meeting notes.
+
+* **Group Milestone 2 Report - 2 hours - Report**
+<br /> I wrote the project status part and implementation of the core functionality in the backend side. I also added sign up, activation, sign in, post create, post update, comment and like API endpoints. We wrote the report in markdown. I converted it to PDF and uploaded to moodle and GitHub. 
+
+ </details> 
 
 
 
