@@ -80,7 +80,7 @@
 * [Meeting 6 (18.11.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Meeting-6-(18.11.2021))
 * [Lab 6 (23.11.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Lab-6-Meeting-Report-(23.11.2021))
 * [Lab 7 (30.11.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Lab-7-Meeting-Report-(30.11.2021))
-
+* [Lab 8 (21.12.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Lab-8-Meeting-Report-(21.12.2021))
 
 
 
