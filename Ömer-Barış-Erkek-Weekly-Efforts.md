@@ -465,3 +465,19 @@
     - Time spent: 45 minutes
 - Total time spent: 6 hours and 30 minutes
 </details>
+<details>
+<summary> Week 10 </summary>
+
+- In 14th of December we had our Milestone 2 presentation. I presented some of our group's presentation, listened to presentations of other groups, and wrote feedback for three of these groups.
+    - Type of work: Presentation
+    - Time spent: 3 hours
+- I contributed to the Milestone 2 Group Report
+    - Type of work: Documentation
+    - Time spent: 45 minutes
+    - *Milestone 2 group report is uploaded to Moodle by group communicator*
+- I wrote my own Milestone 2 Personal Report
+    - Type of work: Documentation
+    - Time spent: 3 hours and 30 minutes
+    - _Milestone 2 personal report is uploaded to Moodle_
+- Total time spent: 7 hours and 5 minutes
+</details>
