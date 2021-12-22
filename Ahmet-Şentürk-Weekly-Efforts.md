@@ -520,7 +520,22 @@ We, as the frontend team, then rehearsed the script before the actual presentati
 <br /> I explained the mapping functionality of the frontend for the milestone 2 group report. We wrote the report in markdown collaboratively.
 
  </details> 
+<details> 
+<summary> <b> Week 6 (21.12.2021 - 27.12.2021) </b></summary>
 
+### Meeting
 
+* **Weekly Lab - 2 hours - Meeting**
+<br /> Filter/milestone feedbacks/activity stream - wikidata
+
+* **Frontend Meeting - 1 hour - Meeting**
+<br /> Filter/search layout - draw.io
+
+### Tasks
+
+* **Research and Implement a Test - 3 hours - Implementation/Testing - [Issue #391](https://github.com/bounswe/2021SpringGroup9/issues/391)**
+<br /> I have previously researched React tests and how to implement them. Then following [this](https://reactjs.org/docs/testing-recipes.html#data-fetching) and [this](https://www.robinwieruch.de/react-testing-library/) tutorials I have implemented a test for the profile page component.
+
+ </details> 
 
 
