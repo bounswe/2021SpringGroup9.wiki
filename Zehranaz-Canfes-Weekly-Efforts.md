@@ -296,6 +296,48 @@ Check out my weekly efforts during CmpE 352 [here](https://github.com/bounswe/20
 <details> 
 <summary> <b> Week 10 (14.12.2021 - 21.12.2021) </b></summary>
 
+* **Meeting**: Lab 10
+    - **Duration**:  2 hours
+    - **Type of Work**: Lab Meeting / Presentations
+
+1. **Task**: Write unit tests to follow user. This took a lot of my time since I worked on the authentication part. The user should be logged in in the mock data. So, I needed a code to mock the JWT authentication and receive a token for the mock user. It was hard to implement since there are a few references online and I received a lot of errors. This was because, 'auth/jwt/create' required login data. I made a lot of research to solve this problem. 
+    - **Duration**: 4 hours
+    - **Type of Work**: Implementation
+    - **Issue**: [Write Unit Tests #367](https://github.com/bounswe/2021SpringGroup9/issues/367)
+
+2. **Task**: Write the moving forward part of the Group Milestone report. 
+    - **Duration**: 1 hour
+    - **Type of Work**: Documentation
+    - **Issue**: [Add the moving forward part of the milestone report #476](https://github.com/bounswe/2021SpringGroup9/issues/476)
+
+3. **Task**: Write the API documentation for for user follow, get user, get post by id which can be found [here](https://www.postman.com/collections/a0292eb29080e61f7fdf) and in the Group report.
+    - **Duration**: 1 hour
+    - **Type of Work**: Documentation
+    - **Issue**: [Write the API documentation #477](https://github.com/bounswe/2021SpringGroup9/issues/477)
+
+4. **Task**: Write the individual milestone report. This took a lot of time since it required me to organize each task I completed in a semantic way. I organized the tasks, written the .md code, and exported it to pdf. I then uploaded the report to moodle. 
+    - **Duration**: 3 hours
+    - **Type of Work**: Documentation
+    - **Issue**: [Write the individual milestone report #481](https://github.com/bounswe/2021SpringGroup9/issues/481)
 
 
 </details>
+
+<details> 
+<summary> <b> Week 11 (21.12.2021 - 28.12.2021) </b></summary>
+
+* **Meeting**: Lab 11
+    - **Duration**:  2 hours
+    - **Type of Work**: Lab Meeting
+
+
+* **Meeting**: Backend Meeting
+    - **Duration**:  30 minutes
+    - **Type of Work**: Backend Meeting
+    - **Details**: We discussed what we should do during this week and came up with these tasks: unfollow user, report, notification, filter/search, nearby stories, and activity stream. We split the tasks among each other and set the deadline to 26.12.2021. 
+
+
+
+
+
+</details> 
