@@ -337,7 +337,15 @@ Check out my weekly efforts during CmpE 352 [here](https://github.com/bounswe/20
     - **Details**: We discussed what we should do during this week and came up with these tasks: unfollow user, report, notification, filter/search, nearby stories, and activity stream. We split the tasks among each other and set the deadline to 26.12.2021. 
 
 
+1. **Task**: Implemented the unfollowing functionality. When a user pushes the follow button twice, the followed user will be unfollowed. The follower user should be deleted from the followed user's follower list. Similarly, the followed user should be deleted from the follower user's following list. 
+    - **Duration**: 1 hour
+    - **Type of Work**: Implementation
+    - **Issue**: [Implement Unfollow #484](https://github.com/bounswe/2021SpringGroup9/issues/484)
 
+2. **Task**: Write unit tests for user follow. There were some bugs with authentication. I fixed them and changed the tests accordingly. 
+    - **Duration**: 1 hour
+    - **Type of Work**: Implementation
+    - **Issue**: [Fix the bug in unit tests for following users #487](https://github.com/bounswe/2021SpringGroup9/issues/487)
 
 
 </details> 
