@@ -95,6 +95,7 @@
 * [Frontend Meeting 2 (13.11.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Frontend-Meeting-2-(13.11.2021))
 * [Frontend Meeting 3 (20.11.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Frontend-Meeting-3-(20.11.2021))
 * [Frontend Meeting 4 (09.12.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Frontend-Meeting-4-(09.12.2021))
+* [Frontend Meeting 5 (26.12.2021)](https://github.com/bounswe/2021SpringGroup9/wiki/Frontend-Meeting-5-(26.12.2021))
 
 ### 🔍 Research 
 * [About Git](https://github.com/bounswe/2021SpringGroup9/wiki/Research-on-Git)
