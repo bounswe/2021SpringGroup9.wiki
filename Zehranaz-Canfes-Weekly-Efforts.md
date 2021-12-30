@@ -349,3 +349,31 @@ Check out my weekly efforts during CmpE 352 [here](https://github.com/bounswe/20
 
 
 </details> 
+
+
+
+<details> 
+<summary> <b> Week 12 (28.12.2021 - 04.01.2022) </b></summary>
+
+* **Meeting**: Lab 12
+    - **Duration**:  2 hours
+    - **Type of Work**: Lab Meeting
+
+
+1. **Task**: Implemented the follow request. 
+    - **Duration**: 3 hours
+    - **Type of Work**: Implementation
+    - **Issue**: 
+
+
+2. **Task**: Implemented the accept follow request. 
+    - **Duration**: 3 hours
+    - **Type of Work**: Implementation
+    - **Issue**: 
+
+3. **Task**: Implemented the get user helper function. 
+    - **Duration**: 2 hours
+    - **Type of Work**: Implementation
+    - **Issue**: 
+
+</details> 
