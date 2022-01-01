@@ -390,6 +390,11 @@ Check out my weekly efforts during CmpE 352 [here](https://github.com/bounswe/20
     - **Type of Work**: Implementation
     - **Issue**: 
 
+6. **Task**: Added activity stream to accept/decline follow request, get pending requests, report user/story. 
+    - **Duration**: 30 minutes
+    - **Type of Work**: Implementation
+    - **Issue**: 
+
 
 
 </details> 
