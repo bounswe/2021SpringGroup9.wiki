@@ -395,6 +395,12 @@ Check out my weekly efforts during CmpE 352 [here](https://github.com/bounswe/20
     - **Type of Work**: Implementation
     - **Issue**: 
 
+7. **Task**: Added change account settings functionality and deployed the backend. 
+    - **Duration**: 30 minutes
+    - **Type of Work**: Implementation
+    - **Issue**: 
+
+
 
 
 </details> 
