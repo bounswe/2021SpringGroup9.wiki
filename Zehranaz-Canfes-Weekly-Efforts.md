@@ -359,14 +359,18 @@ Check out my weekly efforts during CmpE 352 [here](https://github.com/bounswe/20
     - **Duration**:  2 hours
     - **Type of Work**: Lab Meeting
 
+* **Meeting**: Backend Meeting
+    - **Duration**:  1 hour 40 minutes
+    - **Type of Work**: Backend Meeting
+    - **Details**: We merged the open pull requests and deployed the backend. We also fixed some errors and make some adjustments. 
 
-1. **Task**: Implemented the follow request. 
+
+1. **Task**: Implemented the follow request. Also, added model and serializer for follow request. 
     - **Duration**: 3 hours
     - **Type of Work**: Implementation
     - **Issue**: 
 
-
-2. **Task**: Implemented the accept follow request. 
+2. **Task**: Implemented the accept/decline follow request. 
     - **Duration**: 3 hours
     - **Type of Work**: Implementation
     - **Issue**: 
@@ -375,5 +379,17 @@ Check out my weekly efforts during CmpE 352 [here](https://github.com/bounswe/20
     - **Duration**: 2 hours
     - **Type of Work**: Implementation
     - **Issue**: 
+
+4. **Task**: Implemented the get follow requests.
+    - **Duration**: 1 hour
+    - **Type of Work**: Implementation
+    - **Issue**: 
+
+5. **Task**: Implemented the report user/story functionality. Also, added model and serializer for report. An email is sent to the admin when a story or user is reported. 
+    - **Duration**: 2 hours
+    - **Type of Work**: Implementation
+    - **Issue**: 
+
+
 
 </details> 
