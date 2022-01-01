@@ -128,7 +128,7 @@ https://github.com/bounswe/2021SpringGroup9/pull/312, https://github.com/bounswe
 
 </details>
 <details>
-<summary> <b> Week 8 (29.11.2021 - 06.11.2021) <\b></summary>
+<summary> <b> Week 8 (29.11.2021 - 06.12.2021) <\b></summary>
 
 - Task: Attended our weekly lab and discord meetings.
     - Duration: ~ 2 hours.
@@ -147,7 +147,7 @@ https://github.com/bounswe/2021SpringGroup9/pull/312, https://github.com/bounswe
 
 </details>
 <details>
-<summary> <b> Week 9 (06.11.2021 - 13.11.2021) <\b></summary>
+<summary> <b> Week 9 (06.12.2021 - 13.12.2021) <\b></summary>
 
 
 - Task: Held a meeting with the frontend team to integrate the frontend with the backend API. In the meeting we merged some of our previous work to the main frontend branch, integrated the sign in/up part. After the meeting I integrated the main and view post pages for another hour and a half.
@@ -159,6 +159,47 @@ https://github.com/bounswe/2021SpringGroup9/pull/312, https://github.com/bounswe
     - Duration: 2.5 hours.
     - Type of Work: Implementation
     - Relevant links: https://github.com/bounswe/2021SpringGroup9/issues/425, https://github.com/bounswe/2021SpringGroup9/pull/428
+
+</details>
+
+<details>
+<summary> <b> Week 10 (13.12.2021 - 20.12.2021) <\b></summary>
+
+
+- Task: Discussed our parts in the scenario with the frontend team and contributed for the presentation of the app on our demo.
+    - Duration: 1 hours
+    - Type of Work: 
+    - Relevant links: 
+
+
+</details>
+
+<details>
+<summary> <b> Week 11 (20.12.2021 - 27.12.2021) <\b></summary>
+
+- Task: Attended our weekly lab and discord meetings.
+    - Duration: ~ 2 hours.
+    - Type of Work: Weekly Meetings
+    - Relevant links: (Respective meeting report links are on the sidebar.)
+
+- Task: Did a meeting with the frontend team members where we discussed how should we implemend the filtering, a page for activity streams and a search bar for searching users.
+    - Duration: 1 hours
+    - Type of Work: 
+    - Relevant links: https://github.com/bounswe/2021SpringGroup9/wiki/Frontend-Meeting-5-(26.12.2021)
+
+</details>
+
+<summary> <b> Week 12 (27.12.2021 - 03.01.2022) <\b></summary>
+
+- Task: Attended our weekly lab and discord meetings.
+    - Duration: ~ 2 hours.
+    - Type of Work: Weekly Meetings
+    - Relevant links: (Respective meeting report links are on the sidebar.)
+
+- Task: Implemented a search bar for searching users.
+    - Duration: 2 hours
+    - Type of Work: Implementation
+    - Relevant links: https://github.com/bounswe/2021SpringGroup9/issues/485, https://github.com/bounswe/2021SpringGroup9/pull/491
 
 </details>
 
