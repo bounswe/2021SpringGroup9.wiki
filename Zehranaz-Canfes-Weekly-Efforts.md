@@ -400,6 +400,12 @@ Check out my weekly efforts during CmpE 352 [here](https://github.com/bounswe/20
     - **Type of Work**: Implementation
     - **Issue**: 
 
+8. **Task**: Fixed the bug in report and follow functionality. Although it worked on my local it failed for the rest of the group. I fixed it and deployed again. 
+    - **Duration**: 5 hours
+    - **Type of Work**: Implementation/Bug fix
+    - **Issue**: 
+
+
 
 
 
