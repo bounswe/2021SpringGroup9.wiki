@@ -405,6 +405,10 @@ Check out my weekly efforts during CmpE 352 [here](https://github.com/bounswe/20
     - **Type of Work**: Implementation/Bug fix
     - **Issue**: 
 
+9. **Task**: Added swagger for API documentation. However, it doesn't include the body and header examples. So, maybe we won't use it. 
+    - **Duration**: 1 hour
+    - **Type of Work**: Implementation
+
 
 
 
