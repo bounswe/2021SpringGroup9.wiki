@@ -430,4 +430,8 @@ Check out my weekly efforts during CmpE 352 [here](https://github.com/bounswe/20
     - **Issue**: [Fix the bug in follow functionality #544](https://github.com/bounswe/2021SpringGroup9/issues/544)
     - **Pull Request**: [#541](https://github.com/bounswe/2021SpringGroup9/pull/541)
 
+12. **Task**: Made a research about Wikidata. 
+    - **Duration**: 1 hour
+    - **Type of Work**: Research
+
 </details> 
