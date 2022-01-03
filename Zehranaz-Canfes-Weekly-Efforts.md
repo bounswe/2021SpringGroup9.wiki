@@ -399,38 +399,34 @@ Check out my weekly efforts during CmpE 352 [here](https://github.com/bounswe/20
     - **Issue**: [#516](https://github.com/bounswe/2021SpringGroup9/issues/516)
     - **Pull Request**: [#514](https://github.com/bounswe/2021SpringGroup9/pull/514)
 
-6. **Task**: Added activity stream line that Mert prepared to accept/decline follow request, get pending requests, report user/story. 
-    - **Duration**: 30 minutes
-    - **Type of Work**: Implementation
-
-7. **Task**: Added change account settings functionality and deployed the backend. Mustafa already had written a similar code. So, I changed only some parts of it. 
+6. **Task**: Added change account settings functionality and deployed the backend. Mustafa already had written a similar code. So, I changed only some parts of it. 
     - **Duration**: 15 minutes
     - **Type of Work**: Implementation
     - **Issue**: [#546](https://github.com/bounswe/2021SpringGroup9/issues/546)
 
-8. **Task**: Fixed the bug in report and follow functionality. Although it worked on my local it failed for the rest of the group. I fixed it and deployed again. 
+7. **Task**: Fixed the bug in report and follow functionality. Although it worked on my local it failed for the rest of the group. I fixed it and deployed again. 
     - **Duration**: 5 hours
     - **Type of Work**: Implementation/Bug fix
     - **Issue**: [Fix the bug in story/user report #531](https://github.com/bounswe/2021SpringGroup9/issues/531)
     - **Pull Request**: [#533](https://github.com/bounswe/2021SpringGroup9/pull/533), [#524](https://github.com/bounswe/2021SpringGroup9/pull/524)
 
-9. **Task**: Added swagger for API documentation. The relevant commits can be found [here](https://github.com/bounswe/2021SpringGroup9/commit/483b03d6734dcab0c56e0500cd92786fdce586a4). However, it doesn't include the body and header examples. So, maybe we won't use it. 
+8. **Task**: Added swagger for API documentation. The relevant commits can be found [here](https://github.com/bounswe/2021SpringGroup9/commit/483b03d6734dcab0c56e0500cd92786fdce586a4). However, it doesn't include the body and header examples. So, maybe we won't use it. 
     - **Duration**: 1 hour
     - **Type of Work**: Implementation
 
-10. **Task**: Implemented unit tests for follow, send follow request, accept/decline request, report user/story, follow yourself. 
+9. **Task**: Implemented unit tests for follow, send follow request, accept/decline request, report user/story, follow yourself. 
     - **Duration**: 2 hours
     - **Type of Work**: Implementation
     - **Issue**: [Implement Unit Tests #538](https://github.com/bounswe/2021SpringGroup9/issues/538)
     - **Pull Request**: [#541](https://github.com/bounswe/2021SpringGroup9/pull/541)
 
-11. **Task**: Fix a bug in the follow functionality. 
+10. **Task**: Fix a bug in the follow functionality. 
     - **Duration**: 2 hours
     - **Type of Work**: Implementation
     - **Issue**: [Fix the bug in follow functionality #544](https://github.com/bounswe/2021SpringGroup9/issues/544)
     - **Pull Request**: [#541](https://github.com/bounswe/2021SpringGroup9/pull/541)
 
-12. **Task**: Made a research about Wikidata. 
+11. **Task**: Made a research about Wikidata. 
     - **Duration**: 1 hour
     - **Type of Work**: Research
 
