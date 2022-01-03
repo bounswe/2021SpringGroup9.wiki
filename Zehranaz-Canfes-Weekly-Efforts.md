@@ -430,4 +430,10 @@ Check out my weekly efforts during CmpE 352 [here](https://github.com/bounswe/20
     - **Duration**: 1 hour
     - **Type of Work**: Research
 
+12. **Task**: Fix the bug that causes the private user profile to return 401. Instead it should return the information except the posts, saved posts, liked posts, and comments. Also, fix the problem with the endpoint: `api/post/all/user/<user_id>` which causes the followed private account's get posts to return 401.  
+    - **Duration**: 1 hour
+    - **Type of Work**: Implementation
+    - **Issue**: [#556](https://github.com/bounswe/2021SpringGroup9/issues/556)
+    - **Commits**: [1](https://github.com/bounswe/2021SpringGroup9/commit/86de77473f094f074f2331917597fb75087347f3), [2](https://github.com/bounswe/2021SpringGroup9/commit/2b56f319bf175f3da4c0b28279851f411aa083b6)
+
 </details> 
