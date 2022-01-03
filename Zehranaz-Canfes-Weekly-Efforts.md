@@ -364,39 +364,47 @@ Check out my weekly efforts during CmpE 352 [here](https://github.com/bounswe/20
     - **Type of Work**: Backend Meeting
     - **Details**: We merged the open pull requests and deployed the backend. We also fixed some errors and make some adjustments. 
 
+* **Meeting**: General Meeting
+    - **Duration**:  45 minutes
+    - **Type of Work**: Meeting
+    - **Details**: We talked about the presentation on Tuesday, decided to remove the database and add new posts to it. 
 
 1. **Task**: Implemented the follow request. Also, added model and serializer for follow request. 
     - **Duration**: 3 hours
     - **Type of Work**: Implementation
-    - **Issue**: 
+    - **Issue**:  [#515](https://github.com/bounswe/2021SpringGroup9/issues/515)
+    - **Pull Request**: [#513](https://github.com/bounswe/2021SpringGroup9/pull/513)
 
 2. **Task**: Implemented the accept/decline follow request. 
     - **Duration**: 3 hours
     - **Type of Work**: Implementation
-    - **Issue**: 
+    - **Issue**: [#515](https://github.com/bounswe/2021SpringGroup9/issues/515)
+    - **Pull Request**: [#513](https://github.com/bounswe/2021SpringGroup9/pull/513)
 
 3. **Task**: Implemented the get user helper function. 
     - **Duration**: 2 hours
     - **Type of Work**: Implementation
-    - **Issue**: 
+    - **Issue**: [#549](https://github.com/bounswe/2021SpringGroup9/issues/549)
+    - **Pull Request**: [#513](https://github.com/bounswe/2021SpringGroup9/pull/513)
 
 4. **Task**: Implemented the get follow requests.
     - **Duration**: 1 hour
     - **Type of Work**: Implementation
-    - **Issue**: 
+    - **Issue**: [#547](https://github.com/bounswe/2021SpringGroup9/issues/547)
+    - **Pull Request**: [#513](https://github.com/bounswe/2021SpringGroup9/pull/513)
 
 5. **Task**: Implemented the report user/story functionality. Also, added model and serializer for report. An email is sent to the admin when a story or user is reported. 
     - **Duration**: 2 hours
     - **Type of Work**: Implementation
-    - **Issue**: 
+    - **Issue**: [#516](https://github.com/bounswe/2021SpringGroup9/issues/516)
+    - **Pull Request**: [#514](https://github.com/bounswe/2021SpringGroup9/pull/514)
 
-6. **Task**: Added activity stream to accept/decline follow request, get pending requests, report user/story. 
+6. **Task**: Added activity stream line that Mert prepared to accept/decline follow request, get pending requests, report user/story. 
     - **Duration**: 30 minutes
     - **Type of Work**: Implementation
-    - **Issue**: 
 
 7. **Task**: Added change account settings functionality and deployed the backend. Mustafa already had written a similar code. So, I changed only some parts of it. 
-    - **Duration**: 30 minutes
+    - **Duration**: 15 minutes
     - **Type of Work**: Implementation
     - **Issue**: [#546](https://github.com/bounswe/2021SpringGroup9/issues/546)
 
