@@ -500,3 +500,34 @@
     - [Meeting Report](https://github.com/bounswe/2021SpringGroup9/wiki/Frontend-Meeting-5-(26.12.2021))
 - Time spent: 5 hours and 25 minutes
 </details>
+<details>
+<summary> Week 12 </summary>
+
+- I attended weekly lab meeting of our group. We discussed the remaining functionalities and how to continue with them.
+    - Type of work: Meeting
+    - Time spent: 1 hour and 50 minutes
+    - [Meeting Report](https://github.com/bounswe/2021SpringGroup9/wiki/Lab-9-Meeting-Report-(28.12.2021))
+- I implemented more tests. I wrote tests for the components that I have wrote earlier. I wrote tests for TimeChooser and TextChooser components.
+    - Type of work: Testing
+    - Time spent: 1 hour and 25 minutes
+    - [frontend-omer-testing branch](https://github.com/bounswe/2021SpringGroup9/tree/frontend-omer-testing),
+        - [Related commit](https://github.com/bounswe/2021SpringGroup9/commit/391438e3b45343de1511fbdc9edeb2b0784c727d)
+    - [Related issue](https://github.com/bounswe/2021SpringGroup9/issues/399)
+- I implemented the ActivityStream component for the frontend. The component display activities of the user, activities of the followed users, and also displays follow requests of the user.
+    - Type of work: Implementation
+    - Time spent: 4 hours and 35 minutes
+    - [frontend-activitystream branch](https://github.com/bounswe/2021SpringGroup9/tree/frontend-activitystream)
+        - [Started implementing the ActivityStream functionality](https://github.com/bounswe/2021SpringGroup9/commit/4d277a9c3f1604d65602860a2b2912ffe8ac1108)
+        - [Fixed a small bug with ActivityStream](https://github.com/bounswe/2021SpringGroup9/commit/4bf8e358be8dbc0c4595835799cdba9c49c2cce7)
+        - [Improved ActivityStream and added  tab support](https://github.com/bounswe/2021SpringGroup9/commit/6234751a5c5df2dfa8ecacb162b7eb76e20012f6)
+        - [Completed implementation of ActivityStream component](https://github.com/bounswe/2021SpringGroup9/commit/9053306eff8073293e4b84e52c88a04c3453ef63)
+        - [Fixed small bugs with the ActivityStream component](https://github.com/bounswe/2021SpringGroup9/commit/00f1c2c5c3839dae51beda351f3769bbe57449b8)
+        - [Added Loading indicator to ActivityStream elements](https://github.com/bounswe/2021SpringGroup9/commit/36ac8b8d27cada100fc12ad0fb85ba9c6586f185)
+    - [Related issue](https://github.com/bounswe/2021SpringGroup9/issues/492)
+- I wrote tests for the ActivityStream component in the [frontend-omer-testing](https://github.com/bounswe/2021SpringGroup9/tree/frontend-omer-testing) branch
+    - Type of work: Testing
+    - Time spent: 25 minutes
+    - [Related commit](https://github.com/bounswe/2021SpringGroup9/commit/92f9d01d7d22c7c38bfd68c72fee14487dc08a5e)
+    - [Related issue](https://github.com/bounswe/2021SpringGroup9/issues/399)
+- Total time spent: 8 hours and 15 minutes
+</details>
