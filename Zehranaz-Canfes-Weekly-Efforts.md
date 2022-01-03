@@ -395,10 +395,10 @@ Check out my weekly efforts during CmpE 352 [here](https://github.com/bounswe/20
     - **Type of Work**: Implementation
     - **Issue**: 
 
-7. **Task**: Added change account settings functionality and deployed the backend. 
+7. **Task**: Added change account settings functionality and deployed the backend. Mustafa already had written a similar code. So, I changed only some parts of it. 
     - **Duration**: 30 minutes
     - **Type of Work**: Implementation
-    - **Issue**: 
+    - **Issue**: [#546](https://github.com/bounswe/2021SpringGroup9/issues/546)
 
 8. **Task**: Fixed the bug in report and follow functionality. Although it worked on my local it failed for the rest of the group. I fixed it and deployed again. 
     - **Duration**: 5 hours
@@ -414,10 +414,12 @@ Check out my weekly efforts during CmpE 352 [here](https://github.com/bounswe/20
     - **Duration**: 2 hours
     - **Type of Work**: Implementation
     - **Issue**: [Implement Unit Tests #538](https://github.com/bounswe/2021SpringGroup9/issues/538)
+    - **Pull Request**: [#541](https://github.com/bounswe/2021SpringGroup9/pull/541)
 
 11. **Task**: Fix a bug in the follow functionality. 
     - **Duration**: 2 hours
     - **Type of Work**: Implementation
     - **Issue**: [Fix the bug in follow functionality #544](https://github.com/bounswe/2021SpringGroup9/issues/544)
+    - **Pull Request**: [#541](https://github.com/bounswe/2021SpringGroup9/pull/541)
 
 </details> 
