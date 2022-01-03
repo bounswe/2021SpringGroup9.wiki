@@ -403,14 +403,21 @@ Check out my weekly efforts during CmpE 352 [here](https://github.com/bounswe/20
 8. **Task**: Fixed the bug in report and follow functionality. Although it worked on my local it failed for the rest of the group. I fixed it and deployed again. 
     - **Duration**: 5 hours
     - **Type of Work**: Implementation/Bug fix
-    - **Issue**: 
+    - **Issue**: [Fix the bug in story/user report #531](https://github.com/bounswe/2021SpringGroup9/issues/531)
+    - **Pull Request**: [#533](https://github.com/bounswe/2021SpringGroup9/pull/533), [#524](https://github.com/bounswe/2021SpringGroup9/pull/524)
 
-9. **Task**: Added swagger for API documentation. However, it doesn't include the body and header examples. So, maybe we won't use it. 
+9. **Task**: Added swagger for API documentation. The relevant commits can be found [here](https://github.com/bounswe/2021SpringGroup9/commit/483b03d6734dcab0c56e0500cd92786fdce586a4). However, it doesn't include the body and header examples. So, maybe we won't use it. 
     - **Duration**: 1 hour
     - **Type of Work**: Implementation
 
+10. **Task**: Implemented unit tests for follow, send follow request, accept/decline request, report user/story, follow yourself. 
+    - **Duration**: 2 hours
+    - **Type of Work**: Implementation
+    - **Issue**: [Implement Unit Tests #538](https://github.com/bounswe/2021SpringGroup9/issues/538)
 
-
-
+11. **Task**: Fix a bug in the follow functionality. 
+    - **Duration**: 2 hours
+    - **Type of Work**: Implementation
+    - **Issue**: [Fix the bug in follow functionality #544](https://github.com/bounswe/2021SpringGroup9/issues/544)
 
 </details> 
