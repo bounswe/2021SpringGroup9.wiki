@@ -481,3 +481,22 @@
     - _Milestone 2 personal report is uploaded to Moodle_
 - Total time spent: 7 hours and 5 minutes
 </details>
+<details>
+<summary> Week 11 </summary>
+
+- I attended the weekly lab meeting of our group. We reviewed Milestone 2 presentations, discussed how to start with the final milestone goals, and discussed how to integrate activity streams and wikidata into our application.
+    - Type of work: Meeting
+    - Time spent: 1 hour and 50 minutes
+    - [Meeting Report](https://github.com/bounswe/2021SpringGroup9/wiki/Lab-8-Meeting-Report-(21.12.2021))
+- I decided to write UI tests for the components that I implemented before. I started with writing tests for authentication related components that I implemented. I wrote tests for Activation, ForgotPassword, ForgotPasswordConfirm, SignIn, and SignUp component.
+    - Type of work: Testing
+    - Time spent: 2 hours and 45 minutes
+    - [frontend-omer-testing branch](https://github.com/bounswe/2021SpringGroup9/tree/frontend-omer-testing)
+        - [Related commit](https://github.com/bounswe/2021SpringGroup9/commit/a1a114d3cc25696dbc14877ab5aec64889051b41)
+    - [Related issue](https://github.com/bounswe/2021SpringGroup9/issues/399)
+- As the frontend team, we arranged a meeting, and split the tasks among us.
+    - Type of work: Meeting
+    - Time spent: 50 minutes
+    - [Meeting Report](https://github.com/bounswe/2021SpringGroup9/wiki/Frontend-Meeting-5-(26.12.2021))
+- Time spent: 5 hours and 25 minutes
+</details>
