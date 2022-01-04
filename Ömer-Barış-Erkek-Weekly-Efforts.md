@@ -529,5 +529,19 @@
     - Time spent: 25 minutes
     - [Related commit](https://github.com/bounswe/2021SpringGroup9/commit/92f9d01d7d22c7c38bfd68c72fee14487dc08a5e)
     - [Related issue](https://github.com/bounswe/2021SpringGroup9/issues/399)
-- Total time spent: 8 hours and 15 minutes
+- I improved ActivityStream component to show all public activities. I implemented my improvement in frontend-activitystream-improvement branch.
+    - Type of work: Implementation
+    - Time spent: 15 minutes
+    - [frontend-activitystream-improvement branch](https://github.com/bounswe/2021SpringGroup9/tree/frontend-activitystream-improvement)
+        - [Relevant commit](https://github.com/bounswe/2021SpringGroup9/commit/9ada8637a20b16c2b4454db84c65e2cdb37229d9)
+    - [Relevant issue](https://github.com/bounswe/2021SpringGroup9/issues/550)
+    - [PR for merging frontend-activitystream-improvement into frontend](https://github.com/bounswe/2021SpringGroup9/pull/551)
+- I added ban checking functionality to the SignIn component so that frontend checks whether the user is banned before finalizing sign in. I implemented my changes in frontend-bancheck branch.
+    - Type of work: Implementation
+    - Time spent: 20 minutes
+    - [frontend-bancheck branch](https://github.com/bounswe/2021SpringGroup9/tree/frontend-bancheck)
+        - [Relevant commit](https://github.com/bounswe/2021SpringGroup9/commit/0967bc0d1853dfe6caacfd0e9514116365b1d212)
+    - [Relevant issue](https://github.com/bounswe/2021SpringGroup9/issues/518)
+    - [PR for merging frontend-bancheck into frontend](https://github.com/bounswe/2021SpringGroup9/pull/521)
+- Total time spent: 8 hours and 50 minutes
 </details>
