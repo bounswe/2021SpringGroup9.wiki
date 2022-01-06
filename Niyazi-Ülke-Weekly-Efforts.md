@@ -729,6 +729,12 @@
       Related Issues: [#564](https://github.com/bounswe/2021SpringGroup9/issues/564), [#580](https://github.com/bounswe/2021SpringGroup9/issues/580)
 
       Related Pull Requests: [PR 534](https://github.com/bounswe/2021SpringGroup9/pull/534), [PR 565](https://github.com/bounswe/2021SpringGroup9/pull/565)
+
+   4. Implemented private profile functionality for the app: _4 hours_
+
+      Related Issues: [#527](https://github.com/bounswe/2021SpringGroup9/issues/527), [#558](https://github.com/bounswe/2021SpringGroup9/issues/558), [#564](https://github.com/bounswe/2021SpringGroup9/issues/564)
+
+      Related Pull Requests: [PR 537](https://github.com/bounswe/2021SpringGroup9/pull/537), [PR 559](https://github.com/bounswe/2021SpringGroup9/pull/559), [PR 566](https://github.com/bounswe/2021SpringGroup9/pull/566), [PR 569](https://github.com/bounswe/2021SpringGroup9/pull/569)
 </details>
 
 
