@@ -263,7 +263,7 @@ Details can be found here: [Meeting 4](https://github.com/bounswe/2021SpringGrou
 <summary>CmpE451 Personal efforts</summary>
 
 <details>
-<summary>1st week</summary>
+<summary>1st week (12.10.2021 - 19.10.2021)</summary>
 
 *  Attended the first lab for CmpE451.
 
@@ -285,7 +285,7 @@ Details can be found here: [Meeting 4](https://github.com/bounswe/2021SpringGrou
 </details>
 
 <details>
-<summary>2nd week</summary>
+<summary>2nd week (19.10.2021 - 26.10.2021)</summary>
 
 *  Attended weekly lab. Discussed about project plan. Reviewed the requirements.
    * Type of work: Meeting
@@ -299,7 +299,7 @@ Details can be found here: [Meeting 4](https://github.com/bounswe/2021SpringGrou
 </details>
 
 <details>
-<summary>3rd week</summary>
+<summary>3rd week (26.10.2021 - 02.11.2021)</summary>
 
 * Attended weekly lab. We were given a feedback on our requirements etc. We discussed about them with the TA.
    * Type of work: Meeting
@@ -313,7 +313,7 @@ Details can be found here: [Meeting 4](https://github.com/bounswe/2021SpringGrou
 </details>
 
 <details>
-<summary>4th week</summary>
+<summary>4th week (02.11.2021 - 09.11.2021)</summary>
 
 * Attended weekly lab. Decided on folder structure. Discussed how to start implementing.
    * Type of work: Meeting
@@ -344,7 +344,7 @@ Details can be found here: [Meeting 4](https://github.com/bounswe/2021SpringGrou
 </details>
 
 <details>
-<summary>5th week</summary>
+<summary>5th week (09.11.2021 - 16.11.2021)</summary>
 
 * Attended weekly lab.
    * Type of work: Meeting
@@ -370,7 +370,7 @@ Details can be found here: [Meeting 4](https://github.com/bounswe/2021SpringGrou
 </details>
 
 <details>
-<summary>6th week</summary>
+<summary>6th week (16.11.2021 - 23.11.2021)</summary>
 
 * Attended customer meeting and wrote about other teams' presentations.
    * Type of work: Presentation
@@ -391,12 +391,25 @@ Details can be found here: [Meeting 4](https://github.com/bounswe/2021SpringGrou
 </details>
 
 <details>
-<summary>7th week</summary>
+<summary>7th week (23.11.2021 - 30.11.2021)</summary>
 
 * Attended weekly lab.
    * Type of work: Meeting
    * Duration: 2 hours
    * [Meeting](https://github.com/bounswe/2021SpringGroup9/wiki/Lab-6-Meeting-Report-(23.11.2021))
+
+* Wrote weekly efforts.
+   * [Here](https://github.com/bounswe/2021SpringGroup9/wiki/Mert-Alkan-Weekly-Efforts)
+   * Duration: 2 hours
+</details>
+
+<details>
+<summary>8th week (30.11.2021-07.12.2021)</summary>
+
+* Attended weekly lab.
+   * Type of work: Meeting
+   * Duration: 2 hours 5 minutes
+   * [Meeting](https://github.com/bounswe/2021SpringGroup9/wiki/Lab-7-Meeting-Report-(30.11.2021))
 
 * I implemented;
    * Getting posts of a specific user. [Issue](https://github.com/bounswe/2021SpringGroup9/issues/380)
@@ -404,9 +417,118 @@ Details can be found here: [Meeting 4](https://github.com/bounswe/2021SpringGrou
    * Main page posts. [Issue](https://github.com/bounswe/2021SpringGroup9/issues/382)
    * Duration: 3 hours 30 minutes
 
-* Wrote weekly efforts.
-   * [Here](https://github.com/bounswe/2021SpringGroup9/wiki/Mert-Alkan-Weekly-Efforts)
+* Learned usage of Djoser.
+   * Learned about the functionalities and restrictions of Djoser.
+   * Duration:1 hour
+
+</details>
+
+<details>
+<summary>9th week (07.12.2021-14.12.2021)</summary>
+
+* Attended weekly lab.
+   * Type of work: Meeting
    * Duration: 2 hours
+
+* Used a method written by Melih to be consistent.
+   * [PR](https://github.com/bounswe/2021SpringGroup9/pull/393)
+   * Duration: 15 minutes
+
+* Fixed a bug where user was not being returned correctly. Also follow check is added.
+   * [PR](https://github.com/bounswe/2021SpringGroup9/pull/411)
+   * Duration: 30 minutes
+
+* Fixed a bug where users posts were not updated.
+   * [PR](https://github.com/bounswe/2021SpringGroup9/pull/417)
+   * Duration: 30 minutes
+
+* Fixed a bug on main page posts.
+   * [PR](https://github.com/bounswe/2021SpringGroup9/pull/436)
+   * Duration: 30 minutes
+
+* Revised user profile picture logic. Created new fields and endpoints.
+   * [PR](https://github.com/bounswe/2021SpringGroup9/pull/438)
+   * Duration: 1 hour 30 minutes
+
+</details>
+
+<details>
+<summary>10th week (14.12.2021-21.12.2021)</summary>
+
+* Attended customer meeting and wrote about other teams' presentations.
+   * Type of work: Presentation
+   * Duration: 3 hours
+
+* Writing Individual Milestone Report 2
+   * It is uploaded to Moodle.
+   * Duration: 3 hours
+
+* Writing Group Milestone Report 2 - Executive Summary Part
+   * It is uploaded to Moodle.
+   * Duration: 30 minutes
+
+* Writing Group Milestone Report 2 - Personal Effort Part
+   * It is uploaded to Moodle.
+   * Duration: 1 hour 30 minutes
+
+* Writing Group Milestone Report 2 - API Documentation
+   * It is uploaded to Moodle.
+   * Duration: 30 minutes
+
+</details>
+
+<details>
+<summary>11th week (21.12.2021-28.12.2021)</summary>
+
+* Attended weekly lab.
+   * Type of work: Meeting
+   * Duration: 2 hours
+   * [Meeting](https://github.com/bounswe/2021SpringGroup9/wiki/Lab-9-Meeting-Report-(28.12.2021))
+
+* Attended backend meeting.
+   * Type of work: Meeting
+   * Duration: 30 minutes
+   * Discussed the functions to be implemented for backend.
+
+</details>
+
+<details>
+<summary>12th week (28.12.2021-04.01.2022)</summary>
+
+* Attended weekly lab.
+   * Type of work: Meeting
+   * Duration: 2 hours
+
+* Wrote tests for the functionalities that I implemented for post.
+   * (Followed users' posts, discover page posts, specific user's posts)
+   * [PR](https://github.com/bounswe/2021SpringGroup9/issues/505)
+   * Duration: 2 hours
+
+* Implemented and created activity stream.
+   * Created activity stream model.
+   * Implemented endpoints. (All users' activities, followed users' activities, own activities)
+   * [PR 1](https://github.com/bounswe/2021SpringGroup9/pull/506)
+   * [PR 2](https://github.com/bounswe/2021SpringGroup9/pull/548)
+   * [PR 3](https://github.com/bounswe/2021SpringGroup9/pull/520)
+   * [Bugfix PR 1](https://github.com/bounswe/2021SpringGroup9/pull/519)
+   * [Bugfix PR 2](https://github.com/bounswe/2021SpringGroup9/pull/571)
+   * Duration: 3 hours
+
+* Wrote tests for the functionalities that I implemented for activity stream.
+   * Activity stream endpoints are tested.
+   * [PR](https://github.com/bounswe/2021SpringGroup9/pull/552)
+   * Duration: 1 hour
+
+</details>
+
+<details>
+<summary>13th week (04.01.2022-11.01.2022)</summary>
+
+* Attended customer meeting.
+   * Type of work: Presentation
+   * Duration: 30 minutes
+
+
 </details>
 
 </details>
