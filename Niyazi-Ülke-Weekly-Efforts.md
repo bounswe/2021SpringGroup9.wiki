@@ -619,7 +619,7 @@
 </details>
 
 <details>
-<summary> <b>  Week 9 (07.11.2021 - 14.12.2021) </b></summary>
+<summary> <b>  Week 9 (07.11.2021 - 13.12.2021) </b></summary>
 
 * **Android Development** 
 
@@ -661,4 +661,26 @@
 * **Milestone Presentation**
 
   Decided on the presentation scenario with Melih Özcan: _1 hour_
+</details>
+
+<details>
+<summary> <b>  Week 10 (14.12.2021 - 20.12.2021) </b></summary>
+
+   
+* **Milestone Presentation**
+    1. Joined the milestone presentation and wrote reviews for 3 different groups: _3 hours_
+
+* **Group Milestone Report**
+
+    1. Wrote my personal efforts to Group Milestone Report 2: _30 minutes_
+    2. Wrote summary part of "Satisfaction of Requirements" in Group Milestone Report 2: _1 hour_
+    3. I explained mapping functionality in Android application in Group Milestone Report 2: _1 hour_
+
+    Related Issues: [#468](https://github.com/bounswe/2021SpringGroup9/issues/468),[#469](https://github.com/bounswe/2021SpringGroup9/issues/469),[#470](https://github.com/bounswe/2021SpringGroup9/issues/470)
+
+* **Personal Milestone Report**
+
+   1. Wrote my personal milestone report for Milestone 2: _3 hours_
+
+
 </details>
