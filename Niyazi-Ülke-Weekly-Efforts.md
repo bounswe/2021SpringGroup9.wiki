@@ -696,3 +696,18 @@
    1. Researched on search bar functionality in Android. Check [the documentation](https://developer.android.com/guide/topics/search/search-dialog): _2 hours_
 </details>
 
+<details>
+<summary> <b>  Week 11 (28.12.2021 - 04.01.2022) </b></summary>
+
+* **Meetings**
+
+   1. I attended [Lab 9 Meeting](https://github.com/bounswe/2021SpringGroup9/wiki/Lab-9-Meeting-Report-(28.12.2021)): _2 hours_
+
+* **Milestone Presentation**
+
+   1. I worked on Android presentation scenario with Melih Özcan: _2 hours_
+
+
+</details>
+
+
