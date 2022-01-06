@@ -716,13 +716,19 @@
 
        Related Issues: [#489](https://github.com/bounswe/2021SpringGroup9/issues/489)
 
-       Related Pull Requests: [PR 522](https://github.com/bounswe/2021SpringGroup9/pull/522)
+       Related Pull Requests: [PR 522](https://github.com/bounswe/2021SpringGroup9/pull/522) 
 
    2. Implemented connection with unfollow with the API: _30 minutes_
 
       Related Issues: [#488](https://github.com/bounswe/2021SpringGroup9/issues/488)
 
       Related Pull Requests: [PR 495](https://github.com/bounswe/2021SpringGroup9/pull/495)
+
+   3. Implemented report functionality for the app: _1 hour_
+
+      Related Issues: [#564](https://github.com/bounswe/2021SpringGroup9/issues/564), [#580](https://github.com/bounswe/2021SpringGroup9/issues/580)
+
+      Related Pull Requests: [PR 534](https://github.com/bounswe/2021SpringGroup9/pull/534), [PR 565](https://github.com/bounswe/2021SpringGroup9/pull/565)
 </details>
 
 
