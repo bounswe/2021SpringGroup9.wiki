@@ -735,10 +735,13 @@
       Related Issues: [#527](https://github.com/bounswe/2021SpringGroup9/issues/527), [#558](https://github.com/bounswe/2021SpringGroup9/issues/558), [#564](https://github.com/bounswe/2021SpringGroup9/issues/564)
 
       Related Pull Requests: [PR 537](https://github.com/bounswe/2021SpringGroup9/pull/537), [PR 559](https://github.com/bounswe/2021SpringGroup9/pull/559), [PR 566](https://github.com/bounswe/2021SpringGroup9/pull/566), [PR 569](https://github.com/bounswe/2021SpringGroup9/pull/569)
-</details>
 
   5. Wrote tests for HourMinuteHandler class that was implemented before Milestone 2: _30 minutes_
 
      Related Issues: [#582](https://github.com/bounswe/2021SpringGroup9/issues/582)
 
      Related Pull Requests: [PR 563](https://github.com/bounswe/2021SpringGroup9/pull/563)
+
+
+</details>
+
