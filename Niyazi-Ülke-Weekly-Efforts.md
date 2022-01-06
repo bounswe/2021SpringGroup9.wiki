@@ -682,5 +682,17 @@
 
    1. Wrote my personal milestone report for Milestone 2: _3 hours_
 
-
 </details>
+
+<details>
+<summary> <b>  Week 11 (21.12.2021 - 27.12.2021) </b></summary>
+
+* **Meetings**
+
+   I attended [Lab 8](https://github.com/bounswe/2021SpringGroup9/wiki/Lab-8-Meeting-Report-(21.12.2021)): _2 hours_
+
+* **Android**
+
+   1. Researched on search bar functionality in Android. Check [the documentation](https://developer.android.com/guide/topics/search/search-dialog): _2 hours_
+</details>
+
