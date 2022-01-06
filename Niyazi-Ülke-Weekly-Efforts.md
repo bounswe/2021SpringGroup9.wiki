@@ -697,7 +697,7 @@
 </details>
 
 <details>
-<summary> <b>  Week 11 (28.12.2021 - 04.01.2022) </b></summary>
+<summary> <b>  Week 12 (28.12.2021 - 04.01.2022) </b></summary>
 
 * **Meetings**
 
@@ -706,8 +706,23 @@
 * **Milestone Presentation**
 
    1. I worked on Android presentation scenario with Melih Özcan: _2 hours_
+   2. I created 2 posts in Postory for the customer demo: _1 hour_
 
+   Related Issues: [#586](https://github.com/bounswe/2021SpringGroup9/issues/586)
 
+* **Android**
+  
+   1. Implemented user search functionality for Android: _3 hours_
+
+       Related Issues: [#489](https://github.com/bounswe/2021SpringGroup9/issues/489)
+
+       Related Pull Requests: [PR 522](https://github.com/bounswe/2021SpringGroup9/pull/522)
+
+   2. Implemented connection with unfollow with the API: _30 minutes_
+
+      Related Issues: [#488](https://github.com/bounswe/2021SpringGroup9/issues/488)
+
+      Related Pull Requests: [PR 495](https://github.com/bounswe/2021SpringGroup9/pull/495)
 </details>
 
 
