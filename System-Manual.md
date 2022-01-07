@@ -33,7 +33,7 @@ More information on how to run locally and deploy the app can be found in [backe
 1. Clone the repo if not cloned already\
 `git clone https://github.com/bounswe/2021SpringGroup9`
 2. `cd postory/frontend`
-3. Copy the provided .env file of the frontend to the same directory (postory/frontend)
+3. Copy the provided .env file of the frontend to the frontend directory (2021SpringGroup9/postory/frontend)
 4. `docker-compose build`
 5. `docker-compose up -d`
 
