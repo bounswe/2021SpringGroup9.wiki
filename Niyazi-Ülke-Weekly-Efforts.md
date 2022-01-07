@@ -749,7 +749,11 @@
      Related Pull Requests: [#576](https://github.com/bounswe/2021SpringGroup9/pull/573)
 
 
+  7. I established the connections between Activity Streams Page and other pages via the toolbar: _20 minutes_
 
+     Related Issues: [#561](https://github.com/bounswe/2021SpringGroup9/issues/561)
+
+     Related Pull Requests: [PR 562](https://github.com/bounswe/2021SpringGroup9/pull/562)
 
 </details>
 
