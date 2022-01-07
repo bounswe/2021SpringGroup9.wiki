@@ -566,7 +566,11 @@ I have gathered all the things I have done for the final milestone under this se
 <br /> We have decided to use wiki data for the tags in our application. When users filter the posts using a tag, they can also add wiki data (i.e., related tags) to their search. They can see these related tags by clicking on a tag that they have added. So, I have added a checkbox that users will click on when they want to expand their search, and on click pop-up that displayed the related wiki data of a tag. 
 
 * **Write Tests For Filtering Functionality/ Profile Page - 2 hours - Implementation/Testing - [Issue #540](https://github.com/bounswe/2021SpringGroup9/issues/540) - [PR #539](https://github.com/bounswe/2021SpringGroup9/pull/539) - [PR #545](https://github.com/bounswe/2021SpringGroup9/pull/545)**
-<br /> After I have completed all my implementation-related works, I have decided to add more tests to increase the reliability of our application. I have written tests for filtering functionality (i.e., render test that checks whether components rendered correctly and an on click that simulates user click on clear filters button) and profile page (i.e., )
+<br /> After I have completed all my implementation-related works, I have decided to add more tests to increase the reliability of our application. I have written tests for filtering functionality (i.e., render test that checks whether components rendered correctly and an on click that simulates user click on clear filters button) and profile page (i.e., render test that checks whether components rendered correctly and an on click test that simulates user click on follow button).
+
+* **Guideline for the Final Presentation - 1 hour - Documentation - [Issue #536](https://github.com/bounswe/2021SpringGroup9/issues/536)**
+<br /> I have written down a scenario script for our final presentation. I carefully added all the features we have implemented (i.e., filtering functionality, follow request, activity streams, and wiki data) to the script without making them too obvious. I have also considered the dialogs we have had with TAs in the lab sessions (e.g., attractive scenarios – up-to-date stories, etc.). 
+We, as the frontend team, then rehearsed the script before the actual presentation.
 
  </details> 
 <details> 
