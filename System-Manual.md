@@ -16,4 +16,5 @@
 
 After running these commands, the backend will be available at: http://localhost:8000/. 
 
+More information on how to run locally and deploy the app can be found in [backend/README.md](https://github.com/bounswe/2021SpringGroup9/blob/master/postory/backend/README.md).
 
