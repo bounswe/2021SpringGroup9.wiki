@@ -6,7 +6,7 @@
 * docker-compose _(available [here](https://docs.docker.com/compose/install/)_)
 * git _(available [here](https://git-scm.com/downloads)_)
 
-## Steps to Build and Run Using docker-compose
+## Steps to Build and Run
 * Run the following on the command line:
 
 1. `git clone https://github.com/bounswe/2021SpringGroup9`
@@ -15,7 +15,5 @@
 4. `docker-compose up -d`
 
 After running these commands, the backend will be available at: http://localhost:8000/. 
-
-## Steps to Run Backend without docker-compose
 
 
