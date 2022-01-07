@@ -189,7 +189,7 @@ https://github.com/bounswe/2021SpringGroup9/pull/312, https://github.com/bounswe
 
 </details>
 <details>
-<summary> <b> Week 13 (27.12.2021 - 04.01.2022) <\b></summary>
+<summary> <b> Week 12 (27.12.2021 - 04.01.2022) <\b></summary>
 
 - Task: Attended our weekly lab and discord meetings.
     - Duration: ~2 hours
