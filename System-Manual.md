@@ -38,3 +38,4 @@ More information on how to run locally and deploy the app can be found in [backe
 5. `docker-compose up -d`
 
 After running these commands, the frontend will be available at: http://localhost:3000/. 
+You can also access the readme file at https://github.com/bounswe/2021SpringGroup9/tree/master/postory/frontend.
