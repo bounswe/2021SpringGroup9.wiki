@@ -437,3 +437,22 @@ Check out my weekly efforts during CmpE 352 [here](https://github.com/bounswe/20
     - **Commits**: [1](https://github.com/bounswe/2021SpringGroup9/commit/86de77473f094f074f2331917597fb75087347f3), [2](https://github.com/bounswe/2021SpringGroup9/commit/2b56f319bf175f3da4c0b28279851f411aa083b6)
 
 </details> 
+<details>
+
+<summary> <b> Week 12 (28.12.2021 - 04.01.2022) </b></summary>
+
+* **Meeting**: General Meeting
+    - **Duration**:  45 minutes
+    - **Type of Work**: Meeting
+    - **Details**: We talked about the final milestone. 
+
+1. **Task**: Write API documentation. I implemented and used Swagger for this. 
+    - **Duration**: 4 hours
+    - **Type of Work**: Implementation/Documentation
+
+2. **Task**: Write System Manual installation and run with the requirements. 
+    - **Duration**: 30 minutes
+    - **Type of Work**: Documentation
+
+
+</details>
