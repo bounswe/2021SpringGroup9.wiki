@@ -520,8 +520,45 @@ We, as the frontend team, then rehearsed the script before the actual presentati
 <br /> I explained the mapping functionality of the frontend for the milestone 2 group report. We wrote the report in markdown collaboratively.
 
  </details> 
+
+### Final
+
+I have gathered all the things I have done for the final milestone under this section. You can see all the information week by week below.
+<br>
 <details> 
-<summary> <b> Week 6 (21.12.2021 - 27.12.2021) </b></summary>
+<summary> <b> Week 1 (21.12.2021 - 27.12.2021) </b></summary>
+
+### Meeting
+
+* **Weekly Lab - 2 hours - Meeting**
+<br /> In this lab we got feedbacks for the Milestone 2 presentation from our TA. We have discussed our performance, and what could be done until the final presentation to meet our customer's needs. Further, we have talked about activity streams, wiki data and how can we integrate those concepts into our application. We have also talked about one specific feedback from Milestone 2 presentation, displaying resulting posts from filter operation in a timeline. Meeting notes can be seen [here](https://github.com/bounswe/2021SpringGroup9/wiki/Lab-8-Meeting-Report-(21.12.2021)).
+
+* **Frontend Meeting - 1 hour - Meeting**
+<br /> We gathered as the frontend team to allocate tasks for the final period. I was sharing my screen and we have designed the tentative version of the filter page that needs to be implemented in this period. We have also talked about activity streams and wiki data. We discussed how can we present those functionalities to our users smoothly. Meeting notes can be seen [here](https://github.com/bounswe/2021SpringGroup9/wiki/Frontend-Meeting-5-(26.12.2021)).
+
+### Tasks
+
+* **Research and Implement a Test - 3 hours - Implementation/Testing - [Issue #391](https://github.com/bounswe/2021SpringGroup9/issues/391)**
+<br /> I have previously researched React tests and how to implement them. Then following [this](https://reactjs.org/docs/testing-recipes.html#data-fetching) and [this](https://www.robinwieruch.de/react-testing-library/) tutorials I have implemented a test for the profile page component.
+
+ </details> 
+<details> 
+<summary> <b> Week 2 (28.12.2021 - 03.01.2022) </b></summary>
+
+### Meeting
+
+* **Weekly Lab - 2 hours - Meeting**
+<br /> In this meeting, we have finalized how the activity stream and wiki data integration will be. We have decided that there should be a page dedicated to activity streams and wiki data should be used for tags (i.e., when users filter posts that have a tag, they will also be able to broaden their search with that tag's wiki data)
+
+
+### Tasks
+
+* **Research and Implement a Test - 3 hours - Implementation/Testing - [Issue #391](https://github.com/bounswe/2021SpringGroup9/issues/391)**
+<br /> I have previously researched React tests and how to implement them. Then following [this](https://reactjs.org/docs/testing-recipes.html#data-fetching) and [this](https://www.robinwieruch.de/react-testing-library/) tutorials I have implemented a test for the profile page component.
+
+ </details> 
+<details> 
+<summary> <b> Week 3 (04.01.2022 - 10.01.2022) </b></summary>
 
 ### Meeting
 
@@ -537,5 +574,4 @@ We, as the frontend team, then rehearsed the script before the actual presentati
 <br /> I have previously researched React tests and how to implement them. Then following [this](https://reactjs.org/docs/testing-recipes.html#data-fetching) and [this](https://www.robinwieruch.de/react-testing-library/) tutorials I have implemented a test for the profile page component.
 
  </details> 
-
 
