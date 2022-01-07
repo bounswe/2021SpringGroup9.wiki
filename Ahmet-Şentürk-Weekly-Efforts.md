@@ -538,7 +538,7 @@ I have gathered all the things I have done for the final milestone under this se
 
 ### Tasks
 
-* **Research and Implement a Test - 3 hours - Implementation/Testing - [Issue #391](https://github.com/bounswe/2021SpringGroup9/issues/391)**
+* **Research and Implement a Test - 3 hours - Implementation/Testing - [Issue #391](https://github.com/bounswe/2021SpringGroup9/issues/391) - [PR #539](https://github.com/bounswe/2021SpringGroup9/pull/539)**
 <br /> I have previously researched React tests and how to implement them. Then following [this](https://reactjs.org/docs/testing-recipes.html#data-fetching) and [this](https://www.robinwieruch.de/react-testing-library/) tutorials I have implemented a test for the profile page component.
 
  </details> 
@@ -565,7 +565,7 @@ I have gathered all the things I have done for the final milestone under this se
 * **Implement Wiki Data Functionalities - 2 hours - Implementation - [Issue #508](https://github.com/bounswe/2021SpringGroup9/issues/508) - [PR #523](https://github.com/bounswe/2021SpringGroup9/pull/523)**
 <br /> We have decided to use wiki data for the tags in our application. When users filter the posts using a tag, they can also add wiki data (i.e., related tags) to their search. They can see these related tags by clicking on a tag that they have added. So, I have added a checkbox that users will click on when they want to expand their search, and on click pop-up that displayed the related wiki data of a tag. 
 
-* **Write Tests For Filtering Functionality/ Profile Page - 2 hours - Implementation/Testing - [Issue #540](https://github.com/bounswe/2021SpringGroup9/issues/540) - [PR #539](https://github.com/bounswe/2021SpringGroup9/pull/539) - [PR #545](https://github.com/bounswe/2021SpringGroup9/pull/545)**
+* **Write Tests For Filtering Functionality/ Profile Page - 2 hours - Implementation/Testing - [Issue #540](https://github.com/bounswe/2021SpringGroup9/issues/540)  - [PR #545](https://github.com/bounswe/2021SpringGroup9/pull/545)**
 <br /> After I have completed all my implementation-related works, I have decided to add more tests to increase the reliability of our application. I have written tests for filtering functionality (i.e., render test that checks whether components rendered correctly and an on click that simulates user click on clear filters button) and profile page (i.e., render test that checks whether components rendered correctly and an on click test that simulates user click on follow button).
 
 * **Guideline for the Final Presentation - 1 hour - Documentation - [Issue #536](https://github.com/bounswe/2021SpringGroup9/issues/536)**
