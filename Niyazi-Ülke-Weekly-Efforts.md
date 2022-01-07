@@ -742,6 +742,14 @@
 
      Related Pull Requests: [PR 563](https://github.com/bounswe/2021SpringGroup9/pull/563)
 
+  6. I wrote an Activity that allows accepting or rejecting the received follow requests for private users: _2 hours_
+
+     Related Issues: [#576](https://github.com/bounswe/2021SpringGroup9/issues/576)
+
+     Related Pull Requests: [#576](https://github.com/bounswe/2021SpringGroup9/pull/573)
+
+
+
 
 </details>
 
