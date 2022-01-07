@@ -548,7 +548,7 @@ I have gathered all the things I have done for the final milestone under this se
 ### Meeting
 
 * **Weekly Lab - 2 hours - Meeting**
-<br /> In this meeting, we have finalized how the activity stream and wiki data integration will be. We have decided that there should be a page dedicated to activity streams and wiki data should be used for tags (i.e., when users filter posts that have a tag, they will also be able to broaden their search with that tag's wiki data).
+<br /> In this meeting, we have finalized how the activity stream and wiki data integration will be. We have decided that there should be a page dedicated to activity streams and wiki data should be used for tags (i.e., when users filter posts that have a tag, they will also be able to broaden their search with that tag's wiki data). Meeting notes that I have taken and uploaded to the wiki can be found [here](https://github.com/bounswe/2021SpringGroup9/wiki/Lab-9-Meeting-Report-(28.12.2021)).
 
 
 ### Tasks
