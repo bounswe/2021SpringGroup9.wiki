@@ -188,18 +188,44 @@ https://github.com/bounswe/2021SpringGroup9/pull/312, https://github.com/bounswe
     - Relevant links: https://github.com/bounswe/2021SpringGroup9/wiki/Frontend-Meeting-5-(26.12.2021)
 
 </details>
-
-<summary> <b> Week 12 (27.12.2021 - 03.01.2022) <\b></summary>
+<details>
+<summary> <b> Week 13 (27.12.2021 - 04.01.2022) <\b></summary>
 
 - Task: Attended our weekly lab and discord meetings.
-    - Duration: ~ 2 hours.
+    - Duration: ~2 hours
     - Type of Work: Weekly Meetings
     - Relevant links: (Respective meeting report links are on the sidebar.)
 
-- Task: Implemented a search bar for searching users.
-    - Duration: 2 hours
+- Task: Implemented a search bar for searching users on the navigation bar and its tests.
+    - Duration: 2 hours(custom css took some time)
     - Type of Work: Implementation
     - Relevant links: https://github.com/bounswe/2021SpringGroup9/issues/485, https://github.com/bounswe/2021SpringGroup9/pull/491
+
+- Task: Implemented a navbar Menu on the navigation bar for easier access to app's links. 
+    - Duration: 1 hours
+    - Type of Work: Implementation
+    - Relevant links: https://github.com/bounswe/2021SpringGroup9/issues/501, https://github.com/bounswe/2021SpringGroup9/pull/525
+
+- Task: Implemented unfollowing a user using their profile page.
+    - Duration: 1 hours
+    - Type of Work: Implementation
+    - Relevant links: https://github.com/bounswe/2021SpringGroup9/issues/494, https://github.com/bounswe/2021SpringGroup9/pull/497
+
+- Task: Implement changing the user's account as private in profile page and its backend integration.
+    - Duration: 2 hours
+    - Type of Work: Implementation
+    - Relevant links: https://github.com/bounswe/2021SpringGroup9/issues/507, https://github.com/bounswe/2021SpringGroup9/pull/526
+
+- Task: Added tests for create/view post pages and their components.
+    - Duration: 2 hours
+    - Type of Work: Implementation
+    - Relevant links: https://github.com/bounswe/2021SpringGroup9/pull/543, https://github.com/bounswe/2021SpringGroup9/pull/567
+
+- Task: Various bugfixes for the create post page. Post preview component introduced many bugs.
+    - Duration: 2 hours
+    - Type of Work: Implementation
+    - Relevant links: https://github.com/bounswe/2021SpringGroup9/pull/553,https://github.com/bounswe/2021SpringGroup9/pull/567
+
 
 </details>
 
