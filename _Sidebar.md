@@ -19,6 +19,8 @@
 
 ### 📈  Effort Tracking 
 * [Weekly Efforts](https://github.com/bounswe/2021SpringGroup9/wiki/Weekly-Efforts)
+### Postory
+   * [API Documentation](https://github.com/bounswe/2021SpringGroup9/blob/master/postory/backend/API_Documentation.pdf)
 ### Practice App
    * [API Documentation](https://github.com/bounswe/2021SpringGroup9/wiki/Practice-App---API-Documentation)
 ### 📆 Project Plans & Milestone Reports
