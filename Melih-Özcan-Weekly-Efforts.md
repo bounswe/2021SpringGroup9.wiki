@@ -452,4 +452,130 @@ Users can now take photos when creating and editing posts with the device camera
 </details>
 
 
+<details> 
+<summary> <b> Week 10 (14.12.2021 - 21.12.2021) </b></summary>
+
+* **Meeting**: Lab 10
+    - **Duration**:  2 hours
+    - **Type of Work**: Lab Meeting / Presentations
+
+1. **Task**: I did the presentation for the Android team. This was a bit stressing because it didn't work out the first time around. But I think it was a succesful one in the end.
+    - **Duration**: 10 Minutes
+    - **Type of Work**: Presentation
+    - **Issue**: None
+2. **Task**: Contribute to the evaluation of the status of the variables part of the group report. 
+    - **Duration**: 1 hour
+    - **Type of Work**: Documentation
+
+3. **Task**: Write the individual milestone report
+    - **Duration**: 1 hour
+    - **Type of Work**: Documentation
+
+4. **Task**: I implemented the taking photos functionality for the Android app. Users can take photos to edit their post photos or to create new posts. 
+    - **Duration**: 1 hour
+    - **Type of Work**: Documentation
+    - **Issue**: [Issue #459](https://github.com/bounswe/2021SpringGroup9/issues/459)
+
+
+
+
+
+
+</details>
+
+<details> 
+<summary> <b> Week 11 (21.12.2021 - 28.12.2021) </b></summary>
+
+* **Meeting**: Lab 11
+    - **Duration**:  2 hours
+    - **Type of Work**: Lab Meeting
+
+
+* **Meeting**: Android Meeting
+    - **Duration**:  30 minutes
+    - **Type of Work**: Android Meeting
+    - **Details**: We discussed what we should do going forward with Niyazi. We decided that I should include a preview on the explore page to show post summary when clicked on a marker and Niyazi should start with the implementation of the User Search.
+
+
+1. **Task**: I started searching for a way to show post summaries on the discovery page.  
+    - **Duration**: 1 hour
+    - **Type of Work**: Research
+    - **Issue**: [Issue #510](https://github.com/bounswe/2021SpringGroup9/issues/510)
+
+</details> 
+
+
+
+<details> 
+<summary> <b> Week 12 (28.12.2021 - 04.01.2022) </b></summary>
+
+* **Meeting**: Lab 12
+    - **Duration**:  2 hours
+    - **Type of Work**: Lab Meeting
+
+* **Meeting**: Android Meeting
+    - **Duration**:  1 hour
+    - **Type of Work**: Android Meeting
+    - **Details**: We talked about our progresses and had a final talk on the division of labor. I was supposed to finish the implementation for filtering and previewing posts on the explore page and the Activity stream page. 
+
+* **Meeting**: Android Meeting
+    - **Duration**:  45 minutes
+    - **Type of Work**: Meeting
+    - **Details**: We talked about the final presentation and I was given the task of presenting our application. We talked about our scenario. 
+
+1. **Task**: Implemented the post preview feature. When clicked on, markers show a popup above them, summarizing the related post with the post title, image and the story.
+    - **Duration**: 3 hours
+    - **Type of Work**: Implementation
+    - **Issue**:  [Issue #515](https://github.com/bounswe/2021SpringGroup9/issues/510)
+    - **Pull Request**: [Pull request #511](https://github.com/bounswe/2021SpringGroup9/pull/511)
+
+2. **Task**: Implemented the filter functionality on the explore page. Various filters that can be applied are distance, location, tags, keywords, username ...
+    - **Duration**: 5 hours
+    - **Type of Work**: Implementation
+    - **Issue**: [Issue #529](https://github.com/bounswe/2021SpringGroup9/issues/529)
+    - **Pull Request**: [Pull request #530](https://github.com/bounswe/2021SpringGroup9/pull/530)
+
+3. **Task**: Implemented the activity stream functionality where users can see their own activities as well as activities of followed users.
+    - **Duration**: 2 hours
+    - **Type of Work**: Implementation
+    - **Issue**: [Issue #554](https://github.com/bounswe/2021SpringGroup9/issues/554)
+    - **Pull Request**: [Pull request #555](https://github.com/bounswe/2021SpringGroup9/pull/555)
+
+4. **Task**: Implemented the related tags functionality
+    - **Duration**: 1 hour
+    - **Type of Work**: Implementation
+    - **Issue**: [Issue #557](https://github.com/bounswe/2021SpringGroup9/issues/557)
+
+5. **Task**: Implemented the clear filters button, when clicked on the discovery page goes to the default state.
+    - **Duration**: 2 hours
+    - **Type of Work**: Implementation
+    - **Issue**: [Issue #574](https://github.com/bounswe/2021SpringGroup9/issues/574)
+    - **Pull Request**: [Pull request #575](https://github.com/bounswe/2021SpringGroup9/pull/575)
+
+6. **Task**: Created a unit test to check whether the returned JSON of a post was parsed correctly
+    - **Duration**: 45 minutes
+    - **Type of Work**: Implementation
+    - **Pull Request**: [Pull request #578](https://github.com/bounswe/2021SpringGroup9/pull/578)
+
+7. **Task**: Fixed the bug in the Android code in master where it was not building.
+    - **Duration**: 1 hour
+    - **Type of Work**: Implementation/Bug fix
+    - **Pull Request**: [Pull request #579](https://github.com/bounswe/2021SpringGroup9/pull/579)
+
+
+9. **Task**: Provided comments for the part I've coded in the Android application
+    - **Duration**: 1 hour
+    - **Type of Work**: Documentation
+    - **Issue**: [Issue #597](https://github.com/bounswe/2021SpringGroup9/issues/597)
+    - **Pull Request**: [Pull request #598](https://github.com/bounswe/2021SpringGroup9/pull/598)
+
+10. **Task**: Created a README file, describing how to deploy the app.
+    - **Duration**: 1 hour
+    - **Type of Work**: Documentation
+    - **Issue**: [Issue #600](https://github.com/bounswe/2021SpringGroup9/issues/600)
+    - **Pull Request**: [Pull request #602](https://github.com/bounswe/2021SpringGroup9/pull/602)
+
+
+</details> 
+
 
