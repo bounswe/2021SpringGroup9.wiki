@@ -548,30 +548,35 @@ I have gathered all the things I have done for the final milestone under this se
 ### Meeting
 
 * **Weekly Lab - 2 hours - Meeting**
-<br /> In this meeting, we have finalized how the activity stream and wiki data integration will be. We have decided that there should be a page dedicated to activity streams and wiki data should be used for tags (i.e., when users filter posts that have a tag, they will also be able to broaden their search with that tag's wiki data)
+<br /> In this meeting, we have finalized how the activity stream and wiki data integration will be. We have decided that there should be a page dedicated to activity streams and wiki data should be used for tags (i.e., when users filter posts that have a tag, they will also be able to broaden their search with that tag's wiki data).
 
 
 ### Tasks
 
-* **Research and Implement a Test - 3 hours - Implementation/Testing - [Issue #391](https://github.com/bounswe/2021SpringGroup9/issues/391)**
-<br /> I have previously researched React tests and how to implement them. Then following [this](https://reactjs.org/docs/testing-recipes.html#data-fetching) and [this](https://www.robinwieruch.de/react-testing-library/) tutorials I have implemented a test for the profile page component.
+* **Implement Filtering Functionality (Layout) - 10 hours - Implementation - [Issue #490](https://github.com/bounswe/2021SpringGroup9/issues/490) - [PR #509](https://github.com/bounswe/2021SpringGroup9/pull/509) - [PR #560](https://github.com/bounswe/2021SpringGroup9/pull/560)**
+<br /> Filtering was one of our KPIs for this project. As the frontend team, we first decided on the layout of the filtering components. Then I have conducted research about React framework, [Material UI](https://mui.com/). For our purposes, it was the correct library that offers great components (e.g., [Tooltip](https://mui.com/components/tooltips/#main-content)). Users should be able to search/ filter using tags, date, keyword, user, and specified area - therefore I have added input spaces for all of them on top of the map on the discovery page. I have also added a blue marker representing the center of the area search, to ease the UX. Later, I have added two buttons that will query the backend with the added filters - the first one allows users to browse on the map, and the second one displays the resulting posts on a different page, just like the home page. 
+
+* **Write Tests For Filtering Functionality - 2 hours - Implementation/Testing - [Issue #496](https://github.com/bounswe/2021SpringGroup9/issues/532) - [PR #509](https://github.com/bounswe/2021SpringGroup9/pull/509)**
+<br /> After implementing the layout of the filter page, I have written tests to check certain behaviors of the page right away. The properties that I have written tests to check for: render the components, click add filter buttons, and enter inputs
+
+* **Integrate Filtering Functionality with Backend - 2 hours - Implementation - [Issue #532](https://github.com/bounswe/2021SpringGroup9/issues/532) - [PR #535](https://github.com/bounswe/2021SpringGroup9/pull/535)**
+<br /> After the backend deployed the necessary endpoints for the filtering functionalities, I have integrated the endpoints with the buttons and the layout that I have previously implemented. I have also added two minor enhancements to the filter page: a clear button that clears all the current filters, and toggling popups that are displayed on clicking markers
+
+* **Implement Wiki Data Functionalities - 2 hours - Implementation - [Issue #508](https://github.com/bounswe/2021SpringGroup9/issues/508) - [PR #523](https://github.com/bounswe/2021SpringGroup9/pull/523)**
+<br /> We have decided to use wiki data for the tags in our application. When users filter the posts using a tag, they can also add wiki data (i.e., related tags) to their search. They can see these related tags by clicking on a tag that they have added. So, I have added a checkbox that users will click on when they want to expand their search, and on click pop-up that displayed the related wiki data of a tag. 
+
+* **Write Tests For Filtering Functionality/ Profile Page - 2 hours - Implementation/Testing - [Issue #540](https://github.com/bounswe/2021SpringGroup9/issues/540) - [PR #539](https://github.com/bounswe/2021SpringGroup9/pull/539) - [PR #545](https://github.com/bounswe/2021SpringGroup9/pull/545)**
+<br /> After I have completed all my implementation-related works, I have decided to add more tests to increase the reliability of our application. I have written tests for filtering functionality (i.e., render test that checks whether components rendered correctly and an on click that simulates user click on clear filters button) and profile page (i.e., )
 
  </details> 
 <details> 
 <summary> <b> Week 3 (04.01.2022 - 10.01.2022) </b></summary>
 
-### Meeting
-
-* **Weekly Lab - 2 hours - Meeting**
-<br /> Filter/milestone feedbacks/activity stream - wikidata
-
-* **Frontend Meeting - 1 hour - Meeting**
-<br /> Filter/search layout - draw.io
 
 ### Tasks
 
-* **Research and Implement a Test - 3 hours - Implementation/Testing - [Issue #391](https://github.com/bounswe/2021SpringGroup9/issues/391)**
-<br /> I have previously researched React tests and how to implement them. Then following [this](https://reactjs.org/docs/testing-recipes.html#data-fetching) and [this](https://www.robinwieruch.de/react-testing-library/) tutorials I have implemented a test for the profile page component.
+* **Document the Code and Tests - 3 hours - Documentation - [Issue #588](https://github.com/bounswe/2021SpringGroup9/issues/391) - [PR #590](https://github.com/bounswe/2021SpringGroup9/pull/590)**
+<br /> I have left some of my implementation uncommented/documented. So, I needed to perform this task before we hand the final delivery. I commented on all the codes/tests that I have written throughout this project. I have also created a templated for test documents using lecture slides and shared it with my teammates. 
 
  </details> 
 
