@@ -612,3 +612,63 @@ In this project, I spent a lot of time to research and learn new concepts becaus
 <br /> I wrote the project status part and implementation of the core functionality in the backend side. I also added sign up, activation, sign in, post create, post update, comment and like API endpoints. We wrote the report in markdown. I converted it to PDF and uploaded to moodle and GitHub. 
 
  </details> 
+
+<details> 
+<summary> <b> Week 11 (21.12.2021 - 27.12.2021) </b></summary>
+
+### Meeting
+
+* **Weekly Lab - 1 hour 50 minutes - Meeting**
+  <br />Milestone 2 reviewed with TA. Also, we discussed the implementation of the final milestone goals. These includes searching, filtering, notificatons, activity stream and wikidata tags. For filtering, every team should make additions to the application. 
+
+### Tasks
+
+* **Implement Filter and Search Mechanism - 3 hour - Implementation - [Issue #498](https://github.com/bounswe/2021SpringGroup9/issues/498) - [Pull Request #512](https://github.com/bounswe/2021SpringGroup9/pull/512)**
+  <br />Posts are implemented in the application. Now, user should be able to filter and search for the posts that he/she likes. Users can filter by user, tag, location, keyword and time. In addition, when users search for tags, there are two options. Users can chose only search for the tag they entered or they can chose search for related tags. Related tags are retrieved from wikidata. 
+
+* **Implement Admin Functionality of Django - 1 hour - Implementation - [Issue #499](https://github.com/bounswe/2021SpringGroup9/issues/499) - [Pull Request #512](https://github.com/bounswe/2021SpringGroup9/pull/512)** 
+  <br />Django has a built-in admin property. To activate it, there should be some modification. Also, returned string type should be modified to view the objects in the database better, 
+
+  </details> 
+
+<details> 
+<summary> <b> Week 12 (28.12.2021 - 03.01.2022) </b></summary>
+
+### Meeting
+
+* **Weekly Lab - 1 hour 50 minutes - Meeting**
+  <br />The implementations of the previous week were discussed. The activity stream was reviewed. Frontend and android will show the activity stream on a separate page. Users can see the activities in that page. Wikidata sometimes returned unrelated tags. It should be fixed. The design of the searching and filtering mechanism were decided.
+
+### Tasks
+
+* **Implement Unit Test - 1 hour - Implementation - [Issue #500](https://github.com/bounswe/2021SpringGroup9/issues/500)**
+  <br />A unit test for the filter functionality implemented. In the setup function, users and stories are created. Then, by using filter unittest, the expected story is returned.
+
+* **Wikidata Fix - 2 hour - Implementation**
+  <br />The first implementation of wikidata sometimes returned unrelated tags. To avoid this, the claims and aliases fields are used. Also, the returned tag amount is limited.
+
+* **Implement Save Post and Ban Control Functionalities - 1 hour - Implementation - [Pull Request #517](https://github.com/bounswe/2021SpringGroup9/pull/517)**
+  <br />Users now can save the posts they like. It is stored in the User object. Also, a ban control mechanism added but it was not reliable, so it was not used.
+
+  </details> 
+
+<details> 
+<summary> <b> Week 13 (04.01.2022 - 10.01.2022) </b></summary>
+
+### Meeting
+
+* **Customer Presentation - 1 hour - Presentation**
+  <br />This week, we had final customer presentation. I attended and listened several groups' presentation. I think our team's presentation was very good.
+
+### Tasks
+
+* **Write a README File - 2 hour - Documentation - [Issue #601](https://github.com/bounswe/2021SpringGroup9/issues/601)**
+  <br />The instructions for deploying the backend of the application is documented in a README file. It can be found [here](https://github.com/bounswe/2021SpringGroup9/blob/master/postory/backend/README.md).
+
+* **Take Dump of the Database and Restore - 3 hour - Software Release**
+  <br />For the final milestone software release submission, the dump of the database should be obtained so that the same application can be deployed. I researched how to do it and wrote the necessary commands to restore the database to the [README](https://github.com/bounswe/2021SpringGroup9/blob/master/postory/backend/README.md) file.
+
+* **Write Individual Milestone 3 Report - Documentation**
+  <br />I wrote my individual milestone report and submitted via Moodle.
+
+  </details> 
