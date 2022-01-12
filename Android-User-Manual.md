@@ -437,6 +437,7 @@ When '7' is clicked, the toolbar provides a search bar for searching users as it
     <em>Fig31: Toolbar - 3 </em>
 </p>
 </center>
+
 In *Fig31:*
 
 1. Is the field for writing username.
