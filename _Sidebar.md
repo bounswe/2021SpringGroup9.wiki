@@ -19,9 +19,10 @@
 
 ### 📈  Effort Tracking 
 * [Weekly Efforts](https://github.com/bounswe/2021SpringGroup9/wiki/Weekly-Efforts)
-### Postory
+### 🌐 Postory
    * [API Documentation](https://github.com/bounswe/2021SpringGroup9/blob/master/postory/backend/API_Documentation.pdf)
    * [System Manual](https://github.com/bounswe/2021SpringGroup9/wiki/System-Manual)
+   * [User Manual](https://github.com/bounswe/2021SpringGroup9/blob/master/deliverables/UserManual.pdf)
 ### Practice App
    * [API Documentation](https://github.com/bounswe/2021SpringGroup9/wiki/Practice-App---API-Documentation)
 ### 📆 Project Plans & Milestone Reports
@@ -45,9 +46,6 @@
   * [Use Case Diagram](https://github.com/bounswe/2021SpringGroup9/wiki/Use-Case-Diagram)
   * [Class Diagram](https://github.com/bounswe/2021SpringGroup9/wiki/Class-Diagram)
   * [Sequence Diagrams](https://github.com/bounswe/2021SpringGroup9/wiki/Sequence-Diagrams)
-
-### 📖 User Manuals
-* [Postory User Manual]()
 
 ### 📝 Regular Meeting Reports 
 #### CMPE 352 Meetings
