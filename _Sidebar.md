@@ -47,7 +47,7 @@
   * [Sequence Diagrams](https://github.com/bounswe/2021SpringGroup9/wiki/Sequence-Diagrams)
 
 ### 📖 User Manuals
-* [User Manual for Web Application]()
+* [Postory User Manual]()
 
 ### 📝 Regular Meeting Reports 
 #### CMPE 352 Meetings
