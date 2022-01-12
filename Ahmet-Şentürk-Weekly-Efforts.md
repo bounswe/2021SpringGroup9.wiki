@@ -574,13 +574,19 @@ We, as the frontend team, then rehearsed the script before the actual presentati
 
  </details> 
 <details> 
-<summary> <b> Week 3 (04.01.2022 - 10.01.2022) </b></summary>
+<summary> <b> Week 3 (04.01.2022 - 12.01.2022) </b></summary>
 
 
 ### Tasks
 
 * **Document the Code and Tests - 3 hours - Documentation - [Issue #588](https://github.com/bounswe/2021SpringGroup9/issues/391) - [PR #590](https://github.com/bounswe/2021SpringGroup9/pull/590)**
 <br /> I have left some of my implementation uncommented/documented. So, I needed to perform this task before we hand the final delivery. I commented on all the codes/tests that I have written throughout this project. I have also created a templated for test documents using lecture slides and shared it with my teammates. 
+
+* **Write User Manual - 3 hours - Documentation**
+<br /> I have written a well-written user manual that describes the steps clearly for users to use the Postory web application. The pages that I have documented are the following:
+  * Discover Page
+  * Profile Page
+  * View Post Page
 
  </details> 
 
