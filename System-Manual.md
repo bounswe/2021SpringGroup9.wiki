@@ -5,14 +5,16 @@
 * Docker _(available [here](https://docs.docker.com/get-docker/)_)
 * docker-compose _(available [here](https://docs.docker.com/compose/install/)_)
 * git _(available [here](https://git-scm.com/downloads)_)
+* The provided .env file of the backend.
 
-## Steps to Build and Run
+### Steps to Build and Run
 * Run the following on the command line:
 
 1. `git clone https://github.com/bounswe/2021SpringGroup9`
 2. `cd postory/backend`
-3. `docker-compose build`
-4. `docker-compose up -d`
+3. `Copy the provided .env file of the backend to the directory`
+4. `docker-compose build`
+5. `docker-compose up -d`
 
 After running these commands, the backend will be available at: http://localhost:8000/. 
 
