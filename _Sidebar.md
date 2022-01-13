@@ -23,7 +23,7 @@
    * [API Documentation](https://github.com/bounswe/2021SpringGroup9/blob/master/postory/backend/API_Documentation.pdf)
    * [System Manual](https://github.com/bounswe/2021SpringGroup9/wiki/System-Manual)
    * [User Manual](https://github.com/bounswe/2021SpringGroup9/blob/master/deliverables/UserManual.pdf)
-### Practice App
+### 🤸‍♀️ Practice App
    * [API Documentation](https://github.com/bounswe/2021SpringGroup9/wiki/Practice-App---API-Documentation)
 ### 📆 Project Plans & Milestone Reports
 * Milestone Reports
